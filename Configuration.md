@@ -49,6 +49,18 @@ LOADER = 'thumbor.loaders.http_loader'
 # how to store the original images
 STORAGE = 'thumbor.storages.redis_storage'
 
+# if you are using the file storage, this is
+# the path where files will get saved
+FILE_STORAGE_ROOT_PATH = /tmp
+
+# if you are using the Redis storage, these are
+# the connection options to Redis Server.
+REDIS_STORAGE_SERVER = {
+    'port': 6379,
+    'host': 'localhost',
+    'db': 0
+})
+
 # imaging engine to use to process images
 ENGINE = 'thumbor.engines.imagemagick'
 
