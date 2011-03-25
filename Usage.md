@@ -73,3 +73,23 @@ The possible values for this option are:
 It is important to notice that this option is useless in case of the image being horizontally trimmed, since Thumbor's cropping algorithm only crops in one direction.
 
 **The default value (in case it is omitted) for this option is "middle".**
+
+### Smart Cropping
+
+Thumbor uses some very advanced techniques for obtaining important points of the image (referred to as Focal Points in the rest of this documentation).
+
+Even though Thumbor comes with facial recognition of Focal Points as well as feature recognition, you can easily implement your own detectors as you'll see further in the docs.
+
+There's not much to this option, since we'll cover it in the [[Detection Algorithms]] page. If you use it in the url, smart cropping will be performed and will override both horizontal and vertical alignments if it finds any Focal Points.
+
+**The default value (in case it is omitted) for this option is not to use smart cropping.**
+
+### Image URI
+
+This is the image URI. The format of this option depends heavily on the image loader you are using. Thumbor comes pre-packaged with an HTTP loader and a Filesystem loader.
+
+If you use the HTTP loader, this option corresponds to the image complete URI.
+
+If you use the Filesystem loader, this option corresponds to the path of the image from the images root.
+
+You can learn more about the loaders in the [[Image Loaders]] page.
