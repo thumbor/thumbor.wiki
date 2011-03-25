@@ -44,4 +44,16 @@ In order to find the center of mass we'll do a _weighted average_ of the X and Y
 **Vertical Axis - Y**
 \[((55 * 10000) + (100 * 10000) + (175 * 4000)) / 24000 = 93\]
 
-So for the faces found by OpenCV in that image we have the _center of mass_ of the picture being (106, 93).
+So for the faces found by OpenCV in that image we have the _center of mass_ of the picture being 106x93.
+
+### Using Focal Points for Cropping
+
+After finding the center of mass we can use it as the focal point for cropping. Given an image of 800x600 and a focal point at 106x93, we need to determine the percentage that needs to be cropped from the top, bottom, left and right sides of the image.
+
+To determine the percentage we use simple math to figure how far from the top and the left side the _center of mass_ is:
+
+**From the left**
+\[106 / 800 = 0.1325 = 13.25%\]
+
+**From the top**
+\[93 / 600 = 0.155 = 15.50%\]
