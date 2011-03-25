@@ -11,27 +11,37 @@ thumbor uses OpenCV to detect faces. OpenCV returns the rectangle coordinates fo
 [[facial_detection_2.png|frame|alt=The areas identified by haarcascade_frontalface_alt2.xml]]
 [[facial_detection_3.png|frame|alt=The areas identified by haarcascade_frontalface_default.xml]]
 
-After retrieving these squares from OpenCV, thumbor calculates the center of mass of the image using weighted average.
+After retrieving these squares from OpenCV, thumbor calculates the _center of mass_ of the image using _weighted average_.
 
 Consider that OpenCV returned 3 squares at (10, 10, 100, 100), (150, 100, 100, 100), (300, 300, 80, 50), being (x, y, width, height), as such:
 
 [[faces_found_example.png|frame|alt=Faces at 10, 10 - 150, 100 - 300, 300]]
 
-In order to find the center of mass for all the faces, we must first find the center and weight of each rectangle. We define weight in this scenario as the area of the rectangle.
+In order to find the _center of mass_ for all the faces, we must first find the center and weight of each rectangle. We define weight in this scenario as the area of the rectangle.
 
 So, for the faces in our example (x,y being the coordinates of the rectangle's center and z the rectangle weight):
 
-Face 1
+**Face 1**
 \[x = (10 + 100) / 2 = 55\]
 \[y = (10 + 100) / 2 = 55\]
 \[z = 100 * 100 = 10000\]
 
-Face 2
+**Face 2**
 \[x = (150 + 100) / 2 = 125\]
 \[y = (100 + 100) / 2 = 100\]
 \[z = 100 * 100 = 10000\]
 
-Face 3
+**Face 3**
 \[x = (300 + 80) / 2 = 190\]
 \[y = (300 + 50) / 2 = 175\]
 \[z = 80 * 50 = 4000\]
+
+In order to find the center of mass we'll do a _weighted average_ of the X and Y coordinates of the faces, as follows:
+
+**Horizontal Axis - X**
+\[((55 * 10000) + (125 * 10000) + (190 * 4000)) / 24000 = 106\]
+
+**Vertical Axis - Y**
+\[((55 * 10000) + (100 * 10000) + (175 * 4000)) / 24000 = 93\]
+
+So for the faces found by OpenCV in that image we have the _center of mass_ of the picture being (106, 93).
