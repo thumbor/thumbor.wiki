@@ -44,3 +44,4 @@ Thumbor is licensed under the MIT License:
 * [[Custom Detection]]
 * [[Image Loaders]]
 * [[Image Storage]]
+* [[Logging and Signals]]
