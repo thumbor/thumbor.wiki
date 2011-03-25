@@ -64,7 +64,7 @@ Using the same example from the [[Crop and resize algorithms]] page, we need to 
 **Bottom** - just subtract top (40px) from the amount of crop (300px)
 \[300 - 40 = 260\]
 
-So, now we now we have to remove 40px out of the top of the picture and 260px out of the bottom of the picture. In an 800x600 picture, that means cropping from (0, 40) to (800, 340), resulting in an 800x300 px image.
+So, now we now we have to remove 40px out of the top of the picture and 260px out of the bottom of the picture. In an 800x600 picture, that means cropping from (0, 40) to (800, 340), resulting in an 800x300px image.
 
 Had the algorithm decided to crop width instead, we would just use the left and right points, like this:
 
@@ -74,7 +74,7 @@ Had the algorithm decided to crop width instead, we would just use the left and 
 **Right** - just subtract left (47px) from the amount of crop (300px)
 \[300 - 47 = 253 \]
 
-In an image of 800x600, that means cropping from (47, 0) to (547, 600), resulting in a 500x600 px image. This would not be the case for this image, though.
+In an image of 800x600, that means cropping from (47, 0) to (547, 600), resulting in a 500x600px image. This would not be the case for this image, though.
 
 ## Feature Detection
 
@@ -86,3 +86,35 @@ We can see the detection taking place in the following images:
 
 [[feature_detection_original.jpg|frame|alt=Original image]]
 [[feature_detection.jpg|frame|alt=The areas identified by the good features algorithm]]
+
+The cropping based in these features is analogous to the face one, except that all points have a weight of 1.0 and are already their centers.
+
+Let's consider that we found 3 feature points: 10x15, 30x40, 25x60. To find the center of mass we would do \((10 + 30 + 25) / 3 ~= 22\) to find the horizontal component and \((15 + 40 + 60) / 3 ~= 39\) for the vertical one. This means that our center of mass in this scenario is 22x39.
+
+Given an image of 800x600 and a center of mass of 22x39, let's find the left and top percentages:
+
+**From the left**
+\[22 / 800 * 100 = 2.75\]
+
+**From the top**
+\[93 / 600 * 100 = 6.50%\]
+
+Assuming we are cropping 300px of the height, we'll crop top and bottom according to:
+
+**Top**
+\[300 * 2.75 / 100 ~= 9\]
+
+**Bottom** - just subtract top (9px) from the amount of crop (300px)
+\[300 - 9 = 291\]
+
+In an image of 800x600, that means cropping from (0, 9) to (800, 309), resulting in a 800x300px image.
+
+If we were cropping 300px of the width instead, we would crop left and right according to:
+
+**Left**
+\[300 * 6.50 / 100 ~= 20\]
+
+**Bottom** - just subtract left (20px) from the amount of crop (300px)
+\[300 - 20 = 280\]
+
+In an image of 800x600, that means cropping from (20, 0) to (520, 600), resulting in a 500x600px image.
