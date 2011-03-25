@@ -77,3 +77,14 @@ Had the algorithm decided to crop width instead, we would just use the left and 
 \[300 - 47 = 253 \]
 
 In an image of 800x600, that means cropping from (47, 0) to (547, 600), resulting in a 500x600 px image. This would not be the case for this image, though.
+
+## Feature Detection
+
+If no faces are found in the picture, we still try to find important features in the image, provided by the Good Features to Track Algorithm in OpenCV (http://bit.ly/evAU95).
+
+According to OpenCV documentation, this algorithm finds _"important"_ corners in the image. It then returns a list of (x, y) values being x the horizontal coordinate and y the vertical one.
+
+We can see the detection taking place in the following images:
+
+[[feature_detection_original.jpg|frame|alt=Original image]]
+[[feature_detection.jpg|frame|alt=The areas identified by the good features algorithm]]
