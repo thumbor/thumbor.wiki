@@ -33,3 +33,37 @@ Let's say we have an image with 800px of width and 600px of height (referred to 
 The best way to get that would be to crop 300px of height from the original image, thus getting a new image that has size of 800x300. Now resizing that to 400x150 is just a matter of "halving" the image.
 
 Where we crop the 300px is just a matter of alignment as you'll see next.
+
+### Horizontal Align
+
+As was explained above, unless the image is of the same proportion as the desired size, some cropping will need to occur.
+
+The horizontal align option controls where the cropping will occur if some width needs to be trimmed (unless some feature detection occurs - more on that later).
+
+So, if we need to trim 300px of the width and the current horizontal align is "left", then we'll trim 0px of the left of the image and 300px of the right side of the image.
+
+The possible values for this option are:
+
+* left - only trims the right side;
+* center - trims half of the width from the left side and half from the right side;
+* right - only trims the left side.
+
+It is important to notice that this option is useless in case of the image being vertically trimmed, since Thumbor's cropping algorithm only crops in one direction.
+
+**The default value (in case it is ommitted) for this option is "center".**
+
+### Vertical Align
+
+The vertical align option is analogous to the horizontal one, except that it controls height trimming.
+
+So, if we need to trim 300px of the height and the current vertical align is "top", then we'll trim 0px of the top of the image and 300px of the bottom side of the image.
+
+The possible values for this option are:
+
+* top - only trims the bottom;
+* middle - trims half of the height from the top and half from the bottom;
+* bottom - only trims the top.
+
+It is important to notice that this option is useless in case of the image being horizontally trimmed, since Thumbor's cropping algorithm only crops in one direction.
+
+**The default value (in case it is ommitted) for this option is "middle".**
