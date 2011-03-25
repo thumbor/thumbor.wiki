@@ -2,7 +2,7 @@ Configuring thumbor is divided between run-time configuration and the Server arg
 
 ## thumbor Server Configuration
 
-Running thumbor Server is as easy as typing "thumbor" (considering you went through the proper [[Install]] procedures).
+Running thumbor Server is as easy as typing "thumbor" (considering you went through the proper [[Installing]] procedures).
 
 The Server application takes some parameters that will help you tailor the thumbor Server to your needs. If you want to find out what the thumbor Server arguments are, just type:
 
