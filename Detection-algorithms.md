@@ -25,7 +25,9 @@ So, for the faces in our example (x,y being the coordinates of the rectangle's c
 
 **Face 3** - \(x = (300 + 80) / 2 = 190\), \(y = (300 + 50) / 2 = 175\), \(z = 80 * 50 = 4000\)
 
-In order to find the _center of mass_ we'll do a _weighted average_ of the X and Y coordinates of the faces using: **Horizontal Axis - X** \(((55 * 10000) + (125 * 10000) + (190 * 4000)) / 24000 = 106\) and **Vertical Axis - Y** \(((55 * 10000) + (100 * 10000) + (175 * 4000)) / 24000 = 93\).
+In order to find the _center of mass_ we'll do a _weighted average_ of the X and Y coordinates of the faces using: 
+**Horizontal Axis - X** \(((55 * 10000) + (125 * 10000) + (190 * 4000)) / 24000 = 106\)
+**Vertical Axis - Y** \(((55 * 10000) + (100 * 10000) + (175 * 4000)) / 24000 = 93\).
 
 So for the faces found by OpenCV in that image we have the _center of mass_ of the picture being 106x93.
 
