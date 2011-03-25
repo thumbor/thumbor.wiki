@@ -31,79 +31,67 @@ In order to find the _center of mass_ we'll do a _weighted average_ of the X and
 
 **Vertical Axis - Y** \(((55 * 10000) + (100 * 10000) + (175 * 4000)) / 24000 = 93\).
 
-So for the faces found by OpenCV in that image we have the _center of mass_ of the picture being 106x93.
+So for the faces found by OpenCV in that image we have the _center of mass_ of the picture being _106x93_.
 
 ### Using Focal Points for Cropping
 
-After finding the center of mass we can use it as the focal point for cropping. Given an image of 800x600 and a focal point at 106x93, we need to determine the percentage that needs to be cropped from the top, bottom, left and right sides of the image.
+After finding the center of mass we can use it as the focal point for cropping. Given an image of _800x600_ and a focal point at _106x93_, we need to determine the percentage that needs to be cropped from the top, bottom, left and right sides of the image.
 
 To determine the percentage we use simple math to figure how far from the top and the left side the _center of mass_ is:
 
-**From the left**
-\[106 / 800 * 100 = 13.25\]
+**From the left** - \(106 / 800 * 100 = 13.25\)
 
-**From the top**
-\[93 / 600 * 100 = 15.50%\]
+**From the top** - \(93 / 600 * 100 = 15.50%\)
 
-Using the same example from the [[Crop and resize algorithms]] page, we need to crop 300px out of the height of the image. In possession of the percentages of crop above, we can calculate how much we need to crop out of the top and bottom with:
+Using the same example from the [[Crop and resize algorithms]] page, we need to crop _300px_ out of the height of the image. In possession of the percentages of crop above, we can calculate how much we need to crop out of the top and bottom with:
 
-**Top**
-\[300 * 13.25 / 100 ~= 40\]
+**Top** - \(300 * 13.25 / 100 ~= 40\)
 
-**Bottom** - just subtract top (40px) from the amount of crop (300px)
-\[300 - 40 = 260\]
+**Bottom** - just subtract top (_40px_) from the amount of crop (_300px_) - \(300 - 40 = 260\)
 
-So, now we now we have to remove 40px out of the top of the picture and 260px out of the bottom of the picture. In an 800x600 picture, that means cropping from (0, 40) to (800, 340), resulting in an 800x300px image.
+So, now we now we have to remove _40px_ out of the top of the picture and _260px_ out of the bottom of the picture. In an _800x600_ picture, that means cropping from _(0, 40)_ to _(800, 340)_, resulting in an _800x300px_ image.
 
 Had the algorithm decided to crop width instead, we would just use the left and right points, like this:
 
-**Left**
-\[300 * 15.50 / 100 ~= 47\]
+**Left** - \(300 * 15.50 / 100 ~= 47\)
 
-**Right** - just subtract left (47px) from the amount of crop (300px)
-\[300 - 47 = 253 \]
+**Right** - just subtract left (_47px_) from the amount of crop (_300px_) - \(300 - 47 = 253\)
 
-In an image of 800x600, that means cropping from (47, 0) to (547, 600), resulting in a 500x600px image. This would not be the case for this image, though.
+In an image of _800x600_, that means cropping from _(47, 0)_ to _(547, 600)_, resulting in a _500x600px_ image. This would not be the case for this image, though.
 
 ## Feature Detection
 
 If no faces are found in the picture, we still try to find important features in the image, provided by the Good Features to Track Algorithm in OpenCV (http://bit.ly/evAU95).
 
-According to OpenCV documentation, this algorithm finds _"important"_ corners in the image. It then returns a list of (x, y) values being x the horizontal coordinate and y the vertical one.
+According to OpenCV documentation, this algorithm finds _"important"_ corners in the image. It then returns a list of _(x, y)_ values being _x_ the horizontal coordinate and _y_ the vertical one.
 
 We can see the detection taking place in the following images:
 
 [[feature_detection_original.jpg|frame|alt=Original image]]
 [[feature_detection.jpg|frame|alt=The areas identified by the good features algorithm]]
 
-The cropping based in these features is analogous to the face one, except that all points have a weight of 1.0 and are already their centers.
+The cropping based in these features is analogous to the face one, except that all points have a weight of **_1.0_** and are already their centers.
 
-Let's consider that we found 3 feature points: 10x15, 30x40, 25x60. To find the center of mass we would do \((10 + 30 + 25) / 3 ~= 22\) to find the horizontal component and \((15 + 40 + 60) / 3 ~= 39\) for the vertical one. This means that our center of mass in this scenario is 22x39.
+Let's consider that we found **3** feature points: _10x15_, _30x40_, _25x60_. To find the center of mass we would do \((10 + 30 + 25) / 3 ~= 22\) to find the horizontal component and \((15 + 40 + 60) / 3 ~= 39\) for the vertical one. This means that our center of mass in this scenario is **_22x39_**.
 
-Given an image of 800x600 and a center of mass of 22x39, let's find the left and top percentages:
+Given an image of _800x600_ and a center of mass of _22x39_, let's find the left and top percentages:
 
-**From the left**
-\[22 / 800 * 100 = 2.75\]
+**From the left** - \(22 / 800 * 100 = 2.75\)
 
-**From the top**
-\[93 / 600 * 100 = 6.50%\]
+**From the top** - \(93 / 600 * 100 = 6.50%\)
 
-Assuming we are cropping 300px of the height, we'll crop top and bottom according to:
+Assuming we are cropping _300px_ of the height, we'll crop top and bottom according to:
 
-**Top**
-\[300 * 2.75 / 100 ~= 9\]
+**Top** - \(300 * 2.75 / 100 ~= 9\)
 
-**Bottom** - just subtract top (9px) from the amount of crop (300px)
-\[300 - 9 = 291\]
+**Bottom** - just subtract top (_9px_) from the amount of crop (_300px_) - \(300 - 9 = 291\)
 
-In an image of 800x600, that means cropping from (0, 9) to (800, 309), resulting in a 800x300px image.
+In an image of _800x600_, that means cropping from _(0, 9)_ to _(800, 309)_, resulting in a _800x300px_ image.
 
-If we were cropping 300px of the width instead, we would crop left and right according to:
+If we were cropping _300px_ of the width instead, we would crop left and right according to:
 
-**Left**
-\[300 * 6.50 / 100 ~= 20\]
+**Left** - \(300 * 6.50 / 100 ~= 20\)
 
-**Bottom** - just subtract left (20px) from the amount of crop (300px)
-\[300 - 20 = 280\]
+**Bottom** - just subtract left (_20px_) from the amount of crop (_300px_) - \(300 - 20 = 280\]
 
-In an image of 800x600, that means cropping from (20, 0) to (520, 600), resulting in a 500x600px image.
+In an image of _800x600_, that means cropping from _(20, 0)_ to _(520, 600)_, resulting in a _500x600px_ image.
