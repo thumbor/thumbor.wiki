@@ -28,5 +28,12 @@ If you decide on the ImageMagick (http://www.imagemagick.org/script/index.php) o
 
 ## Facial and Feature Detection
 
+For facial or feature detection (more on that at [[Detection Algorithms]]) thumbor relies on OpenCV's  (http://opencv.willowgarage.com/wiki/Welcome) detection algorithms. In order to use the detectors that come pre-packaged with thumbor you'll need to have both OpenCV and it's bindings for python working.
 
+thumbor also requires PIL to be installed if you are using the OpenCV library, since thumbor uses PIL internally to load images from buffers (more on PIL above at Image Engines).
 
+Installing OpenCV with python support can be a little tricky, so here are some resources that might help you get started:
+
+* http://opencv.willowgarage.com/wiki/InstallGuide - Official OpenCV install guide;
+* http://www.betasix.net/articles/linux/install-opencv-from-source/ - Installing OpenCV on Ubuntu. **REALLY** recommended if you are using Ubuntu or Debian;
+* http://opencv.willowgarage.com/wiki/Mac_OS_X_OpenCV_Port - If you are installing on a Mac. We recommend using brew to install it, since it worked great for us.
