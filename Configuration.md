@@ -82,5 +82,7 @@ DETECTORS = [
 # if you use face detection this is the file that
 # OpenCV will use to find faces. The default should be
 # fine, so change this at your own peril.
+# if you set a relative path it will be relative to
+# the thumbor/detectors/face_detector folder
 #FACE_DETECTOR_CASCADE_FILE = 'haarcascade_frontface_alt.xml'
 ```
