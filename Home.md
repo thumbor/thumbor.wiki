@@ -14,7 +14,7 @@ Thumbor is licensed under the MIT License:
 
 > The MIT License
 
-> Copyright (c) <year> <copyright holders>
+> Copyright (c) 2011 globo.com <timehome@corp.globo.com>
 
 > Permission is hereby granted, free of charge, to any person obtaining a copy
 > of this software and associated documentation files (the "Software"), to deal
