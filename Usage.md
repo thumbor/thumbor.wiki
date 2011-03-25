@@ -13,3 +13,23 @@ Using thumbor is really straightforward. There's a single endpoint for retrievin
 * VALIGN is vertical alignment of crop;
 * SMART means using smart detection of focal points;
 * _<image-uri>_ is the public URI for the image you want resized.
+
+### Manual Crop
+
+The manual crop is entirely optional. This is very useful for anyone that wants to provide custom real-time cropping capabilities to their users.
+
+The manual crop part of the url takes two points as arguments, separed by a comma. The first point is the left-top point of the cropping rectangle. The second point is the bottom-right point.
+
+This crop is performed before the rest of the operations, so it can be used as a _prepare_ step before resizing and smart-cropping. It is **very** useful when you just need to get that celebrity face on a big picture full of people, as an example.
+
+### Image Size
+
+The image size argument specifies the size of the image that will be returned by the service. Thumbor uses a smart algorithm to perform this operation.
+
+First it crops the original image to a size that has the same proportion as the desired size. Then it resizes the resulting picture to the desired size with no loss, since both sizes share the same proportion.
+
+Let's say we have an image with 800px of width and 600px of height (referred to as 800x600 from here onward) and we want a picture of size 400x150.
+
+The best way to get that would be to crop 300px of height from the original image, thus getting a new image that has size of 800x300. Now resizing that to 400x150 is just a matter of "halving" the image.
+
+Where we crop the 300px is just a matter of alignment as you'll see next.
