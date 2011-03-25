@@ -20,4 +20,6 @@ So, in our example to get an image of the same proportion of the target one we n
 
 Now all we need to do is cropping 300px of the picture height. To determine whether to crop from the top, bottom or both we use the focal points or the horizontal alignment. If any focal points have been specified we'll use those to find the center of mass of the image (more on that in [[Detection Algorithms]]). Otherwise we'll use the horizontal and vertical alignments.
 
-Let's say that for this image no focal points were found, so we'll use the vertical alignment to crop the height. Since we specified middle alignment, as you can see from the image above, we'll crop 150px off the top of the image and 150px off the bottom of the image. 
+Let's say that for this image no focal points were found, so we'll use the vertical alignment to crop the height. Since we specified top alignment for this example, we'll crop 300px off the bottom of the image, similarly to this image:
+
+[[cropped_image.png]]
