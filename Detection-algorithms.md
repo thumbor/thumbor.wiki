@@ -6,10 +6,10 @@ thumbor comes pre-packaged with two focal-point detection algorithms: facial and
 
 thumbor uses OpenCV to detect faces. OpenCV returns the rectangle coordinates for the faces it identifies. Thumbor supports changing the file that OpenCV uses for identifying faces. Below is a comparison of three different algorithms:
 
-[[original.png|frame|alt=Original image]]
-[[facial_detection_1.png|frame|alt=The areas identified by haarcascade_frontalface_alt.xml]]
-[[facial_detection_2.png|frame|alt=The areas identified by haarcascade_frontalface_alt2.xml]]
-[[facial_detection_3.png|frame|alt=The areas identified by haarcascade_frontalface_default.xml]]
+[[face_detection_original.jpg|frame|alt=Original image]]
+[[facial_detection_alt.jpg|frame|alt=The areas identified by haarcascade_frontalface_alt.xml]]
+[[facial_detection_alt2.jpg|frame|alt=The areas identified by haarcascade_frontalface_alt2.xml]]
+[[facial_detection_default.jpg|frame|alt=The areas identified by haarcascade_frontalface_default.xml]]
 
 After retrieving these squares from OpenCV, thumbor calculates the _center of mass_ of the image using _weighted average_.
 
