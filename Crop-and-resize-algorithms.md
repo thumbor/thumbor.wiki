@@ -33,4 +33,3 @@ Now that the image has the same proportion as the image we want, it's just a mat
 ### Flipping the Image
 
 If the desired dimensions feature negative numbers, thumbor will flip them around that direction. This means that negative width specifies horizontal flip, while negative height specifies vertical flip.
-
