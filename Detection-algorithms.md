@@ -17,4 +17,8 @@ Consider that OpenCV returned 3 squares at (10, 10, 100, 100), (150, 100, 100, 1
 
 [[faces_found_example.png|frame|alt=Faces at 10, 10 - 150, 100 - 300, 300]]
 
-In order to find the center of mass for all the faces, we must first find the center of each square and 
+In order to find the center of mass for all the faces, we must first find the center and weight of each rectangle. We define weight in this scenario as the area of the rectangle.
+
+So, for the faces in our example:
+
+\[face1_weight = 100 * 100 = 10000\]
