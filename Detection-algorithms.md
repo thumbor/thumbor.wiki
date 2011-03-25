@@ -13,7 +13,7 @@ thumbor uses OpenCV to detect faces. OpenCV returns the rectangle coordinates fo
 
 After retrieving these squares from OpenCV, thumbor calculates the _center of mass_ of the image using _weighted average_.
 
-Consider that OpenCV returned 3 squares at (10, 10, 100, 100), (150, 100, 100, 100), (300, 300, 80, 50), being (x, y, width, height), as such:
+Consider that OpenCV returned 3 squares at _(10, 10, 100, 100)_, _(150, 100, 100, 100)_, _(300, 300, 80, 50)_, being _(x, y, width, height)_, as such:
 
 [[faces_found_example.png|frame|alt=Faces at 10, 10 - 150, 100 - 300, 300]]
 
@@ -36,7 +36,7 @@ So, for the faces in our example (x,y being the coordinates of the rectangle's c
 \[y = (300 + 50) / 2 = 175\]
 \[z = 80 * 50 = 4000\]
 
-In order to find the center of mass we'll do a _weighted average_ of the X and Y coordinates of the faces, as follows:
+In order to find the _center of mass_ we'll do a _weighted average_ of the X and Y coordinates of the faces, as follows:
 
 **Horizontal Axis - X**
 \[((55 * 10000) + (125 * 10000) + (190 * 4000)) / 24000 = 106\]
