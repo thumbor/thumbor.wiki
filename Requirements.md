@@ -4,17 +4,29 @@ The other requirements for using thumbor depend on your choice of features, whic
 
 ## Loader
 
-TBW
+The loader is the class responsible for loading the images before transformations. The requirements depend on each loader.
+
+The filesystem loader does not have any dependencies, while the Http loader requires the PyCurl library. It is easily installed using PIP (pip install pycurl).
 
 ## Storage
 
-TBW
+The storage class is responsible for keeping the original images in a local cache. Currently supported options are redis and filesystem.
+
+The filesystem storage does not have any dependencies (other than setting the proper configurations in the configuration file).
+
+The Redis storage requires the "redis" python package, easily installed using "pip install redis". 
 
 ## Imaging Engine
 
-TBW
+Choosing at least one imaging engine is required. The imaging engine is responsible for loading, resizing, cropping, etc. thumbor comes pre-packaged with a PIL image engine and an ImageMagick image engine.
+
+We recommend the ImageMagick image engine as it has produced better results.
+
+If you choose the PIL engine, you have to install PIL (http://www.pythonware.com/products/pil/). There are many tutorials on the web on how to install it depending on your operating system. The team behind thumbor uses the pip installation version of PIL.
+
+If you decide on the ImageMagick (http://www.imagemagick.org/script/index.php) one, you have to install it yourself. There are also several tutorials on installing it depending on your operating system. thumbor comes pre-packaged with the necessary bindings to talk to your installation of imagemagick in python.
 
 ## Facial and Feature Detection
 
-TBW
+
 
