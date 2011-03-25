@@ -20,6 +20,8 @@ So, in our example to get an image of the same proportion of the target one we n
 
 Now all we need to do is cropping 300px of the picture height. To determine whether to crop from the top, bottom or both we use the focal points or the horizontal alignment. If any focal points have been specified we'll use those to find the center of mass of the image (more on that in [[Detection Algorithms]]). Otherwise we'll use the horizontal and vertical alignments.
 
+[[focal-points.png|frame|alt=Default focal points if no other have been detected]]
+
 Let's say that for this image no focal points were found, so we'll use the vertical alignment to crop the height. Since we specified top alignment for this example, we'll crop 300px off the bottom of the image, similarly to this image:
 
 [[cropped_image.png|frame|alt=The image after trimming the bottom]]
@@ -31,3 +33,4 @@ Now that the image has the same proportion as the image we want, it's just a mat
 ### Flipping the Image
 
 If the desired dimensions feature negative numbers, thumbor will flip them around that direction. This means that negative width specifies horizontal flip, while negative height specifies vertical flip.
+
