@@ -20,7 +20,7 @@ For more options check the [[Configuration]] page.
 
 ## Production Environment
 
-Other than having the proper [[Configuration] file for your environment, we have some recommendations on how to run thumbor in production.
+Other than having the proper [[Configuration]] file for your environment, we have some recommendations on how to run thumbor in production.
 
 Our first recommendation is to run more than one instance of it. You can specify different ports using thumbor easily. This will make sure that your service stays responsive even if one of the processes die.
 
