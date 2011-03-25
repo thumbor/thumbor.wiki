@@ -24,15 +24,7 @@ This crop is performed before the rest of the operations, so it can be used as a
 
 ### Image Size
 
-The image size argument specifies the size of the image that will be returned by the service. Thumbor uses a smart algorithm to perform this operation.
-
-First it crops the original image to a size that has the same proportion as the desired size. Then it resizes the resulting picture to the desired size with no loss, since both sizes share the same proportion.
-
-Let's say we have an image with 800px of width and 600px of height (referred to as 800x600 from here onward) and we want a picture of size 400x150.
-
-The best way to get that would be to crop 300px of height from the original image, thus getting a new image that has size of 800x300. Now resizing that to 400x150 is just a matter of "halving" the image.
-
-Where we crop the 300px is just a matter of alignment as you'll see next.
+The image size argument specifies the size of the image that will be returned by the service. Thumbor uses smart [[Crop and resize algorithms]].
 
 If you omit one of the dimensions or use zero as a value (as in 300x, 300x0, x200, 0x200, and so on), Thumbor will determine that dimension as to be proportional to the original image. Say you have an 800x600 image and asks for a 400x0 image. Thumbor will infer that since 400 is half of 800, then the height you are looking for is half of 600, which is 300px.
 
