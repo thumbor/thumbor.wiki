@@ -23,3 +23,11 @@ Now all we need to do is cropping 300px of the picture height. To determine whet
 Let's say that for this image no focal points were found, so we'll use the vertical alignment to crop the height. Since we specified top alignment for this example, we'll crop 300px off the bottom of the image, similarly to this image:
 
 [[cropped_image.png|frame|alt=The image after trimming the bottom]]
+
+### Resizing the Image
+
+Now that the image has the same proportion as the image we want, it's just a matter of resizing it to the desired dimensions.
+
+### Flipping the Image
+
+If the desired dimensions feature negative numbers, thumbor will flip them around that direction. This means that negative width specifies horizontal flip, while negative height specifies vertical flip.
