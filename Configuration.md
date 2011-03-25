@@ -63,8 +63,8 @@ ENGINE = 'thumbor.engines.imagemagick'
 # more about detectors can be found in thumbor's docs
 # at https://github.com/globocom/thumbor/wiki
 DETECTORS = [
-    'thumbor.filters.face_detector',
-    'thumbor.filters.feature_detector'
+    'thumbor.detectors.face_detector',
+    'thumbor.detectors.feature_detector'
 ]
 
 # if you use face detection this is the file that
