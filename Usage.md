@@ -18,7 +18,7 @@ Using thumbor is really straightforward. There's a single endpoint for retrievin
 
 The manual crop is entirely optional. This is very useful for anyone that wants to provide custom real-time cropping capabilities to their users.
 
-The manual crop part of the url takes two points as arguments, separed by a comma. The first point is the left-top point of the cropping rectangle. The second point is the bottom-right point.
+The manual crop part of the url takes two points as arguments, separated by a colon. The first point is the left-top point of the cropping rectangle. The second point is the bottom-right point.
 
 This crop is performed before the rest of the operations, so it can be used as a _prepare_ step before resizing and smart-cropping. It is **very** useful when you just need to get that celebrity face on a big picture full of people, as an example.
 
