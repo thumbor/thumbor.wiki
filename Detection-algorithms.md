@@ -58,14 +58,6 @@ To determine the percentage we use simple math to figure how far from the top an
 **From the top**
 \[93 / 600 * 100 = 15.50%\]
 
-After determining that it is pretty easy to find the bottom, right percentages:
-
-**From the right**
-\[100 - 13.25 = 86.75\]
-
-**From the bottom**
-\[100 - 15.50 = 84.50\]
-
 Using the same example from the [[Crop and resize algorithms]] page, we need to crop 300px out of the height of the image. In possession of the percentages of crop above, we can calculate how much we need to crop out of the top and bottom with:
 
 **Top**
@@ -75,3 +67,13 @@ Using the same example from the [[Crop and resize algorithms]] page, we need to 
 \[300 - 40 = 260\]
 
 So, now we now we have to remove 40px out of the top of the picture and 260px out of the bottom of the picture. In an 800x600 picture, that means cropping from (0, 40) to (800, 340), resulting in an 800x300 px image.
+
+Had the algorithm decided to crop width instead, we would just use the left and right points, like this:
+
+**Left**
+\[300 * 15.50 / 100 ~= 47\]
+
+**Right** - just subtract left (47px) from the amount of crop (300px)
+\[300 - 47 = 253 \]
+
+In an image of 800x600, that means cropping from (47, 0) to (547, 600), resulting in a 500x600 px image. This would not be the case for this image, though.
