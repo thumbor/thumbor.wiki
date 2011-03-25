@@ -34,6 +34,12 @@ The best way to get that would be to crop 300px of height from the original imag
 
 Where we crop the 300px is just a matter of alignment as you'll see next.
 
+If you omit one of the dimensions or use zero as a value (as in 300x, 300x0, x200, 0x200, and so on), Thumbor will determine that dimension as to be proportional to the original image. Say you have an 800x600 image and asks for a 400x0 image. Thumbor will infer that since 400 is half of 800, then the height you are looking for is half of 600, which is 300px.
+
+If you use 0x0, Thumbor will use the original size of the image and thus won't do any cropping or resizing.
+
+**The default value (in case it is omitted) for this option is to use the same size as the original image.**
+
 ### Horizontal Align
 
 As was explained above, unless the image is of the same proportion as the desired size, some cropping will need to occur.
@@ -50,7 +56,7 @@ The possible values for this option are:
 
 It is important to notice that this option is useless in case of the image being vertically trimmed, since Thumbor's cropping algorithm only crops in one direction.
 
-**The default value (in case it is ommitted) for this option is "center".**
+**The default value (in case it is omitted) for this option is "center".**
 
 ### Vertical Align
 
@@ -66,4 +72,4 @@ The possible values for this option are:
 
 It is important to notice that this option is useless in case of the image being horizontally trimmed, since Thumbor's cropping algorithm only crops in one direction.
 
-**The default value (in case it is ommitted) for this option is "middle".**
+**The default value (in case it is omitted) for this option is "middle".**
