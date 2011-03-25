@@ -53,7 +53,15 @@ After finding the center of mass we can use it as the focal point for cropping. 
 To determine the percentage we use simple math to figure how far from the top and the left side the _center of mass_ is:
 
 **From the left**
-\[106 / 800 = 0.1325 = 13.25%\]
+\[106 / 800 * 100 = 13.25\]
 
 **From the top**
-\[93 / 600 = 0.155 = 15.50%\]
+\[93 / 600 * 100 = 15.50%\]
+
+After determining that it is pretty easy to find the bottom, right percentages:
+
+**From the right**
+\[100 - 13.25 = 86.75\]
+
+**From the bottom**
+\[100 - 15.50 = 84.50\]
