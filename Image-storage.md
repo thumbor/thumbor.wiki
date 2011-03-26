@@ -18,7 +18,7 @@ The thumbor team strongly advises the usage of Redis as a storage, since it is *
 
 Redis eliminates the risks of locks as well. In order to use the redis storage set the configuration option of **_STORAGE_** to 'thumbor.storages.redis'.
 
-You also need to configure the redis connection information using the REDIS_STORAGE_SERVER, like this:
+You also need to configure the redis connection information using the **_REDIS_STORAGE_SERVER_**, like this:
 
 ```python
 REDIS_STORAGE_SERVER = {
@@ -27,3 +27,13 @@ REDIS_STORAGE_SERVER = {
     'db': 0
 })
 ```
+
+## Custom Storages
+
+If the built-in storages do not suit your needs, you can always implement your own storage and use it in the **_STORAGE_** configuration.
+
+All you have to do is create a class called Storage that inherits from BaseStorage in your module, as can be seen in [[https://github.com/globocom/thumbor/blob/master/thumbor/storages/file_storage.py]].
+
+This class should implement the get and put methods.
+
+`get(path)` retrieves an image from the storage and `put(path, bytes)` saves the image to the storage.
