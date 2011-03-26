@@ -1,4 +1,4 @@
-thumbor tries to perform the least amount of cropping possible to resize your image to the exact size you specified, without changing the aspect of it.
+thumbor performs the least amount of cropping possible to resize your image to the exact size you specified, without changing it's aspect ratio.
 
 ### Cropping the image
 
@@ -9,11 +9,9 @@ Consider an 800x600 (width x height, in pixels) image and say we want a 400x150 
 \[800 / 600 = 1.333\]
 \[400 / 150 = 2.666\]
 
-Now that they don't match, thumbor defines if the image needs horizontal or vertical cropping. We never crop both ways, since we don't need to. Here's an example of how thumbor would crop width or height using centered alignment:
+Now that they don't match, thumbor defines if the image needs horizontal or vertical cropping. We never crop both ways, since it's not needed.
 
-[[crop-width-height.png|frame|alt=How horizontal and vertical cropping affect the image]]
-
-So, in our example to get an image of the same proportion of the target one we need to get the picture height to be 300px (800 is to X as 400 is to 150):
+So, in our example to get an image of the same proportion of the target one, we need to get the picture height to be 300px (800 is to X as 400 is to 150):
 
 \[x = 800 * 150 / 400\]
 \[x = 300\]
@@ -22,9 +20,13 @@ Now all we need to do is cropping 300px of the picture height. To determine whet
 
 [[focal-points.png|frame|alt=Default focal points if no other have been detected]]
 
-Let's say that for this image no focal points were found, so we'll use the vertical alignment to crop the height. Since we specified top alignment for this example, we'll crop 300px off the bottom of the image, similarly to this image:
+Let's say that for this image no focal points were found, so we'll use the vertical alignment to crop the height. Since we specified middle alignment for this example, we'll crop off 150px from the top and 150px from the bottom of the image, similarly to this image:
 
-[[cropped_image.png|frame|alt=The image after trimming the bottom]]
+[[cropped_image.png|frame|alt=The image after trimming the top and bottom]]
+
+Here's an example of how thumbor would crop width or height using centered alignment:
+
+[[crop-width-height.png|frame|alt=How horizontal and vertical cropping affect the image]]
 
 ### Resizing the Image
 
