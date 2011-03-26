@@ -1,4 +1,22 @@
-thumbor comes pre-packaged with http and filesystem loaders. If those do not meet your needs you can implement a new image loader.
+## Pre-packaged loaders
+
+thumbor comes pre-packaged with http and filesystem loaders.
+
+### Http loader
+
+The http loader gets the original image portion of the URI and performs an HTTP GET to it. It then returns the image's string representation.
+
+The http loader uses the _**ALLOWED_SOURCES**_ configuration to determine whether or not an image is from a trusted source and can thus be loaded.
+
+### File loader
+
+The file loader gets the original image portion of the URI and retrieves the file from the file system from a known path specified by the _**FILE_LOADER_ROOT_PATH**_ configuration.
+
+It joins the specified path with a configurable root path and reads the image file if it exists.
+
+## Custom loaders
+
+If thumbor image loaders do not meet your needs you can implement a new image loader.
 
 The structure of the module you should implement can be seen in the http loader at [[https://github.com/globocom/thumbor/blob/master/thumbor/loaders/http_loader.py]].
 
