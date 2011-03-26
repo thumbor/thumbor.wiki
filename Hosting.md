@@ -1,4 +1,4 @@
-Let's see how would you run thumbor in the different possible environments you would run it.
+Let's see how would you run thumbor in different environments.
 
 ## Development Environment
 
@@ -24,7 +24,7 @@ Other than having the proper [[Configuration]] file for your environment, we hav
 
 Our first recommendation is to run more than one instance of it. You can specify different ports using thumbor easily. This will make sure that your service stays responsive even if one of the processes die.
 
-We also recommend having some form of load balance that distributes the load between the aforementioned processes. We are using NGINX to do it, but there are more sophisticated load balance softwares around. thumbor supports health checking under the /healthcheck URI if you need to use it.
+We also recommend having some form of load balance that distributes the load between the aforementioned processes. We are using NGINX to do it, but there are more sophisticated load balance softwares around. thumbor supports health checking under the `/healthcheck` URI if you need to use it.
 
 Other than that, you run it using the thumbor console app specifying the arguments, like this:
 
@@ -32,7 +32,7 @@ Other than that, you run it using the thumbor console app specifying the argumen
 thumbor --port=8888 --conf="~/mythumbor.conf"
 ```
 
-We recommend using an application such as Supervisor (http://supervisord.org/index.html) to monitor your services. An example of a supervisord.conf file would be:
+We recommend using an application such as Supervisor ([[http://supervisord.org/index.html]]) to monitor your services. An example of a `supervisord.conf` file would be:
 
 ```supervisor
 [supervisord]
@@ -61,4 +61,4 @@ stderr_logfile_maxbytes=1MB
 stderr_logfile_backups=10
 ```
 
-This configuration file makes sure that supervisor starts 4 processes of thumbor on the 8000, 8001, 8002 and 8003 ports, each with a different configuration file (thumbor8000.conf, thumbor8001.conf, thumbor8002.conf, thumbor8003.conf all under /etc folder). The other settings are optional, but if you need help with supervisor's settings it has extensive documentation online (http://supervisord.org/introduction.html).
+This configuration file makes sure that supervisor starts 4 processes of thumbor on the 8000, 8001, 8002 and 8003 ports, each with a different configuration file (thumbor8000.conf, thumbor8001.conf, thumbor8002.conf, thumbor8003.conf all under /etc folder). The other settings are optional, but if you need help with supervisor's settings it has extensive documentation online ([[http://supervisord.org/introduction.html]]).
