@@ -8,7 +8,7 @@ The http loader gets the original image portion of the URI and performs an HTTP 
 
 The http loader uses the _**ALLOWED_SOURCES**_ configuration to determine whether or not an image is from a trusted source and can thus be loaded.
 
-To use it you should set the _**LOADER**_ configuration to 'thumbor.loaders.http_loader'.
+To use it you should set the _**LOADER**_ configuration to _**'thumbor.loaders.http_loader'**_.
 
 ### File loader
 
@@ -16,7 +16,7 @@ The file loader gets the original image portion of the URI and retrieves the fil
 
 It joins the specified path with a configurable root path and reads the image file if it exists.
 
-To use it you should set the _**LOADER**_ configuration to 'thumbor.loaders.file_loader'.
+To use it you should set the _**LOADER**_ configuration to _**'thumbor.loaders.file_loader'**_.
 
 ## Custom loaders
 
