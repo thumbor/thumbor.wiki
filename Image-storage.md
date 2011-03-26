@@ -10,13 +10,13 @@ thumbor can store original images in the filesystem. This can potentially lead t
 
 The file store uses the _**FILE_STORAGE_ROOT_PATH**_ configuration to save the images. It then joins the original image part of the URI to create the proper path to store the image in the filesystem.
 
-To use the filesystem storage set the configuration option of **_STORAGE_** to 'thumbor.storages.file_storage'.
+To use the filesystem storage set the configuration option of **_STORAGE_** to _**'thumbor.storages.file_storage'**_.
 
 ### Redis Storage
 
 The thumbor team strongly advises the usage of Redis as a storage, since it is **REALLY** fast and has built-in features that help us invalidate old image originals.
 
-Redis eliminates the risks of locks as well. In order to use the redis storage set the configuration option of **_STORAGE_** to 'thumbor.storages.redis'.
+Redis eliminates the risks of locks as well. In order to use the redis storage set the configuration option of **_STORAGE_** to _**'thumbor.storages.redis'**_.
 
 You also need to configure the redis connection information using the **_REDIS_STORAGE_SERVER_**, like this:
 
