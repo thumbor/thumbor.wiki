@@ -92,6 +92,6 @@ If we were cropping _300px_ of the width instead, we would crop left and right a
 
 **Left** - \(300 * 6.50 / 100 ~= 20\)
 
-**Right** - just subtract left (_20px_) from the amount of crop (_300px_) - \(300 - 20 = 280\]
+**Right** - just subtract left (_20px_) from the amount of crop (_300px_) - \(300 - 20 = 280\)
 
 In an image of _800x600_, that means cropping from _(20, 0)_ to _(520, 600)_, resulting in a _500x600px_ image.
