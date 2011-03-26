@@ -4,7 +4,7 @@ thumbor comes pre-packaged with two focal-point detection algorithms: facial and
 
 ## Facial Detection
 
-thumbor uses OpenCV to detect faces. OpenCV returns the rectangle coordinates for the faces it identifies. Thumbor supports changing the file that OpenCV uses for identifying faces. We can see the algorithm in action below:
+thumbor uses OpenCV([[http://opencv.willowgarage.com/]]) to detect faces. OpenCV returns the rectangle coordinates for the faces it identifies. Thumbor supports changing the file that OpenCV uses for identifying faces. We can see the algorithm in action below:
 
 [[face_detection_original.jpg|frame|alt=Original image]]
 [[face_detection_alt.jpg|frame|alt=The areas identified by haarcascade_frontalface_alt.xml]]
@@ -61,7 +61,7 @@ In an image of _800x600_, that means cropping from _(47, 0)_ to _(547, 600)_, re
 
 ## Feature Detection
 
-If no faces are found in the picture, we still try to find important features in the image, provided by the Good Features to Track Algorithm in OpenCV (http://bit.ly/evAU95).
+If no faces are found in the picture, we still try to find important features in the image, provided by the Good Features to Track Algorithm in OpenCV ([[http://bit.ly/evAU95]]).
 
 According to OpenCV documentation, this algorithm finds _"important"_ corners in the image. It then returns a list of _(x, y)_ values being _x_ the horizontal coordinate and _y_ the vertical one.
 
