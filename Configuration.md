@@ -12,15 +12,19 @@ thumbor --help
 
 ### -i or --ip
 
-The address that Tornado will listen for incoming request. It defaults to 0.0.0.0 (listening on all adresses).
+The address that Tornado will listen for incoming request. It defaults to _0.0.0.0_ (listening on localhost and current IP).
 
 ### -p or --port
 
-The port that Tornado will listen for incoming request. It defaults to 8888.
+The port that Tornado will listen for incoming request. It defaults to _8888_.
 
 ### -c or --conf
 
 The full path for the configuration file for this server.
+
+### -l or --log-level
+
+the log level to be used. Possible values are: _debug_, _info_, _warning_, _error_, _critical_ or _notset_. It defaults to _warning_.
 
 ## Configuration File
 
@@ -40,7 +44,7 @@ MAX_HEIGHT = 800
 
 # the quality of the generated image
 # this option can vary widely between
-# imaging engines
+# imaging engines and is used only on jpeg images
 QUALITY = 80
 
 # the way images are to be loaded
@@ -51,7 +55,7 @@ STORAGE = 'thumbor.storages.redis_storage'
 
 # if you are using the file storage, this is
 # the path where files will get saved
-FILE_STORAGE_ROOT_PATH = /tmp
+FILE_STORAGE_ROOT_PATH = '/tmp'
 
 # if you are using the Redis storage, these are
 # the connection options to Redis Server.
@@ -69,7 +73,7 @@ ENGINE = 'thumbor.engines.imagemagick'
 # this is not a required option since
 # thumbor should be able to find magickwand
 # on its own
-#MAGICKWAND_PATH = []
+MAGICKWAND_PATH = []
 
 # detectors to use to find Focal Points in the image
 # more about detectors can be found in thumbor's docs
@@ -84,5 +88,5 @@ DETECTORS = [
 # fine, so change this at your own peril.
 # if you set a relative path it will be relative to
 # the thumbor/detectors/face_detector folder
-#FACE_DETECTOR_CASCADE_FILE = 'haarcascade_frontface_alt.xml'
+FACE_DETECTOR_CASCADE_FILE = 'haarcascade_frontface_alt.xml'
 ```
