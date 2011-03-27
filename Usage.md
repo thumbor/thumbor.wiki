@@ -84,7 +84,7 @@ If you use the HTTP loader, this option corresponds to the image complete URI.
 
 If you use the Filesystem loader, this option corresponds to the path of the image from the images root.
 
-You can learn more about the loaders in the [[Image Loaders]] page.
+You can learn more about the loaders in the [[Image Loader]] page.
 
 ## Metadata Endpoint
 
