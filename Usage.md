@@ -94,7 +94,7 @@ After the processing is finished, it returns a json object containing metadata o
 
 The json looks like this:
 
-```json
+```javascript
 {
     thumbor: {
         source: {
