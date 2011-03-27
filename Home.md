@@ -42,6 +42,6 @@ Thumbor is licensed under the MIT License:
 * [[Crop and Resize Algorithms]]
 * [[Detection Algorithms]]
 * [[Custom Detection]]
-* [[Image Loaders]]
+* [[Image Loader]]
 * [[Image Storage]]
 * [[Logging and Signals]]
