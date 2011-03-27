@@ -4,16 +4,16 @@ thumbor comes pre-packaged with two focal-point detection algorithms: facial and
 
 ## Facial Detection
 
-thumbor uses OpenCV([[http://opencv.willowgarage.com/]]) to detect faces. OpenCV returns the rectangle coordinates for the faces it identifies. Thumbor supports changing the file that OpenCV uses for identifying faces. We can see the algorithm in action below:
+thumbor uses OpenCV ([[http://opencv.willowgarage.com/]]) to detect faces. OpenCV returns the rectangle coordinates for the faces it identifies. Thumbor supports changing the file that OpenCV uses for identifying faces. We can see the algorithm in action below:
 
 [[face_detection_original.jpg|frame|alt=Original image]]
-[[face_detection_alt.jpg|frame|alt=The areas identified by haarcascade_frontalface_alt.xml]]
+[[face_detection_alt.jpg|frame|alt=Red rectangles are the areas identified as faces]]
 
 After retrieving these squares from OpenCV, thumbor calculates the _center of mass_ of the image using _weighted average_.
 
 Consider that OpenCV returned 3 squares at _(10, 10, 100, 100)_, _(150, 100, 100, 100)_, _(300, 300, 80, 50)_, being _(x, y, width, height)_, as such:
 
-[[faces_found_example.png|frame|alt=Faces at 10, 10 - 150, 100 - 300, 300]]
+[[faces_found_example.png|frame|alt=Faces at 10x10, 150x100, 300x300]]
 
 In order to find the _center of mass_ for all the faces, we must first find the center and weight of each rectangle. We define weight in this scenario as the area of the rectangle.
 
@@ -39,36 +39,36 @@ After finding the center of mass we can use it as the focal point for cropping. 
 
 To determine the percentage we use simple math to figure how far from the top and the left side the _center of mass_ is:
 
-**From the left** - \(106 / 800 * 100 = 13.25\)
+**From the left** - \(106 / 800 * 100 = 13.25\%\)
 
-**From the top** - \(93 / 600 * 100 = 15.50%\)
+**From the top** - \(93 / 600 * 100 = 15.50\%\)
 
 Using the same example from the [[Crop and resize algorithms]] page, we need to crop _300px_ out of the height of the image. In possession of the percentages of crop above, we can calculate how much we need to crop out of the top and bottom with:
 
-**Top** - \(300 * 13.25 / 100 ~= 40\)
+**Top** - \(300 * 0.155 ~= 46\)
 
-**Bottom** - just subtract top (_40px_) from the amount of crop (_300px_) - \(300 - 40 = 260\)
+**Bottom** - just subtract top (_46px_) from the amount of crop (_300px_) - \(300 - 46 = 254\)
 
-So, now we now we have to remove _40px_ out of the top of the picture and _260px_ out of the bottom of the picture. In an _800x600_ picture, that means cropping from _(0, 40)_ to _(800, 340)_, resulting in an _800x300px_ image.
+So, now we now we have to remove _46px_ out of the top of the picture and _254px_ out of the bottom of the picture. In an _800x600_ picture, that means cropping from _(0, 46)_ to _(800, 346)_, resulting in an _800x300px_ image.
 
-Had the algorithm decided to crop width instead, we would just use the left and right points, like this:
+Assuming we would crop 300px horizontally, the cropping would be:
 
-**Left** - \(300 * 15.50 / 100 ~= 47\)
+**Left** - \(300 * 0.135 ~= 40\)
 
-**Right** - just subtract left (_47px_) from the amount of crop (_300px_) - \(300 - 47 = 253\)
+**Right** - just subtract left (_40px_) from the amount of crop (_300px_) - \(300 - 40 = 260\)
 
-In an image of _800x600_, that means cropping from _(47, 0)_ to _(547, 600)_, resulting in a _500x600px_ image. This would not be the case for this image, though.
+In an image of _800x600_, that means cropping from _(40, 0)_ to _(540, 600)_, resulting in a _500x600px_ image. This would not be the case for this image, though.
 
 ## Feature Detection
 
 If no faces are found in the picture, we still try to find important features in the image, provided by the Good Features to Track Algorithm in OpenCV ([[http://bit.ly/evAU95]]).
 
-According to OpenCV documentation, this algorithm finds _"important"_ corners in the image. It then returns a list of _(x, y)_ values being _x_ the horizontal coordinate and _y_ the vertical one.
+According to OpenCV documentation, this algorithm finds _"important"_ corners in the image. It then returns a list of _(x, y)_ values.
 
 We can see the detection taking place in the following images:
 
 [[feature_detection_original.jpg|frame|alt=Original image]]
-[[feature_detection.jpg|frame|alt=The areas identified by the good features algorithm]]
+[[feature_detection.jpg|frame|alt=The points identified by the good features algorithm]]
 
 The cropping based in these features is analogous to the face one, except that all points have a weight of **_1.0_** and are already their centers.
 
@@ -76,13 +76,13 @@ Let's consider that we found **3** feature points: _10x15_, _30x40_, _25x60_. To
 
 Given an image of _800x600_ and a center of mass of _22x39_, let's find the left and top percentages:
 
-**From the left** - \(22 / 800 * 100 = 2.75\)
+**From the left** - \(22 / 800 * 100 = 2.75\%\)
 
-**From the top** - \(93 / 600 * 100 = 6.50%\)
+**From the top** - \(93 / 600 * 100 = 6.50\%\)
 
 Assuming we are cropping _300px_ of the height, we'll crop top and bottom according to:
 
-**Top** - \(300 * 2.75 / 100 ~= 9\)
+**Top** - \(300 * 0.0275 ~= 9\)
 
 **Bottom** - just subtract top (_9px_) from the amount of crop (_300px_) - \(300 - 9 = 291\)
 
@@ -90,7 +90,7 @@ In an image of _800x600_, that means cropping from _(0, 9)_ to _(800, 309)_, res
 
 If we were cropping _300px_ of the width instead, we would crop left and right according to:
 
-**Left** - \(300 * 6.50 / 100 ~= 20\)
+**Left** - \(300 * 0.065 ~= 20\)
 
 **Right** - just subtract left (_20px_) from the amount of crop (_300px_) - \(300 - 20 = 280\)
 
