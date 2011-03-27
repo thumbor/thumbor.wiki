@@ -108,7 +108,7 @@ The json looks like this:
 {
     thumbor: {
         source: {
-            url: "some/path/to/image.jpg",
+            url: "path/to/my/nice/image.jpg",
             width: 800,
             height: 600
         },
