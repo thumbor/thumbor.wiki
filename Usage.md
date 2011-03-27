@@ -90,7 +90,17 @@ You can learn more about the loaders in the [[Image Loaders]] page.
 
 The metadata endpoint has **ALL** the options that the image one has, but instead of actually performing the operations in the image, it just simulates the operations.
 
-After the processing is finished, it returns a json object containing metadata on the image and the operations that would have been performed.
+Since it has the same options as the other endpoint, we won't repeat all of them. To use the metadata endpoint, just add a _**/meta**_ in the beggining of the url.
+
+Say we have the following crop URL:
+
+http://my-server.thumbor.org/300x200/left/top/smart/path/to/my/nice/image.jpg
+
+If we want the metadata on what thumbor would do, just change the url to be
+
+http://my-server.thumbor.org**/meta**/300x200/left/top/smart/path/to/my/nice/image.jpg
+
+After the processing is finished, thumbor will return a json object containing metadata on the image and the operations that would have been performed.
 
 The json looks like this:
 
