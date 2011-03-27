@@ -1,8 +1,8 @@
 # Usage
 
-Using thumbor is really straightforward. There's a single endpoint for retrieving images. It is a **VERY** configurable endpoint, though.
+Using thumbor is really straightforward. thumbor offers one endpoint for retrieving the image and a very similar endpoint to retrieve metadata.
 
-## Endpoint Form
+## Image Endpoint
 
 > **http://_<thumbor-server>_/AxB:CxD/-Ex-F/HALIGN/VALIGN/SMART/_<image-uri>_**
 
@@ -85,3 +85,39 @@ If you use the HTTP loader, this option corresponds to the image complete URI.
 If you use the Filesystem loader, this option corresponds to the path of the image from the images root.
 
 You can learn more about the loaders in the [[Image Loaders]] page.
+
+## Metadata Endpoint
+
+The metadata endpoint has **ALL** the options that the image one has, but instead of actually performing the operations in the image, it just simulates the operations.
+
+After the processing is finished, it returns a json object containing metadata on the image and the operations that would have been performed.
+
+The json looks like this:
+
+```json
+{
+    thumbor: {
+        source: {
+            url: "some/path/to/image.jpg",
+            width: 800,
+            height: 600
+        },
+        operations: [
+            {
+                type: "crop",
+                left: 10,
+                top: 10,
+                right: 300,
+                bottom: 200
+            },
+            {
+                type: "resize",
+                width: 300,
+                height: 200
+            },
+            { type: "flip_horizontally" },
+            { type: "flip_vertically" }
+        ]
+    }
+}
+```
