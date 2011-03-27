@@ -94,11 +94,11 @@ Since it has the same options as the other endpoint, we won't repeat all of them
 
 Say we have the following crop URL:
 
-http://my-server.thumbor.org/300x200/left/top/smart/path/to/my/nice/image.jpg
+http://my-server.thumbor.org/-300x-200/left/top/smart/path/to/my/nice/image.jpg
 
 If we want the metadata on what thumbor would do, just change the url to be
 
-http://my-server.thumbor.org**/meta**/300x200/left/top/smart/path/to/my/nice/image.jpg
+http://my-server.thumbor.org**/meta**/-300x-200/left/top/smart/path/to/my/nice/image.jpg
 
 After the processing is finished, thumbor will return a json object containing metadata on the image and the operations that would have been performed.
 
