@@ -24,7 +24,7 @@ The full path for the configuration file for this server.
 
 ### -l or --log-level
 
-the log level to be used. Possible values are: _debug_, _info_, _warning_, _error_, _critical_ or _notset_. It defaults to _warning_.
+The log level to be used. Possible values are: _debug_, _info_, _warning_, _error_, _critical_ or _notset_. More on that at [[http://docs.python.org/library/logging.html]]. It defaults to _warning_.
 
 ## Configuration File
 
