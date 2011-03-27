@@ -8,7 +8,9 @@ thumbor comes with filesytem and redis storages.
 
 thumbor can store original images in the filesystem. This can potentially lead to file locks, but no extensive testing has been done to confirm it.
 
-The file store uses the _**FILE_STORAGE_ROOT_PATH**_ configuration to save the images. It then joins the original image part of the URI to create the proper path to store the image in the filesystem.
+The file storage uses the _**FILE_STORAGE_ROOT_PATH**_ configuration to save the images. It then joins the original image part of the URI to create the proper path to store the image in the filesystem.
+
+There's a _**STORAGE_EXPIRATION_SECONDS**_ option that will determine the time in seconds that a file is considered to be expired. When a file is expired, thumbor will try to retrieve the file using the specified [[Image Loader]].
 
 To use the filesystem storage set the configuration option of **_STORAGE_** to _**'thumbor.storages.file_storage'**_.
 
@@ -27,6 +29,8 @@ REDIS_STORAGE_SERVER = {
     'db': 0
 })
 ```
+
+There's a _**STORAGE_EXPIRATION_SECONDS**_ option that will determine the time in seconds that a file is considered to be expired. When a file is expired, thumbor will try to retrieve the file using the specified [[Image Loader]].
 
 ## Custom Storages
 
