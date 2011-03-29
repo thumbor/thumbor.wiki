@@ -21,4 +21,5 @@ That URL would show an image of the big brother brasil participants in 300x200 u
 * [[Image Loader]]
 * [[Image Storage]]
 * [[Logging and Signals]]
+* [[Release Notes]]
 * [[Licensing]]
