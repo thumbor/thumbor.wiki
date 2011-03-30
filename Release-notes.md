@@ -1,10 +1,10 @@
 ## Stable Releases
 
-* **thumbor** - 0.3.0 - [[http://pypi.python.org/pypi/thumbor/0.3.0]] (STABLE)
+* **thumbor** - 0.4.0 - [[http://pypi.python.org/pypi/thumbor/0.4.0]] (STABLE)
 
 ## thumbor Releases
 
-### 0.3.1 - UPCOMING RELEASE
+### 0.4.0 - [[http://pypi.python.org/pypi/thumbor/0.4.0]]
 
 * [Ticket #2 - Command-line application to generate urls](https://github.com/globocom/thumbor/issues#issue/2)
 
