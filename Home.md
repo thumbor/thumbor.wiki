@@ -15,14 +15,11 @@ The safe url for the above URL would look like (check [[Security]] for more deta
 **http://<thumbor-server>/K97LekICOXT9MbO3X1u8BB.../s.glbimg.com/et/bb/f/original/2011/03/24/VN0JiwzmOw0b0lg.jpg**
 
 * [[Usage]]
-* [[Requirements]]
-* [[Installing]]
-* [[Security]]
-* [[Running]]
-* [[Hosting]]
+* [[Requirements]] and [[Installing]]
+* [[Security]] and [[Libraries]]
+* [[Running]] and [[Hosting]]
 * [[Configuration]]
-* [[Crop and Resize Algorithms]]
-* [[Detection Algorithms]]
+* [[Crop and Resize Algorithms]] and [[Detection Algorithms]]
 * [[Custom Detection]]
 * [[Image Loader]]
 * [[Image Storage]]
