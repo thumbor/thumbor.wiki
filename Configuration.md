@@ -97,5 +97,7 @@ SECURITY_KEY="MY_SECURE_KEY"
 
 # if you enable this, the unencrypted URL won't be enabled
 # and thumbor will return 404 if users try to access it
+# IT IS VERY ADVISED TO SET THIS TO TRUE TO STOP URL
+# TAMPERING FROM MALICIOUS USERS
 SECURE_URL_ONLY=False
 ```
