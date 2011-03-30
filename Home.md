@@ -9,7 +9,7 @@ Using thumbor is very easy (after it is running). All you have to do is access i
 **http://<thumbor-server>/300x200/smart/s.glbimg.com/et/bb/f/original/2011/03/24/VN0JiwzmOw0b0lg.jpg**
 
 That URL would show an image of the big brother brasil participants in 300x200 using smart crop. There are several other options to the image URL configuration. You can check them in the [[Usage]] page.
-
+ 
 The safe url for the above URL would look like (check [[Security]] for more details):
 
 **http://<thumbor-server>/K97LekICOXT9MbO3X1u8BB.../s.glbimg.com/et/bb/f/original/2011/03/24/VN0JiwzmOw0b0lg.jpg**
