@@ -1,20 +1,20 @@
-# Stable Releases
+## Stable Releases
 
 * **thumbor** - 0.3.0 - [[http://pypi.python.org/pypi/thumbor/0.3.0]] (STABLE)
 
-# thumbor Releases
+## thumbor Releases
 
-## 0.3.1 - UPCOMING RELEASE
+### 0.3.1 - UPCOMING RELEASE
 
 * [Ticket #2 - Command-line application to generate urls](https://github.com/globocom/thumbor/issues#issue/2)
 
-## 0.3.0 - [[http://pypi.python.org/pypi/thumbor/0.3.0]]
+### 0.3.0 - [[http://pypi.python.org/pypi/thumbor/0.3.0]]
 
 * [Ticket #1 - URL Cryptography Support](https://github.com/globocom/thumbor/issues#issue/1) (FIXED)
 * Internal logic refactored.
 
-# Python Toolkit Releases
+## Python Toolkit Releases
 
-## 0.1.0 - FIRST RELEASE
+### 0.1.0 - FIRST RELEASE
 
 * [Ticket #3 - Python toolkit](https://github.com/globocom/thumbor/issues#issue/3)
