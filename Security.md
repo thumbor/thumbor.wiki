@@ -31,3 +31,30 @@ The process is very straightforward. The web server that has the page using thum
 The secure endpoint looks like this: `/<some encrypted base64 string>/path/to/image.jpg`.
 
 We keep the original path in the url for SEO reasons. thumbor also stores a hash of the original image path in the encrypted string. This serves the purpose of stopping users from using a valid encrypted options string with a different image then the one originally intended.
+
+### Encryption method
+
+We intend to supply toolkits in many languages that automate the encryption process, but we might need help from the community in this direction.
+
+Let's use as an example the url `http://some.server.com/300x200/smart/path/to/image.jpg`.
+
+In order to convert that to a "safe" url, we must encrypt the part `/300x200/smart` and also add to that a hash of the image path `/path/to/image.jpg`:
+
+1 Calculate the security key using the same **SECURITY_KEY** as thumbor server. The actual key is calculated concatenating the specified key as many times as needed to complete 24 characters.
+1 Generate an md5 hash of the image path into an `image_hash` variable.
+1 Append the `image_hash` to the end of the configurations url into an `options_url` variable (i.e.: /300x200/smart/my_image_hash).
+1 Encrypt the `options_url` string using the TripleDes algorithm with the 24-bit key into an `encrypted` variable.
+1 Encode the `encrypted` string using base64-encoding into an `encrypted_options` variable.
+1 Append the original image url to the `encrypted_options`, like: `/sjkqjjriqwirisjdfjaskdasjdsad/path/to/image.jpg`.
+
+That last step gets you the actual safe URL. thumbor uses `urlsafe_b64decode` method of the native python's base64 module. This method replaces some characters in the base64 string so it becomes more url friendly.
+
+The description of this method is: [reference](http://docs.python.org/library/base64.html)
+
+```
+**base64.urlsafe_b64encode(s)**
+Encode string s using a URL-safe alphabet, which substitutes - instead of + and _ instead of / in the standard Base64 alphabet. The result can still contain =.
+
+**base64.urlsafe_b64decode(s)**
+Decode string s using a URL-safe alphabet, which substitutes - instead of + and _ instead of / in the standard Base64 alphabet.
+```
