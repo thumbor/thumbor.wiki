@@ -1,31 +1,3 @@
-Configuring thumbor is divided between run-time configuration and the Server arguments.
-
-## thumbor Server Configuration
-
-Running thumbor Server is as easy as typing "thumbor" (considering you went through the proper [[Installing]] procedures).
-
-The Server application takes some parameters that will help you tailor the thumbor Server to your needs. If you want to find out what the thumbor Server arguments are, just type:
-
-```bash
-thumbor --help
-```
-
-### -i or --ip
-
-The address that Tornado will listen for incoming request. It defaults to _0.0.0.0_ (listening on localhost and current IP).
-
-### -p or --port
-
-The port that Tornado will listen for incoming request. It defaults to _8888_.
-
-### -c or --conf
-
-The full path for the configuration file for this server.
-
-### -l or --log-level
-
-The log level to be used. Possible values are: _debug_, _info_, _warning_, _error_, _critical_ or _notset_. More on that at [[http://docs.python.org/library/logging.html]]. It defaults to _warning_.
-
 ## Configuration File
 
 thumbor's configuration file is just a regular python script. Tornado loads it and places the specified options under the Tornado.options.options dictionary.
