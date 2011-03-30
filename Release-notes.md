@@ -1,4 +1,8 @@
-# Thumbor Releases
+# Stable Releases
+
+* **thumbor** - 0.3.0 - [[http://pypi.python.org/pypi/thumbor/0.3.0]] (STABLE)
+
+# thumbor Releases
 
 ## 0.3.1 - UPCOMING RELEASE
 
