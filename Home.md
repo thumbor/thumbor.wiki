@@ -12,7 +12,7 @@ That URL would show an image of the big brother brasil participants in 300x200 u
 
 The safe url that corresponds to the above URL is:
 
-**http://<thumbor-server>/K97LekICOXT9MbO3X1u8rjwNwaQuf3Gw3BBBmlXYagUDlFhU7WxwyNkXjOYaAZJinkOZ8bM_oEg=/smart/s.glbimg.com/et/bb/f/original/2011/03/24/VN0JiwzmOw0b0lg.jpg**
+**http://<thumbor-server>/K97LekICOXT9MbO3X1u8BB.../smart/s.glbimg.com/et/bb/f/original/2011/03/24/VN0JiwzmOw0b0lg.jpg**
 
 * [[Usage]]
 * [[Requirements]]
