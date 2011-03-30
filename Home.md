@@ -14,6 +14,7 @@ That URL would show an image of the big brother brasil participants in 300x200 u
 * [[Requirements]]
 * [[Installing]]
 * [[Security]]
+* [[Running]]
 * [[Hosting]]
 * [[Configuration]]
 * [[Crop and Resize Algorithms]]
