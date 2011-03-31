@@ -6,9 +6,9 @@ It also features a VERY smart detection of important points in the image for bet
 
 Using thumbor is very easy (after it is running). All you have to do is access it using an URL for an image, like this:
 
-**http://<thumbor-server>/300x200/smart/s.glbimg.com/et/bb/f/original/2011/03/24/VN0JiwzmOw0b0lg.jpg**
+**http://<thumbor-server>/unsafe/300x200/smart/s.glbimg.com/et/bb/f/original/2011/03/24/VN0JiwzmOw0b0lg.jpg**
 
-That URL would show an image of the big brother brasil participants in 300x200 using smart crop. There are several other options to the image URL configuration. You can check them in the [[Usage]] page.
+That URL would show an image of the big brother brasil participants in 300x200 using smart crop. There are several other options to the image URL configuration. You can check them in the [[Usage]] page. For more details on the /unsafe part of the URL, check the [[Security]] page.
  
 The safe url for the above URL would look like (check [[Security]] for more details):
 
