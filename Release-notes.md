@@ -1,8 +1,12 @@
 ## Stable Releases
 
-* **thumbor** - 0.4.1 - [[http://pypi.python.org/pypi/thumbor/0.4.1]] (STABLE)
+* **thumbor** - 0.5.0 - [[http://pypi.python.org/pypi/thumbor/0.5.0]] (STABLE)
 
 ## thumbor Releases
+
+### 0.5.0 - [[http://pypi.python.org/pypi/thumbor/0.5.0]]
+
+* [Ticket #5 - Switch the unencrypted URL to be /unsafe and the encrypted to be the default](https://github.com/globocom/thumbor/issues#issue/5)
 
 ### 0.4.1 - [[http://pypi.python.org/pypi/thumbor/0.4.1]]
 
