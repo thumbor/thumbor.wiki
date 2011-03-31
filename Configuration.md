@@ -65,11 +65,11 @@ FACE_DETECTOR_CASCADE_FILE = 'haarcascade_frontface_alt.xml'
 # this is the security key used to encrypt/decrypt urls.
 # make sure this is unique and not well-known
 # This can be any string of up to 24 characters
-SECURITY_KEY="MY_SECURE_KEY"
+SECURITY_KEY = "MY_SECURE_KEY"
 
-# if you enable this, the unencrypted URL won't be enabled
-# and thumbor will return 404 if users try to access it
-# IT IS VERY ADVISED TO SET THIS TO TRUE TO STOP URL
-# TAMPERING FROM MALICIOUS USERS
-SECURE_URL_ONLY=False
+# if you enable this, the unencryted URL will be available
+# to users.
+# IT IS VERY ADVISED TO SET THIS TO False TO STOP OVERLOADING
+# OF THE SERVER FROM MALICIOUS USERS
+ALLOW_UNSAFE_URL = True
 ```
