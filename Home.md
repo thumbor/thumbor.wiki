@@ -23,4 +23,5 @@ The safe url for the above URL would look like (check [[Security]] for more deta
 * [[Custom Detection]]
 * [[Image Loader]] and [[Image Storage]]
 * [[Logging and Signals]]
-* [[Release Notes]] and [[Licensing]] 
+* [[Release Notes]]
+* [[Licensing]]
