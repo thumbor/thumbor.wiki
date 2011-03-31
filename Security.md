@@ -2,18 +2,18 @@ The thumbor team is very concerned about security and vulnerabilities of the ser
 
 ## URL Tampering
 
-Consider the following URL for an image: `http://some.server.com/300x300/smart/path/to/image.jpg`.
+Consider the following URL for an image: `http://some.server.com/unsafe/300x300/smart/path/to/image.jpg`.
 
 Now let's say that some malicious user wants to overload your service. He can easily ask for other sizes in loops or worse, like:
 
 ```
-http://some.server.com/300x301/smart/path/to/image.jpg
-http://some.server.com/300x302/smart/path/to/image.jpg
-http://some.server.com/300x303/smart/path/to/image.jpg
+http://some.server.com/unsafe/300x301/smart/path/to/image.jpg
+http://some.server.com/unsafe/300x302/smart/path/to/image.jpg
+http://some.server.com/unsafe/300x303/smart/path/to/image.jpg
 ...
-http://some.server.com/300x9999/smart/path/to/image.jpg
+http://some.server.com/unsafe/300x9999/smart/path/to/image.jpg
 ...
-http://some.server.com/9999x9999/smart/path/to/image.jpg
+http://some.server.com/unsafe/9999x9999/smart/path/to/image.jpg
 ```
 
 And that's not even counting varying the available options.
@@ -36,7 +36,7 @@ We keep the original path in the url for SEO reasons. thumbor also stores a hash
 
 We intend to supply toolkits in many languages that automate the encryption process, but we might need help from the community in this direction.
 
-Let's use as an example the url `http://some.server.com/300x200/smart/path/to/image.jpg`.
+Let's use as an example the url `http://some.server.com/unsafe/300x200/smart/path/to/image.jpg`.
 
 In order to convert that to a "safe" url, we must encrypt the part `/300x200/smart` and also add to that a hash of the image path `/path/to/image.jpg`:
 
