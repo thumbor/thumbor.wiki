@@ -1,8 +1,12 @@
 ## Stable Releases
 
-* **thumbor** - 0.5.0 - [[http://pypi.python.org/pypi/thumbor/0.5.0]] (STABLE)
+* **thumbor** - 0.5.1 - [[http://pypi.python.org/pypi/thumbor/0.5.1]] (STABLE)
 
 ## thumbor Releases
+
+### 0.5.1 - [[http://pypi.python.org/pypi/thumbor/0.5.1]]
+
+* Fixed a bug with encrypting relative dimension images.
 
 ### 0.5.0 - [[http://pypi.python.org/pypi/thumbor/0.5.0]]
 
