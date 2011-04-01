@@ -6,4 +6,4 @@ If you want to provide a library to enable easy usage of thumbor in your favorit
 * [libthumbor](https://github.com/heynemann/libthumbor) - Python library to enable easy usage of thumbor.
 
 ### Node.js
-* [libthumbor-js](https://github.com/fabiomcosta/libthumbor-js) - Node.js module to easily generate thumbor encrypted urls.
+* [node-thumbor](https://github.com/fabiomcosta/node-thumbor) - Node.js module to easily generate thumbor encrypted urls.
