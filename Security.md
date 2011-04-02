@@ -42,7 +42,8 @@ In order to convert that to a "safe" url, we must encrypt the part `/300x200/sma
 
 1. Calculate the security key using the same **SECURITY_KEY** as thumbor server. The actual key is calculated concatenating the specified key as many times as needed to complete 16 characters.
 1. Generate an md5 hash of the image path into an `image_hash` variable.
-1. Append the `image_hash` to the end of the configurations url into an `options_url` variable (i.e.: /300x200/smart/my_image_hash).
+1. Append the `image_hash` to the end of the configurations url into an `options_url` variable (i.e.: `/300x200/smart/my_image_hash`).
+1. Pad the `options_url` with `{` characters until it has a multiple of 16 as length. (i.e: `/300x200/smart/my_image_hash{{{{`)
 1. Encrypt the `options_url` string using the AES-128 algorithm with the 16-bytes key into an `encrypted` variable.
 1. Encode the `encrypted` string using base64-encoding into an `encrypted_options` variable.
 1. Append the original image url to the `encrypted_options`, like: `/sjkqjjriqwirisjdfjaskdasjdsad/path/to/image.jpg`.
