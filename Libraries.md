@@ -1,5 +1,7 @@
 Even though the process of generating safe image URLs is explained in the [[Security]] page, we'll try to provide libraries in each programming language to ease this process.
 
+## Available Libraries
+
 ### Python
 * [libthumbor](https://github.com/heynemann/libthumbor) - Python library to enable easy usage of thumbor.
 
@@ -40,7 +42,7 @@ Remember that these are in pseudo-code (BDD-like) language, and not in any progr
 
 ### URL Testing
 
-
+####Scenario 1 - URL method returns the md5 hash if no options specified
     Given
         An image URL of "my.server.com/some/path/to/image.jpg"
     When
@@ -48,6 +50,7 @@ Remember that these are in pseudo-code (BDD-like) language, and not in any progr
     Then
         I get "84996242f65a4d864aceb125e1c4c5ba" as URL
 
+####Scenario 2 - URL method raises if no image url specified
     Given
         An image URL of "" or null
     When
@@ -55,6 +58,7 @@ Remember that these are in pseudo-code (BDD-like) language, and not in any progr
     Then
         I get an exception that says image URL is mandatory
 
+####Scenario 3 - URL method returns proper width and zero height if only width specified
     Given
         An image URL of "my.server.com/some/path/to/image.jpg"
         And a width of 300
@@ -63,22 +67,25 @@ Remember that these are in pseudo-code (BDD-like) language, and not in any progr
     Then
         I get "300x0/84996242f65a4d864aceb125e1c4c5ba" as URL
 
+####Scenario 4 - URL method returns proper height and zero width if only height specified
+    Given
+        An image URL of "my.server.com/some/path/to/image.jpg"
+        And a height of 300
+    When
+        I ask my library for an URL
+    Then
+        I get "0x300/84996242f65a4d864aceb125e1c4c5ba" as URL
 
-    it "should return proper url for height-only" do
-        crypto = Thumbor::CryptoURL.new key
+####Scenario 4 - URL method returns proper height and width
+    Given
+        An image URL of "my.server.com/some/path/to/image.jpg"
+        And a width of 200
+        And a height of 300
+    When
+        I ask my library for an URL
+    Then
+        I get "200x300/84996242f65a4d864aceb125e1c4c5ba" as URL
 
-        url = crypto.url_for :image => image_url, :height => 300
-
-        url.should == '0x300/' << image_md5
-    end
-
-    it "should return proper url for width and height" do
-        crypto = Thumbor::CryptoURL.new key
-
-        url = crypto.url_for :image => image_url, :width => 200, :height => 300
-
-        url.should == '200x300/' << image_md5
-    end
 
     it "should return proper smart url" do
         crypto = Thumbor::CryptoURL.new key
