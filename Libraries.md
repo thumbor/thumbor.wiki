@@ -59,7 +59,7 @@ Scenarios after these scenarios.
         '/l42l54VqaV_J-EcB5quNMP6CnsN9BX7htrh-QbPuDv0C7adUXX7LTo6DHm_woJtZ/my.server.com/some/path/to/image.jpg'
         as url
 
-####Scenario 2 - Thumbor decryption of my library decryption
+####Scenario 2 - Thumbor decryption of my library encryption
     Given
         A security key of 'my-security-key'
         And an image URL of "my.server.com/some/path/to/image.jpg"
@@ -69,7 +69,7 @@ Scenarios after these scenarios.
         I ask my library for an encrypted URL
         And I call the aforementioned 'decrypt' method
     Then
-        I get a decrypted dictionary that has the following:
+        I get a decrypted dictionary that contains the following:
             horizontal_flip = False
             vertical_flip = False
             smart = False
@@ -84,171 +84,100 @@ Scenarios after these scenarios.
             height = 200
             image_hash = 84996242f65a4d864aceb125e1c4c5ba
 
+####Scenario 3 - Thumbor decryption of my library encryption with meta
+    Given
+        A security key of 'my-security-key'
+        And an image URL of "my.server.com/some/path/to/image.jpg"
+        And the meta flag
+    When
+        I ask my library for an encrypted URL
+        And I call the aforementioned 'decrypt' method
+    Then
+        I get a decrypted dictionary that contains the following:
+            meta = True
+            image_hash = 84996242f65a4d864aceb125e1c4c5ba
 
-    it "should allow thumbor to decrypt it properly" do
-        crypto = Thumbor::CryptoURL.new key
+####Scenario 4 - Thumbor decryption of my library encryption with smart
+    Given
+        A security key of 'my-security-key'
+        And an image URL of "my.server.com/some/path/to/image.jpg"
+        And the smart flag
+    When
+        I ask my library for an encrypted URL
+        And I call the aforementioned 'decrypt' method
+    Then
+        I get a decrypted dictionary that contains the following:
+            smart = True
+            image_hash = 84996242f65a4d864aceb125e1c4c5ba
 
-        url = crypto.generate :width => 300, :height => 200, :image => image_url
+####Scenario 5 - Thumbor decryption of my library encryption with flip
+    Given
+        A security key of 'my-security-key'
+        And an image URL of "my.server.com/some/path/to/image.jpg"
+        And the flip flag
+    When
+        I ask my library for an encrypted URL
+        And I call the aforementioned 'decrypt' method
+    Then
+        I get a decrypted dictionary that contains the following:
+            flip_horizontally = True
+            image_hash = 84996242f65a4d864aceb125e1c4c5ba
 
-        encrypted = url.split('/')[1]
+####Scenario 6 - Thumbor decryption of my library encryption with flop
+    Given
+        A security key of 'my-security-key'
+        And an image URL of "my.server.com/some/path/to/image.jpg"
+        And the flop flag
+    When
+        I ask my library for an encrypted URL
+        And I call the aforementioned 'decrypt' method
+    Then
+        I get a decrypted dictionary that contains the following:
+            flip_vertically = True
+            image_hash = 84996242f65a4d864aceb125e1c4c5ba
 
-        decrypted = decrypt_in_thumbor(encrypted)
+####Scenario 7 - Thumbor decryption of my library encryption with halign
+    Given
+        A security key of 'my-security-key'
+        And an image URL of "my.server.com/some/path/to/image.jpg"
+        And the horizontal alignment of 'right'
+    When
+        I ask my library for an encrypted URL
+        And I call the aforementioned 'decrypt' method
+    Then
+        I get a decrypted dictionary that contains the following:
+            halign = 'right'
+            image_hash = 84996242f65a4d864aceb125e1c4c5ba
 
-        decrypted["horizontal_flip"].should == false
-        decrypted["vertical_flip"].should == false
-        decrypted["smart"].should == false
-        decrypted["meta"].should == false
-        decrypted["crop"]["left"].should == 0
-        decrypted["crop"]["top"].should == 0
-        decrypted["crop"]["right"].should == 0
-        decrypted["crop"]["bottom"].should == 0
-        decrypted["valign"].should == 'middle'
-        decrypted["halign"].should == 'center'
-        decrypted["image_hash"].should == image_md5
-        decrypted["width"].should == 300
-        decrypted["height"].should == 200
+####Scenario 8 - Thumbor decryption of my library encryption with valign
+    Given
+        A security key of 'my-security-key'
+        And an image URL of "my.server.com/some/path/to/image.jpg"
+        And the vertical alignment of 'top'
+    When
+        I ask my library for an encrypted URL
+        And I call the aforementioned 'decrypt' method
+    Then
+        I get a decrypted dictionary that contains the following:
+            valign = 'top'
+            image_hash = 84996242f65a4d864aceb125e1c4c5ba
 
-    end
-
-    it "should allow thumbor to decrypt it properly with meta" do
-        crypto = Thumbor::CryptoURL.new key
-
-        url = crypto.generate :width => 300, :height => 200, :meta => true, :image => image_url
-
-        encrypted = url.split('/')[1]
-
-        decrypted = decrypt_in_thumbor(encrypted)
-
-        decrypted["meta"].should == true
-        decrypted["image_hash"].should == image_md5
-        decrypted["width"].should == 300
-        decrypted["height"].should == 200
-
-    end
-
-    it "should allow thumbor to decrypt it properly with smart" do
-        crypto = Thumbor::CryptoURL.new key
-
-        url = crypto.generate :width => 300, :height => 200, :meta => true, :image => image_url, :smart => true
-
-        encrypted = url.split('/')[1]
-
-        decrypted = decrypt_in_thumbor(encrypted)
-
-        decrypted["meta"].should == true
-        decrypted["smart"].should == true
-        decrypted["image_hash"].should == image_md5
-        decrypted["width"].should == 300
-        decrypted["height"].should == 200
-
-    end
-
-    it "should allow thumbor to decrypt it properly with flip" do
-        crypto = Thumbor::CryptoURL.new key
-
-        url = crypto.generate :width => 300, :height => 200, :meta => true, :image => image_url, :smart => true, :flip => true
-
-        encrypted = url.split('/')[1]
-
-        decrypted = decrypt_in_thumbor(encrypted)
-
-        decrypted["meta"].should == true
-        decrypted["smart"].should == true
-        decrypted["image_hash"].should == image_md5
-        decrypted["width"].should == 300
-        decrypted["height"].should == 200
-        decrypted["flip_horizontally"] == true
-
-    end
-
-    it "should allow thumbor to decrypt it properly with flop" do
-        crypto = Thumbor::CryptoURL.new key
-
-        url = crypto.generate :width => 300, :height => 200, :meta => true, :image => image_url, :smart => true, :flip => true, :flop => true
-
-        encrypted = url.split('/')[1]
-
-        decrypted = decrypt_in_thumbor(encrypted)
-
-        decrypted["meta"].should == true
-        decrypted["smart"].should == true
-        decrypted["image_hash"].should == image_md5
-        decrypted["width"].should == 300
-        decrypted["height"].should == 200
-        decrypted["flip_horizontally"] == true
-        decrypted["flip_vertically"] == true
-
-    end
-
-    it "should allow thumbor to decrypt it properly with halign" do
-        crypto = Thumbor::CryptoURL.new key
-
-        url = crypto.generate :width => 300, :height => 200, :meta => true, :image => image_url, :smart => true, :flip => true, :flop => true,
-                              :halign => 'left'
-
-        encrypted = url.split('/')[1]
-
-        decrypted = decrypt_in_thumbor(encrypted)
-
-        decrypted["meta"].should == true
-        decrypted["smart"].should == true
-        decrypted["image_hash"].should == image_md5
-        decrypted["width"].should == 300
-        decrypted["height"].should == 200
-        decrypted["flip_horizontally"] == true
-        decrypted["flip_vertically"] == true
-        decrypted["halign"] == "left"
-
-    end
-
-    it "should allow thumbor to decrypt it properly with valign" do
-        crypto = Thumbor::CryptoURL.new key
-
-        url = crypto.generate :width => 300, :height => 200, :meta => true, :image => image_url, :smart => true, :flip => true, :flop => true,
-                              :halign => 'left', :valign => 'top'
-
-        encrypted = url.split('/')[1]
-
-        decrypted = decrypt_in_thumbor(encrypted)
-
-        decrypted["meta"].should == true
-        decrypted["smart"].should == true
-        decrypted["image_hash"].should == image_md5
-        decrypted["width"].should == 300
-        decrypted["height"].should == 200
-        decrypted["flip_horizontally"] == true
-        decrypted["flip_vertically"] == true
-        decrypted["halign"] == "left"
-        decrypted["valign"] == "top"
-
-    end
-
-    it "should allow thumbor to decrypt it properly with cropping" do
-        crypto = Thumbor::CryptoURL.new key
-
-        url = crypto.generate :width => 300, :height => 200, :image => image_url, :crop => [10, 20, 30, 40]
-
-        encrypted = url.split('/')[1]
-
-        decrypted = decrypt_in_thumbor(encrypted)
-
-        decrypted["horizontal_flip"].should == false
-        decrypted["vertical_flip"].should == false
-        decrypted["smart"].should == false
-        decrypted["meta"].should == false
-        decrypted["crop"]["left"].should == 10
-        decrypted["crop"]["top"].should == 20
-        decrypted["crop"]["right"].should == 30
-        decrypted["crop"]["bottom"].should == 40
-        decrypted["valign"].should == 'middle'
-        decrypted["halign"].should == 'center'
-        decrypted["image_hash"].should == image_md5
-        decrypted["width"].should == 300
-        decrypted["height"].should == 200
-
-    end
-
-
+####Scenario 9 - Thumbor decryption of my library encryption with manual cropping
+    Given
+        A security key of 'my-security-key'
+        And an image URL of "my.server.com/some/path/to/image.jpg"
+        And a manual crop left-top point of (10, 20)
+        And a manual crop right-bottom point of (30, 40)
+    When
+        I ask my library for an encrypted URL
+        And I call the aforementioned 'decrypt' method
+    Then
+        I get a decrypted dictionary that contains the following:
+            crop['left'] = 10
+            crop['top'] = 20
+            crop['right'] = 30
+            crop['bottom'] = 40
+            image_hash = 84996242f65a4d864aceb125e1c4c5ba
 
 ### URL Testing
 
