@@ -7,3 +7,6 @@ If you want to provide a library to enable easy usage of thumbor in your favorit
 
 ### Node.js
 * [node-thumbor](https://github.com/fabiomcosta/node-thumbor) - Node.js module to easily generate thumbor encrypted urls.
+
+### Ruby
+* [ruby-thumbor](https://rubygems.org/gems/ruby-thumbor) - Ruby's gem to interact with thumbor server.
