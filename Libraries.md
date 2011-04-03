@@ -67,7 +67,7 @@ Scenarios after these scenarios.
         And a height of 200
     When
         I ask my library for an encrypted URL
-        And I call the aforementioned 'decrypt' method
+        And I call the aforementioned 'decrypt_in_thumbor' method
     Then
         I get a decrypted dictionary that contains the following:
             horizontal_flip = False
@@ -91,7 +91,7 @@ Scenarios after these scenarios.
         And the meta flag
     When
         I ask my library for an encrypted URL
-        And I call the aforementioned 'decrypt' method
+        And I call the aforementioned 'decrypt_in_thumbor' method
     Then
         I get a decrypted dictionary that contains the following:
             meta = True
@@ -104,7 +104,7 @@ Scenarios after these scenarios.
         And the smart flag
     When
         I ask my library for an encrypted URL
-        And I call the aforementioned 'decrypt' method
+        And I call the aforementioned 'decrypt_in_thumbor' method
     Then
         I get a decrypted dictionary that contains the following:
             smart = True
@@ -117,7 +117,7 @@ Scenarios after these scenarios.
         And the flip flag
     When
         I ask my library for an encrypted URL
-        And I call the aforementioned 'decrypt' method
+        And I call the aforementioned 'decrypt_in_thumbor' method
     Then
         I get a decrypted dictionary that contains the following:
             flip_horizontally = True
@@ -130,7 +130,7 @@ Scenarios after these scenarios.
         And the flop flag
     When
         I ask my library for an encrypted URL
-        And I call the aforementioned 'decrypt' method
+        And I call the aforementioned 'decrypt_in_thumbor' method
     Then
         I get a decrypted dictionary that contains the following:
             flip_vertically = True
@@ -143,7 +143,7 @@ Scenarios after these scenarios.
         And the horizontal alignment of 'right'
     When
         I ask my library for an encrypted URL
-        And I call the aforementioned 'decrypt' method
+        And I call the aforementioned 'decrypt_in_thumbor' method
     Then
         I get a decrypted dictionary that contains the following:
             halign = 'right'
@@ -156,7 +156,7 @@ Scenarios after these scenarios.
         And the vertical alignment of 'top'
     When
         I ask my library for an encrypted URL
-        And I call the aforementioned 'decrypt' method
+        And I call the aforementioned 'decrypt_in_thumbor' method
     Then
         I get a decrypted dictionary that contains the following:
             valign = 'top'
@@ -170,7 +170,7 @@ Scenarios after these scenarios.
         And a manual crop right-bottom point of (30, 40)
     When
         I ask my library for an encrypted URL
-        And I call the aforementioned 'decrypt' method
+        And I call the aforementioned 'decrypt_in_thumbor' method
     Then
         I get a decrypted dictionary that contains the following:
             crop['left'] = 10
