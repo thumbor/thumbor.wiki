@@ -368,5 +368,3 @@ Scenarios after these scenarios.
         I ask my library for an URL
     Then
         I get "left/smart/84996242f65a4d864aceb125e1c4c5ba" as URL
-
-
