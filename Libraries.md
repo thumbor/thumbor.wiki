@@ -76,7 +76,7 @@ Remember that these are in pseudo-code (BDD-like) language, and not in any progr
     Then
         I get "0x300/84996242f65a4d864aceb125e1c4c5ba" as URL
 
-####Scenario 4 - URL method returns proper height and width
+####Scenario 5 - URL method returns proper height and width
     Given
         An image URL of "my.server.com/some/path/to/image.jpg"
         And a width of 200
@@ -86,123 +86,147 @@ Remember that these are in pseudo-code (BDD-like) language, and not in any progr
     Then
         I get "200x300/84996242f65a4d864aceb125e1c4c5ba" as URL
 
+####Scenario 6 - URL method returns proper smart url
+    Given
+        An image URL of "my.server.com/some/path/to/image.jpg"
+        And a width of 200
+        And a height of 300
+        And the smart flag
+    When
+        I ask my library for an URL
+    Then
+        I get "200x300/smart/84996242f65a4d864aceb125e1c4c5ba" as URL
 
-    it "should return proper smart url" do
-        crypto = Thumbor::CryptoURL.new key
+####Scenario 7 - URL method returns proper flip when no width or height specified
+    Given
+        An image URL of "my.server.com/some/path/to/image.jpg"
+        And the flip flag
+    When
+        I ask my library for an URL
+    Then
+        I get "-0x0/84996242f65a4d864aceb125e1c4c5ba" as URL
 
-        url = crypto.url_for :image => image_url, :width => 200, :height => 300, :smart => true
+####Scenario 8 - URL method returns proper flop when no width or height specified
+    Given
+        An image URL of "my.server.com/some/path/to/image.jpg"
+        And the flop flag
+    When
+        I ask my library for an URL
+    Then
+        I get "0x-0/84996242f65a4d864aceb125e1c4c5ba" as URL
 
-        url.should == '200x300/smart/' << image_md5
-    end
+####Scenario 9 - URL method returns proper flip-flop when no width or height specified
+    Given
+        An image URL of "my.server.com/some/path/to/image.jpg"
+        And the flip flag
+        And the flop flag
+    When
+        I ask my library for an URL
+    Then
+        I get "-0x-0/84996242f65a4d864aceb125e1c4c5ba" as URL
 
-    it "should return proper flip url if no width and height" do
-        crypto = Thumbor::CryptoURL.new key
+####Scenario 10 - URL method returns proper flip URL specified
+    Given
+        An image URL of "my.server.com/some/path/to/image.jpg"
+        And a width of 200
+        And the flip flag
+    When
+        I ask my library for an URL
+    Then
+        I get "-200x0/84996242f65a4d864aceb125e1c4c5ba" as URL
 
-        url = crypto.url_for :image => image_url, :flip => true
+####Scenario 11 - URL method returns proper flop URL specified
+    Given
+        An image URL of "my.server.com/some/path/to/image.jpg"
+        And a height of 200
+        And the flop flag
+    When
+        I ask my library for an URL
+    Then
+        I get "0x-200/84996242f65a4d864aceb125e1c4c5ba" as URL
 
-        url.should == '-0x0/' << image_md5
-    end
+####Scenario 12 - URL method returns proper horizontal alignment specified
+    Given
+        An image URL of "my.server.com/some/path/to/image.jpg"
+        And a 'left' horizontal alignment option
+    When
+        I ask my library for an URL
+    Then
+        I get "left/84996242f65a4d864aceb125e1c4c5ba" as URL
 
-    it "should return proper flop url if no width and height" do
-        crypto = Thumbor::CryptoURL.new key
+####Scenario 13 - URL method returns image hash if 'center' horizontal alignment specified
+    Given
+        An image URL of "my.server.com/some/path/to/image.jpg"
+        And a 'center' horizontal alignment option
+    When
+        I ask my library for an URL
+    Then
+        I get "left/84996242f65a4d864aceb125e1c4c5ba" as URL
 
-        url = crypto.url_for :image => image_url, :flop => true
+####Scenario 14 - URL method returns proper vertical alignment specified
+    Given
+        An image URL of "my.server.com/some/path/to/image.jpg"
+        And a 'top' vertical alignment option
+    When
+        I ask my library for an URL
+    Then
+        I get "top/84996242f65a4d864aceb125e1c4c5ba" as URL
 
-        url.should == '0x-0/' << image_md5
-    end
+####Scenario 15 - URL method returns image hash if 'middle' vertical alignment specified
+    Given
+        An image URL of "my.server.com/some/path/to/image.jpg"
+        And a 'middle' vertical alignment option
+    When
+        I ask my library for an URL
+    Then
+        I get "middle/84996242f65a4d864aceb125e1c4c5ba" as URL
 
-    it "should return proper flip-flop url if no width and height" do
-        crypto = Thumbor::CryptoURL.new key
+####Scenario 16 - URL method returns proper horizontal and vertical alignments specified
+    Given
+        An image URL of "my.server.com/some/path/to/image.jpg"
+        And a 'left' horizontal alignment option
+        And a 'top' vertical alignment option
+    When
+        I ask my library for an URL
+    Then
+        I get "left/top/84996242f65a4d864aceb125e1c4c5ba" as URL
 
-        url = crypto.url_for :image => image_url, :flip => true, :flop => true
+####Scenario 17 - URL method returns proper meta url
+    Given
+        An image URL of "my.server.com/some/path/to/image.jpg"
+        And a 'meta' flag
+    When
+        I ask my library for an URL
+    Then
+        I get "meta/84996242f65a4d864aceb125e1c4c5ba" as URL
 
-        url.should == '-0x-0/' << image_md5
-    end
+####Scenario 18 - URL method returns proper manual crop url
+    Given
+        An image URL of "my.server.com/some/path/to/image.jpg"
+        And a manual crop left-top point of (10, 20)
+        And a manual crop right-bottom point of (30, 40)
+    When
+        I ask my library for an URL
+    Then
+        I get "10x20:30x40/84996242f65a4d864aceb125e1c4c5ba" as URL
 
-    it "should return proper flip url if width" do
-        crypto = Thumbor::CryptoURL.new key
+####Scenario 19 - URL method returns image hash if all crop points are zero
+    Given
+        An image URL of "my.server.com/some/path/to/image.jpg"
+        And a manual crop left-top point of (0, 0)
+        And a manual crop right-bottom point of (0, 0)
+    When
+        I ask my library for an URL
+    Then
+        I get "84996242f65a4d864aceb125e1c4c5ba" as URL
 
-        url = crypto.url_for :image => image_url, :width => 300, :flip => true
+####Scenario 20 - URL method returns 'smart' cropping information after alignment
+    Given
+        An image URL of "my.server.com/some/path/to/image.jpg"
+        And a 'smart' flag
+        And a 'left' horizontal alignment option
+    When
+        I ask my library for an URL
+    Then
+        I get "left/smart/84996242f65a4d864aceb125e1c4c5ba" as URL
 
-        url.should == '-300x0/' << image_md5
-    end
-
-    it "should return proper flip url if width" do
-        crypto = Thumbor::CryptoURL.new key
-
-        url = crypto.url_for :image => image_url, :height => 300, :flop => true
-
-        url.should == '0x-300/' << image_md5
-    end
-
-    it "should return horizontal align" do
-        crypto = Thumbor::CryptoURL.new key
-
-        url = crypto.url_for :image => image_url, :halign => 'left'
-
-        url.should == 'left/' << image_md5
-    end
-
-    it "should not return horizontal align if it is center" do
-        crypto = Thumbor::CryptoURL.new key
-
-        url = crypto.url_for :image => image_url, :halign => 'center'
-
-        url.should == image_md5
-    end
-
-    it "should return vertical align" do
-        crypto = Thumbor::CryptoURL.new key
-
-        url = crypto.url_for :image => image_url, :valign => 'top'
-
-        url.should == 'top/' << image_md5
-    end
-
-    it "should not return vertical align if it is middle" do
-        crypto = Thumbor::CryptoURL.new key
-
-        url = crypto.url_for :image => image_url, :valign => 'middle'
-
-        url.should == image_md5
-    end
-
-    it "should return halign and valign properly" do
-        crypto = Thumbor::CryptoURL.new key
-
-        url = crypto.url_for :image => image_url, :halign => 'left', :valign => 'top'
-
-        url.should == 'left/top/' << image_md5
-    end
-
-    it "should return meta properly" do
-        crypto = Thumbor::CryptoURL.new key
-
-        url = crypto.url_for :image => image_url, :meta => true
-
-        url.should == 'meta/' << image_md5
-    end
-
-    it "should return proper crop url" do
-        crypto = Thumbor::CryptoURL.new key
-
-        url = crypto.url_for :image => image_url, :crop => [10, 20, 30, 40]
-
-        url.should == '10x20:30x40/' << image_md5
-    end
-
-    it "should ignore crop if all zeros" do
-        crypto = Thumbor::CryptoURL.new key
-
-        url = crypto.url_for :image => image_url, :crop => [0, 0, 0, 0]
-
-        url.should == image_md5
-    end
-
-    it "should have smart after halign and valign" do
-        crypto = Thumbor::CryptoURL.new key
-
-        url = crypto.url_for :image => image_url, :halign => 'left', :valign => 'top', :smart => true
-
-        url.should == 'left/top/smart/' << image_md5
-    end
