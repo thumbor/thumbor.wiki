@@ -1,8 +1,12 @@
 ## Stable Releases
 
-* **thumbor** - 0.5.1 - [[http://pypi.python.org/pypi/thumbor/0.5.1]] (STABLE)
+* **thumbor** - 0.6.1 - [[http://pypi.python.org/pypi/thumbor/0.6.1]] (STABLE)
 
 ## thumbor Releases
+
+### 0.6.1 - [[http://pypi.python.org/pypi/thumbor/0.6.1]]
+
+* Switched encryption from Triple-Des to AES due to standardization between programming languages.
 
 ### 0.5.1 - [[http://pypi.python.org/pypi/thumbor/0.5.1]]
 
