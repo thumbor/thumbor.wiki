@@ -1,8 +1,12 @@
 ## Stable Releases
 
-* **thumbor** - 0.6.1 - [[http://pypi.python.org/pypi/thumbor/0.6.1]] (STABLE)
+* **thumbor** - 0.6.2 - [[http://pypi.python.org/pypi/thumbor/0.6.2]] (STABLE)
 
 ## thumbor Releases
+
+### 0.6.2 - [[http://pypi.python.org/pypi/thumbor/0.6.2]]
+
+* [Ticket #7 - Validate for file size on the http loader](https://github.com/globocom/thumbor/issues#issue/7)
 
 ### 0.6.1 - [[http://pypi.python.org/pypi/thumbor/0.6.1]]
 
