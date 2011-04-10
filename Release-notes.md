@@ -4,7 +4,7 @@
 
 ## thumbor Releases
 
-### 0.6.2 - [[http://pypi.python.org/pypi/thumbor/0.6.2]]
+### 0.6.3 - [[http://pypi.python.org/pypi/thumbor/0.6.3]]
 
 * Some refactoring and added App and Handler inheritance support.
 
