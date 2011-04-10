@@ -1,8 +1,12 @@
 ## Stable Releases
 
-* **thumbor** - 0.6.2 - [[http://pypi.python.org/pypi/thumbor/0.6.2]] (STABLE)
+* **thumbor** - 0.6.3 - [[http://pypi.python.org/pypi/thumbor/0.6.3]] (STABLE)
 
 ## thumbor Releases
+
+### 0.6.2 - [[http://pypi.python.org/pypi/thumbor/0.6.2]]
+
+* Some refactoring and added App and Handler inheritance support.
 
 ### 0.6.2 - [[http://pypi.python.org/pypi/thumbor/0.6.2]]
 
