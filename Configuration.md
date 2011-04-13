@@ -42,7 +42,7 @@ REDIS_STORAGE_SERVER = {
     'port': 6379,
     'host': 'localhost',
     'db': 0
-})
+}
 
 # imaging engine to use to process images
 ENGINE = 'thumbor.engines.imagemagick'
