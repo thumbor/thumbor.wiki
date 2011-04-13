@@ -32,6 +32,12 @@ REDIS_STORAGE_SERVER = {
 
 There's a _**STORAGE_EXPIRATION_SECONDS**_ option that will determine the time in seconds that a file is considered to be expired. When a file is expired, thumbor will try to retrieve the file using the specified [[Image Loader]].
 
+### NoStorage Storage
+
+This is a storage intended for debugging or benchmarking purposes. It does not store any images and always returns None when thumbor asks for an image.
+
+In order to use this storage set the configuration option of **_STORAGE_** to _**'thumbor.storages.no_storage'**_.
+
 ## Custom Storages
 
 If the built-in storages do not suit your needs, you can always implement your own storage and use it in the **_STORAGE_** configuration.
