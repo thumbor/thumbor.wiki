@@ -1,8 +1,12 @@
 ## Stable Releases
 
-* **thumbor** - 0.6.3 - [[http://pypi.python.org/pypi/thumbor/0.6.3]] (STABLE)
+* **thumbor** - 0.6.4 - [[http://pypi.python.org/pypi/thumbor/0.6.4]] (STABLE)
 
 ## thumbor Releases
+
+### 0.6.4 - [[http://pypi.python.org/pypi/thumbor/0.6.4]]
+
+* [Ticket #24 - OpenCV File Issue](https://github.com/globocom/thumbor/issues#issue/7)
 
 ### 0.6.3 - [[http://pypi.python.org/pypi/thumbor/0.6.3]]
 
