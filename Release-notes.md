@@ -1,8 +1,15 @@
 ## Stable Releases
 
-* **thumbor** - 0.6.4 - [[http://pypi.python.org/pypi/thumbor/0.6.4]] (STABLE)
+* **thumbor** - 0.6.5 - [[http://pypi.python.org/pypi/thumbor/0.6.5]] (STABLE)
 
 ## thumbor Releases
+
+### 0.6.5 - [[http://pypi.python.org/pypi/thumbor/0.6.5]]
+
+* [Ticket #16 - NoStorage Storage](https://github.com/globocom/thumbor/issues#issue/16)
+* [Ticket #24 - OpenCV File Issue](https://github.com/globocom/thumbor/issues#issue/24)
+* [Ticket #26 - BUG: Redis Configuration does not work](https://github.com/globocom/thumbor/issues#issue/26)
+* [Ticket #27 - BUG: Issue with cropping](https://github.com/globocom/thumbor/issues#issue/27)
 
 ### 0.6.4 - [[http://pypi.python.org/pypi/thumbor/0.6.4]]
 
