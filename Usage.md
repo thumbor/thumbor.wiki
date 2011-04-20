@@ -35,6 +35,8 @@ Now if you had an image of 800px x 600px, and you needed it to fit in a 300px x 
 
 [[horizontal-fit-in.png|frame|alt=An image in a horizontal fit-in]]
 
+This is very useful when you need to fit an image somewhere, but you have no idea about the original image dimensions.
+
 ### Image Size
 
 The image size argument specifies the size of the image that will be returned by the service. Thumbor uses smart [[Crop and resize algorithms]].
