@@ -1,8 +1,12 @@
 ## Stable Releases
 
-* **thumbor** - 0.6.5 - [[http://pypi.python.org/pypi/thumbor/0.6.5]] (STABLE)
+* **thumbor** - 0.7.0 - [[http://pypi.python.org/pypi/thumbor/0.7.0]] (STABLE)
 
 ## thumbor Releases
+
+### 0.7.0 - [[http://pypi.python.org/pypi/thumbor/0.7.0]]
+
+* [Ticket #30 - NoStorage Storage](https://github.com/globocom/thumbor/issues#issue/30)
 
 ### 0.6.5 - [[http://pypi.python.org/pypi/thumbor/0.6.5]]
 
