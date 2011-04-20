@@ -27,12 +27,10 @@ This crop is performed before the rest of the operations, so it can be used as a
 
 The fit-in argument specifies that the image should not be auto-cropped and auto-resized to be **EXACTLY** the specified size, and should be fit in an imaginary box of "E" width and "F" height, instead.
 
-Let's say you have an image of 400px x 600px, and you need it to fit in a 300px x 200px frame. This is how thumbor would resize it:
-
+Consider an image of 800px x 600px, and a fit of 300px x 200px. This is how thumbor would resize it:
 [[vertical-fit-in.png|frame|alt=An image in a vertical fit-in]]
 
-Now if you had an image of 800px x 600px, and you needed it to fit in a 300px x 800px frame. This is how thumbor would resize it:
-
+Consider an image of 400px x 600px, and a fit of 300px x 200px. This is how thumbor would resize it:
 [[horizontal-fit-in.png|frame|alt=An image in a horizontal fit-in]]
 
 This is very useful when you need to fit an image somewhere, but you have no idea about the original image dimensions.
