@@ -73,6 +73,10 @@ DETECTORS = [
 # the thumbor/detectors/face_detector folder
 FACE_DETECTOR_CASCADE_FILE = 'haarcascade_frontface_alt.xml'
 
+# if you need to use Jsonp to get metadata (cross-domain)
+# use this option to specify the callback name to use
+METADATA_CALLBACK_NAME = "callback"
+
 # this is the security key used to encrypt/decrypt urls.
 # make sure this is unique and not well-known
 # This can be any string of up to 24 characters
