@@ -1,8 +1,12 @@
 ## Stable Releases
 
-* **thumbor** - 0.7.2 - [[http://pypi.python.org/pypi/thumbor/0.7.2]] (STABLE)
+* **thumbor** - 0.7.4 - [[http://pypi.python.org/pypi/thumbor/0.7.4]] (STABLE)
 
 ## thumbor Releases
+
+### 0.7.4 - [[http://pypi.python.org/pypi/thumbor/0.7.4]]
+
+* [Ticket #34 - Meta should have the option of returning as jsonp](https://github.com/globocom/thumbor/issues#issue/34)
 
 ### 0.7.2 - [[http://pypi.python.org/pypi/thumbor/0.7.2]]
 
