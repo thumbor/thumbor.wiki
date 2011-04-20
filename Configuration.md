@@ -9,10 +9,16 @@ The full-form of the configuration file is this:
 ALLOWED_SOURCES = ['s.glbimg.com', 'www.globo.com']
 
 # the max width of the resized image
-MAX_WIDTH = 1280
+# use 0 for no max width - default is 0
+# if the original image is larger than MAX_WIDTH x MAX_HEIGHT,
+# it is proportionally resized to MAX_WIDTH x MAX_HEIGHT
+MAX_WIDTH = 0
 
 # the max height of the resized image
-MAX_HEIGHT = 800
+# use 0 for no max height - default is 0
+# if the original image is larger than MAX_WIDTH x MAX_HEIGHT,
+# it is proportionally resized to MAX_WIDTH x MAX_HEIGHT
+MAX_HEIGHT = 0
 
 # the quality of the generated image
 # this option can vary widely between
