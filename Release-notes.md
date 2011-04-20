@@ -6,7 +6,7 @@
 
 ### 0.7.0 - [[http://pypi.python.org/pypi/thumbor/0.7.0]]
 
-* [Ticket #30 - NoStorage Storage](https://github.com/globocom/thumbor/issues#issue/30)
+* [Ticket #30 - Allow users to use a fit-in flag](https://github.com/globocom/thumbor/issues#issue/30)
 
 ### 0.6.5 - [[http://pypi.python.org/pypi/thumbor/0.6.5]]
 
