@@ -74,6 +74,7 @@ Scenarios after these scenarios.
             vertical_flip = False
             smart = False
             meta = False
+            fit_in = False
             crop['left'] = 0
             crop['top'] = 0
             crop['right'] = 0
@@ -110,7 +111,20 @@ Scenarios after these scenarios.
             smart = True
             image_hash = 84996242f65a4d864aceb125e1c4c5ba
 
-####Scenario 5 - Thumbor decryption of my library encryption with flip
+####Scenario 5 - Thumbor decryption of my library encryption with fit-in
+    Given
+        A security key of 'my-security-key'
+        And an image URL of "my.server.com/some/path/to/image.jpg"
+        And the fit-in flag
+    When
+        I ask my library for an encrypted URL
+        And I call the aforementioned 'decrypt_in_thumbor' method
+    Then
+        I get a decrypted dictionary that contains the following:
+            fit_in = True
+            image_hash = 84996242f65a4d864aceb125e1c4c5ba
+
+####Scenario 6 - Thumbor decryption of my library encryption with flip
     Given
         A security key of 'my-security-key'
         And an image URL of "my.server.com/some/path/to/image.jpg"
@@ -123,7 +137,7 @@ Scenarios after these scenarios.
             flip_horizontally = True
             image_hash = 84996242f65a4d864aceb125e1c4c5ba
 
-####Scenario 6 - Thumbor decryption of my library encryption with flop
+####Scenario 7 - Thumbor decryption of my library encryption with flop
     Given
         A security key of 'my-security-key'
         And an image URL of "my.server.com/some/path/to/image.jpg"
@@ -136,7 +150,7 @@ Scenarios after these scenarios.
             flip_vertically = True
             image_hash = 84996242f65a4d864aceb125e1c4c5ba
 
-####Scenario 7 - Thumbor decryption of my library encryption with halign
+####Scenario 8 - Thumbor decryption of my library encryption with halign
     Given
         A security key of 'my-security-key'
         And an image URL of "my.server.com/some/path/to/image.jpg"
@@ -149,7 +163,7 @@ Scenarios after these scenarios.
             halign = 'right'
             image_hash = 84996242f65a4d864aceb125e1c4c5ba
 
-####Scenario 8 - Thumbor decryption of my library encryption with valign
+####Scenario 9 - Thumbor decryption of my library encryption with valign
     Given
         A security key of 'my-security-key'
         And an image URL of "my.server.com/some/path/to/image.jpg"
@@ -162,7 +176,7 @@ Scenarios after these scenarios.
             valign = 'top'
             image_hash = 84996242f65a4d864aceb125e1c4c5ba
 
-####Scenario 9 - Thumbor decryption of my library encryption with manual cropping
+####Scenario 10 - Thumbor decryption of my library encryption with manual cropping
     Given
         A security key of 'my-security-key'
         And an image URL of "my.server.com/some/path/to/image.jpg"
@@ -236,7 +250,18 @@ Scenarios after these scenarios.
     Then
         I get "200x300/smart/84996242f65a4d864aceb125e1c4c5ba" as URL
 
-####Scenario 7 - URL method returns proper flip when no width or height specified
+####Scenario 7 - URL method returns proper fit-in url
+    Given
+        An image URL of "my.server.com/some/path/to/image.jpg"
+        And a width of 200
+        And a height of 300
+        And the fit-in flag
+    When
+        I ask my library for an URL
+    Then
+        I get "fit-in/200x300/84996242f65a4d864aceb125e1c4c5ba" as URL
+
+####Scenario 8 - URL method returns proper flip when no width or height specified
     Given
         An image URL of "my.server.com/some/path/to/image.jpg"
         And the flip flag
@@ -245,7 +270,7 @@ Scenarios after these scenarios.
     Then
         I get "-0x0/84996242f65a4d864aceb125e1c4c5ba" as URL
 
-####Scenario 8 - URL method returns proper flop when no width or height specified
+####Scenario 9 - URL method returns proper flop when no width or height specified
     Given
         An image URL of "my.server.com/some/path/to/image.jpg"
         And the flop flag
@@ -254,7 +279,7 @@ Scenarios after these scenarios.
     Then
         I get "0x-0/84996242f65a4d864aceb125e1c4c5ba" as URL
 
-####Scenario 9 - URL method returns proper flip-flop when no width or height specified
+####Scenario 10 - URL method returns proper flip-flop when no width or height specified
     Given
         An image URL of "my.server.com/some/path/to/image.jpg"
         And the flip flag
@@ -264,7 +289,7 @@ Scenarios after these scenarios.
     Then
         I get "-0x-0/84996242f65a4d864aceb125e1c4c5ba" as URL
 
-####Scenario 10 - URL method returns proper flip URL specified
+####Scenario 11 - URL method returns proper flip URL specified
     Given
         An image URL of "my.server.com/some/path/to/image.jpg"
         And a width of 200
@@ -274,7 +299,7 @@ Scenarios after these scenarios.
     Then
         I get "-200x0/84996242f65a4d864aceb125e1c4c5ba" as URL
 
-####Scenario 11 - URL method returns proper flop URL specified
+####Scenario 12 - URL method returns proper flop URL specified
     Given
         An image URL of "my.server.com/some/path/to/image.jpg"
         And a height of 200
@@ -284,7 +309,7 @@ Scenarios after these scenarios.
     Then
         I get "0x-200/84996242f65a4d864aceb125e1c4c5ba" as URL
 
-####Scenario 12 - URL method returns proper horizontal alignment specified
+####Scenario 13 - URL method returns proper horizontal alignment specified
     Given
         An image URL of "my.server.com/some/path/to/image.jpg"
         And a 'left' horizontal alignment option
@@ -293,7 +318,7 @@ Scenarios after these scenarios.
     Then
         I get "left/84996242f65a4d864aceb125e1c4c5ba" as URL
 
-####Scenario 13 - URL method returns image hash if 'center' horizontal alignment specified
+####Scenario 14 - URL method returns image hash if 'center' horizontal alignment specified
     Given
         An image URL of "my.server.com/some/path/to/image.jpg"
         And a 'center' horizontal alignment option
@@ -302,7 +327,7 @@ Scenarios after these scenarios.
     Then
         I get "left/84996242f65a4d864aceb125e1c4c5ba" as URL
 
-####Scenario 14 - URL method returns proper vertical alignment specified
+####Scenario 15 - URL method returns proper vertical alignment specified
     Given
         An image URL of "my.server.com/some/path/to/image.jpg"
         And a 'top' vertical alignment option
@@ -311,7 +336,7 @@ Scenarios after these scenarios.
     Then
         I get "top/84996242f65a4d864aceb125e1c4c5ba" as URL
 
-####Scenario 15 - URL method returns image hash if 'middle' vertical alignment specified
+####Scenario 16 - URL method returns image hash if 'middle' vertical alignment specified
     Given
         An image URL of "my.server.com/some/path/to/image.jpg"
         And a 'middle' vertical alignment option
@@ -320,7 +345,7 @@ Scenarios after these scenarios.
     Then
         I get "middle/84996242f65a4d864aceb125e1c4c5ba" as URL
 
-####Scenario 16 - URL method returns proper horizontal and vertical alignments specified
+####Scenario 17 - URL method returns proper horizontal and vertical alignments specified
     Given
         An image URL of "my.server.com/some/path/to/image.jpg"
         And a 'left' horizontal alignment option
@@ -330,7 +355,7 @@ Scenarios after these scenarios.
     Then
         I get "left/top/84996242f65a4d864aceb125e1c4c5ba" as URL
 
-####Scenario 17 - URL method returns proper meta url
+####Scenario 18 - URL method returns proper meta url
     Given
         An image URL of "my.server.com/some/path/to/image.jpg"
         And a 'meta' flag
@@ -339,7 +364,7 @@ Scenarios after these scenarios.
     Then
         I get "meta/84996242f65a4d864aceb125e1c4c5ba" as URL
 
-####Scenario 18 - URL method returns proper manual crop url
+####Scenario 19 - URL method returns proper manual crop url
     Given
         An image URL of "my.server.com/some/path/to/image.jpg"
         And a manual crop left-top point of (10, 20)
@@ -349,7 +374,7 @@ Scenarios after these scenarios.
     Then
         I get "10x20:30x40/84996242f65a4d864aceb125e1c4c5ba" as URL
 
-####Scenario 19 - URL method returns image hash if all crop points are zero
+####Scenario 20 - URL method returns image hash if all crop points are zero
     Given
         An image URL of "my.server.com/some/path/to/image.jpg"
         And a manual crop left-top point of (0, 0)
@@ -359,7 +384,7 @@ Scenarios after these scenarios.
     Then
         I get "84996242f65a4d864aceb125e1c4c5ba" as URL
 
-####Scenario 20 - URL method returns 'smart' cropping information after alignment
+####Scenario 21 - URL method returns 'smart' cropping information after alignment
     Given
         An image URL of "my.server.com/some/path/to/image.jpg"
         And a 'smart' flag
