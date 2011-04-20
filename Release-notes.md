@@ -1,8 +1,12 @@
 ## Stable Releases
 
-* **thumbor** - 0.7.0 - [[http://pypi.python.org/pypi/thumbor/0.7.0]] (STABLE)
+* **thumbor** - 0.7.2 - [[http://pypi.python.org/pypi/thumbor/0.7.2]] (STABLE)
 
 ## thumbor Releases
+
+### 0.7.2 - [[http://pypi.python.org/pypi/thumbor/0.7.2]]
+
+* [Ticket #32 - Allow users to use a fit-in flag](https://github.com/globocom/thumbor/issues#issue/32)
 
 ### 0.7.0 - [[http://pypi.python.org/pypi/thumbor/0.7.0]]
 
