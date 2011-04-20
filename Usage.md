@@ -4,14 +4,15 @@ Using thumbor is really straightforward. thumbor offers one endpoint for retriev
 
 ## Image Endpoint
 
-> **http://_<thumbor-server>_/AxB:CxD/-Ex-F/HALIGN/VALIGN/SMART/_<image-uri>_**
+> **http://_<thumbor-server>_/AxB:CxD/fit-in/-Ex-F/HALIGN/VALIGN/smart/_<image-uri>_**
 
 * _<thumbor-server>_ is the address of the service currently running;
 * AxB:CxD means manually crop the image at top-left point AxB and bottom-right point CxD;
+* fit-in means that the generated image should not be auto-cropped and otherwise just fit in an imaginary box specified by ExF;
 * -Ex-F means resize the image to be ExF of height per width size. The minus signs mean flip horizontally and vertically;
 * HALIGN is horizontal alignment of crop;
 * VALIGN is vertical alignment of crop;
-* SMART means using smart detection of focal points;
+* smart means using smart detection of focal points;
 * _<image-uri>_ is the public URI for the image you want resized.
 
 ### Manual Crop
@@ -21,6 +22,18 @@ The manual crop is entirely optional. This is very useful for anyone that wants 
 The manual crop part of the url takes two points as arguments, separated by a colon. The first point is the left-top point of the cropping rectangle. The second point is the bottom-right point.
 
 This crop is performed before the rest of the operations, so it can be used as a _prepare_ step before resizing and smart-cropping. It is **very** useful when you just need to get that celebrity face on a big picture full of people, as an example.
+
+### Fit in
+
+The fit-in argument specifies that the image should not be auto-cropped and auto-resized to be **EXACTLY** the specified size, and should be fit in an imaginary box of "E" width and "F" height, instead.
+
+Let's say you have an image of 400px x 600px, and you need it to fit in a 300px x 200px frame. This is how thumbor would resize it:
+
+[[vertical-fit-in.png|frame|alt=An image in a vertical fit-in]]
+
+Now if you had an image of 800px x 600px, and you needed it to fit in a 300px x 800px frame. This is how thumbor would resize it:
+
+[[horizontal-fit-in.png|frame|alt=An image in a horizontal fit-in]]
 
 ### Image Size
 

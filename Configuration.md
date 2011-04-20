@@ -22,6 +22,13 @@ QUALITY = 80
 # the way images are to be loaded
 LOADER = 'thumbor.loaders.http_loader'
 
+# maximum size of the source image in Kbytes.
+# use 0 for no limit.
+# this is a very important measure to disencourage very
+# large source images.
+# THIS ONLY WORKS WITH http_loader.
+MAX_SOURCE_SIZE = 500
+
 # how to store the original images
 STORAGE = 'thumbor.storages.redis_storage'
 
@@ -31,11 +38,9 @@ FILE_STORAGE_ROOT_PATH = '/tmp'
 
 # if you are using the Redis storage, these are
 # the connection options to Redis Server.
-REDIS_STORAGE_SERVER = {
-    'port': 6379,
-    'host': 'localhost',
-    'db': 0
-})
+REDIS_STORAGE_SERVER_PORT = 6379
+REDIS_STORAGE_SERVER_HOST = 'localhost'
+REDIS_STORAGE_SERVER_DB = 0
 
 # imaging engine to use to process images
 ENGINE = 'thumbor.engines.imagemagick'

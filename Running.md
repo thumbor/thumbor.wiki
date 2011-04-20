@@ -24,6 +24,10 @@ The full path for the configuration file for this server.
 
 The log level to be used. Possible values are: _debug_, _info_, _warning_, _error_, _critical_ or _notset_. More on that at [[http://docs.python.org/library/logging.html]]. It defaults to _warning_.
 
+### -a or --app
+
+Allows the user to specify the application class to be used. This is a very advanced usage of thumbor. This argument is specified like: "namespace1.namespace2.class_name" as in "myproj.thumbor_support.MyProjThumborApp".
+
 ## Encrypting thumbor urls
 
 To help users create encrypted URLs (mostly for debugging purposes, since we recommend using the SDKs), thumbor comes with an application called thumbor-url.

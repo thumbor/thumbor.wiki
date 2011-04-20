@@ -1,8 +1,31 @@
 ## Stable Releases
 
-* **thumbor** - 0.5.1 - [[http://pypi.python.org/pypi/thumbor/0.5.1]] (STABLE)
+* **thumbor** - 0.6.5 - [[http://pypi.python.org/pypi/thumbor/0.6.5]] (STABLE)
 
 ## thumbor Releases
+
+### 0.6.5 - [[http://pypi.python.org/pypi/thumbor/0.6.5]]
+
+* [Ticket #16 - NoStorage Storage](https://github.com/globocom/thumbor/issues#issue/16)
+* [Ticket #24 - OpenCV File Issue](https://github.com/globocom/thumbor/issues#issue/24)
+* [Ticket #26 - BUG: Redis Configuration does not work](https://github.com/globocom/thumbor/issues#issue/26)
+* [Ticket #27 - BUG: Issue with cropping](https://github.com/globocom/thumbor/issues#issue/27)
+
+### 0.6.4 - [[http://pypi.python.org/pypi/thumbor/0.6.4]]
+
+* [Ticket #24 - OpenCV File Issue](https://github.com/globocom/thumbor/issues#issue/7)
+
+### 0.6.3 - [[http://pypi.python.org/pypi/thumbor/0.6.3]]
+
+* Some refactoring and added App and Handler inheritance support.
+
+### 0.6.2 - [[http://pypi.python.org/pypi/thumbor/0.6.2]]
+
+* [Ticket #7 - Validate for file size on the http loader](https://github.com/globocom/thumbor/issues#issue/7)
+
+### 0.6.1 - [[http://pypi.python.org/pypi/thumbor/0.6.1]]
+
+* Switched encryption from Triple-Des to AES due to standardization between programming languages.
 
 ### 0.5.1 - [[http://pypi.python.org/pypi/thumbor/0.5.1]]
 
