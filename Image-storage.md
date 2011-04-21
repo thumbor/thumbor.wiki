@@ -16,19 +16,35 @@ To use the filesystem storage set the configuration option of **_STORAGE_** to _
 
 ### Redis Storage
 
-The thumbor team strongly advises the usage of Redis as a storage, since it is **REALLY** fast and has built-in features that help us invalidate old image originals.
+The thumbor team strongly advises the usage of Redis ([[http://redis.io/]]) as a storage, since it is **REALLY** fast and has built-in features that help us invalidate old image originals.
 
-Redis eliminates the risks of locks as well. In order to use the redis storage set the configuration option of **_STORAGE_** to _**'thumbor.storages.redis'**_.
+Redis eliminates the risks of locks as well. In order to use the redis storage set the configuration option of **_STORAGE_** to _**'thumbor.storages.redis_storage'**_.
 
 You also need to configure the redis connection information using the **_REDIS_STORAGE_SERVER_PORT_**, **_REDIS_STORAGE_SERVER_HOST_** and **_REDIS_STORAGE_SERVER_DB_**, like this:
 
 ```python
-REDIS_STORAGE_SERVER_PORT = 6379
 REDIS_STORAGE_SERVER_HOST = 'localhost'
+REDIS_STORAGE_SERVER_PORT = 6379
 REDIS_STORAGE_SERVER_DB = 0
 ```
 
 There's a _**STORAGE_EXPIRATION_SECONDS**_ option that will determine the time in seconds that a file is considered to be expired. When a file is expired, thumbor will try to retrieve the file using the specified [[Image Loader]].
+
+### MongoDB Storage
+
+MongoDB ([[http://www.mongodb.org/]]) eliminates the risks of locks as well. In order to use the mongo storage set the configuration option of **_STORAGE_** to _**'thumbor.storages.mongo_storage'**_.
+
+You also need to configure the mongo connection information using the **_MONGO_STORAGE_SERVER_PORT_**, **_MONGO_STORAGE_SERVER_HOST_**, **_MONGO_STORAGE_SERVER_DB_** and **_MONGO_STORAGE_SERVER_COLLECTION_**,  like this:
+
+```python
+MONGO_STORAGE_SERVER_HOST = 'localhost'
+MONGO_STORAGE_SERVER_PORT = 27017
+MONGO_STORAGE_SERVER_DB = 0
+MONGO_STORAGE_SERVER_COLLECTION = 'images'
+```
+
+There's a _**STORAGE_EXPIRATION_SECONDS**_ option that will determine the time in seconds that a file is considered to be expired. When a file is expired, thumbor will try to retrieve the file using the specified [[Image Loader]].
+
 
 ### NoStorage Storage
 
