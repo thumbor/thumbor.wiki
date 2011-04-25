@@ -18,9 +18,9 @@ The Redis storage requires the "redis" python package, easily installed using `p
 
 ## Imaging Engine
 
-Choosing at least one imaging engine is required. The imaging engine is responsible for loading, resizing, cropping, etc. thumbor comes pre-packaged with PIL and ImageMagick image engines.
+Choosing at least one imaging engine is required. The imaging engine is responsible for loading, resizing, cropping, etc. thumbor comes pre-packaged with PIL, ImageMagick, GraphicsMagick and OpenCV image engines.
 
-We recommend the ImageMagick or GraphicsMagick image engines as they produce better results.
+We recommend the GraphicsMagick image engine as it produce better results, faster.
 
 If you choose the PIL engine, you have to install PIL ([[http://www.pythonware.com/products/pil/]]). There are many tutorials on the web on how to install it depending on your operating system. The team behind thumbor uses the pip installation version of PIL.
 
@@ -29,6 +29,8 @@ If you decide on the ImageMagick ([[http://www.imagemagick.org/]]) one, you have
 thumbor comes pre-packaged with the necessary bindings to talk to your installation of imagemagick in python, so you just need to install the ImageMagick library itself.
 
 If you go with the graphicsmagick engine, you have to install it. More info on their website at http://www.graphicsmagick.org/. thumbor also requires pgmagick (python bindings for GraphicsMagick) to be installed. More info on https://bitbucket.org/hhatto/pgmagick/src.
+
+If you decide on the OpenCV engine, you'll need to have it installed. Below we explain how to install OpenCV in the Facial and Feature Detection section.
 
 ## Facial and Feature Detection
 
