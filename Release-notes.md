@@ -1,8 +1,13 @@
 ## Stable Releases
 
-* **thumbor** - 0.7.5 - [[http://pypi.python.org/pypi/thumbor/0.7.5]] (STABLE)
+* **thumbor** - 0.7.6 - [[http://pypi.python.org/pypi/thumbor/0.7.6]] (STABLE)
 
 ## thumbor Releases
+
+### 0.7.6 - [[http://pypi.python.org/pypi/thumbor/0.7.6]]
+
+* [Ticket #35 - MySQL Storage](https://github.com/globocom/thumbor/issues#issue/35)
+* [Ticket #31 - NoStorage Storage needs to be updated to include no crypto support](https://github.com/globocom/thumbor/issues#issue/31)
 
 ### 0.7.5 - [[http://pypi.python.org/pypi/thumbor/0.7.5]]
 
