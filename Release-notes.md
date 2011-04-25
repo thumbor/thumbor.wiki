@@ -1,8 +1,12 @@
 ## Stable Releases
 
-* **thumbor** - 0.7.6 - [[http://pypi.python.org/pypi/thumbor/0.7.6]] (STABLE)
+* **thumbor** - 0.7.7 - [[http://pypi.python.org/pypi/thumbor/0.7.7]] (STABLE)
 
 ## thumbor Releases
+
+### 0.7.7 - [[http://pypi.python.org/pypi/thumbor/0.7.7]]
+
+* [Ticket #29 - Create an OpenCV Engine](https://github.com/globocom/thumbor/issues#issue/29)
 
 ### 0.7.6 - [[http://pypi.python.org/pypi/thumbor/0.7.6]]
 
