@@ -2,7 +2,7 @@ thumbor uses image storages to perform less retrievals of images from the source
 
 ## Pre-Packaged Storages
 
-thumbor comes with filesytem and redis storages.
+thumbor comes with **filesytem**, **redis**, **mongodb** and **mysql** storages. There's also a nostorage storage for debugging or benchmarking purposes.
 
 ### Filesystem Storage
 
@@ -45,6 +45,22 @@ MONGO_STORAGE_SERVER_COLLECTION = 'images'
 
 There's a _**STORAGE_EXPIRATION_SECONDS**_ option that will determine the time in seconds that a file is considered to be expired. When a file is expired, thumbor will try to retrieve the file using the specified [[Image Loader]].
 
+### MySQL Storage
+
+MySQL ([[http://www.mysql.com/]]) also handles locks. In order to use the mysql storage set the configuration option of **_STORAGE_** to _**'thumbor.storages.mysql_storage'**_.
+
+The connection information to MySQL is done via the **_MYSQL_STORAGE_SERVER_PORT_**, **_MYSQL_STORAGE_SERVER_HOST_**, **_MYSQL_STORAGE_SERVER_DB_** and **_MYSQL_STORAGE_SERVER_TABLE_** options. The user and password to connect with are specified in the options **_MYSQL_STORAGE_SERVER_USER_** and **_MYSQL_STORAGE_SERVER_PASSWORD_**. Here's a sample configuration:
+
+```python
+MYSQL_STORAGE_SERVER_HOST = 'localhost'
+MYSQL_STORAGE_SERVER_PORT = 3306
+MYSQL_STORAGE_SERVER_USER = 'user'
+MYSQL_STORAGE_SERVER_PASSWORD = 'pass'
+MYSQL_STORAGE_SERVER_DB = 'my_db'
+MYSQL_STORAGE_SERVER_COLLECTION = 'images'
+```
+
+There's a _**STORAGE_EXPIRATION_SECONDS**_ option that will determine the time in seconds that a file is considered to be expired. When a file is expired, thumbor will try to retrieve the file using the specified [[Image Loader]].
 
 ### NoStorage Storage
 
