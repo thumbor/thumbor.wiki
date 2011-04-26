@@ -1,8 +1,12 @@
 ## Stable Releases
 
-* **thumbor** - 0.7.7 - [[http://pypi.python.org/pypi/thumbor/0.7.7]] (STABLE)
+* **thumbor** - 0.7.8 - [[http://pypi.python.org/pypi/thumbor/0.7.8]] (STABLE)
 
 ## thumbor Releases
+
+### 0.7.8 - [[http://pypi.python.org/pypi/thumbor/0.7.8]]
+
+* [Ticket #36 - Change Mongo Storage to use GridFS](https://github.com/globocom/thumbor/issues#issue/36)
 
 ### 0.7.7 - [[http://pypi.python.org/pypi/thumbor/0.7.7]]
 
