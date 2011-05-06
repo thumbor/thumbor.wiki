@@ -68,12 +68,40 @@ This is a storage intended for debugging or benchmarking purposes. It does not s
 
 In order to use this storage set the configuration option of **_STORAGE_** to _**'thumbor.storages.no_storage'**_.
 
+### MixedStorage Storage
+
+This is a storage intended for scenarios where you want to store the original images files one way and the security key another.
+
+A good example would be storing files in the filesystem, while storing security keys in a database.
+
+In order to use this storage set the configuration option of **_STORAGE_** to _**'thumbor.storages.mixed_storage'**_.
+
+You must specify the `MIXED_STORAGE_FILE_STORAGE` and `MIXED_STORAGE_CRYPTO_STORAGE` options to define the original images storage and the security key storage, respectively. Here's a sample configuration:
+
+```python
+MIXED_STORAGE_FILE_STORAGE = 'thumbor.storages.file_storage'
+MIXED_STORAGES_CRYPTO_STORAGE = 'thumbor.storages.mysql_storage'
+
+FILE_STORAGE_ROOT_PATH = '/tmp/mypath'
+
+MYSQL_STORAGE_SERVER_HOST = 'localhost'
+MYSQL_STORAGE_SERVER_PORT = 3306
+MYSQL_STORAGE_SERVER_USER = 'user'
+MYSQL_STORAGE_SERVER_PASSWORD = 'pass'
+MYSQL_STORAGE_SERVER_DB = 'my_db'
+MYSQL_STORAGE_SERVER_COLLECTION = 'images'
+```
+
+As you can see, you still have to tell thumbor the specific configurations for each storage you choose.
+
 ## Custom Storages
 
 If the built-in storages do not suit your needs, you can always implement your own storage and use it in the **_STORAGE_** configuration.
 
 All you have to do is create a class called Storage that inherits from BaseStorage in your module, as can be seen in [[https://github.com/globocom/thumbor/blob/master/thumbor/storages/file_storage.py]].
 
-This class should implement the get and put methods.
+This class should implement the get, put, get_crypto and put_crypto methods.
 
 `get(path)` retrieves an image from the storage and `put(path, bytes)` saves the image to the storage.
+
+`get_crypto(path)` retrieves the security key from the storage for the given path and `put(path)` saves the security key currently loaded in thumbor to the storage.
