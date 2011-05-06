@@ -1,8 +1,12 @@
 ## Stable Releases
 
-* **thumbor** - 0.7.10 - [[http://pypi.python.org/pypi/thumbor/0.7.10]] (STABLE)
+* **thumbor** - 0.7.11 - [[http://pypi.python.org/pypi/thumbor/0.7.11]] (STABLE)
 
 ## thumbor Releases
+
+### 0.7.11 - [[http://pypi.python.org/pypi/thumbor/0.7.11]]
+
+* Loader and file storage fixed.
 
 ### 0.7.10 - [[http://pypi.python.org/pypi/thumbor/0.7.10]]
 
