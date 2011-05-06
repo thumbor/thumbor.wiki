@@ -1,8 +1,12 @@
 ## Stable Releases
 
-* **thumbor** - 0.7.9 - [[http://pypi.python.org/pypi/thumbor/0.7.9]] (STABLE)
+* **thumbor** - 0.7.10 - [[http://pypi.python.org/pypi/thumbor/0.7.10]] (STABLE)
 
 ## thumbor Releases
+
+### 0.7.10 - [[http://pypi.python.org/pypi/thumbor/0.7.10]]
+
+* Fit-in bug fixed.
 
 ### 0.7.9 - [[http://pypi.python.org/pypi/thumbor/0.7.9]]
 
