@@ -1,4 +1,4 @@
-thumbor depends on the Tornado web server ([[http://www.tornadoweb.org/]]). It can easily be installed, thus we won't cover it here.
+thumbor uses the Tornado web server ([[http://www.tornadoweb.org/]]), which is automatically installed.
 
 The other requirements for using thumbor depend on your choice of features, which is why we'll outline here the requirements per feature used, instead of overall requirements.
 
@@ -6,7 +6,7 @@ The other requirements for using thumbor depend on your choice of features, whic
 
 The loader is the class responsible for loading the images before transformations. The requirements depend on each loader.
 
-The filesystem loader does not have any dependencies, while the Http loader requires the PyCurl library. It is easily installed using `pip install pycurl`.
+The filesystem loader does not have any dependencies, while the Http loader requires the PyCurl library - which is installed during thumbor's install.
 
 ## Storage
 
@@ -14,7 +14,7 @@ The storage class is responsible for keeping the original images in a local cach
 
 The filesystem storage does not have any dependencies (other than setting the proper configurations in the configuration file).
 
-The Redis storage requires the "redis" python package, easily installed using `pip install redis`.
+The Redis storage requires the "redis" python package, which is installed during thumbor's install.
 
 ## Imaging Engine
 
@@ -22,7 +22,7 @@ Choosing at least one imaging engine is required. The imaging engine is responsi
 
 We recommend the GraphicsMagick image engine as it produce better results, faster.
 
-If you choose the PIL engine, you have to install PIL ([[http://www.pythonware.com/products/pil/]]). There are many tutorials on the web on how to install it depending on your operating system. The team behind thumbor uses the pip installation version of PIL.
+If you choose the PIL ([[http://www.pythonware.com/products/pil/]]) engine, there are no aditional steps as it is installed during thumbor's install. The team behind thumbor uses the pip installation version of PIL.
 
 If you decide on the ImageMagick ([[http://www.imagemagick.org/]]) one, you have to install it yourself. There are also several tutorials on installing it depending on your operating system.
 
