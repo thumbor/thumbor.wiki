@@ -4,6 +4,10 @@
 
 ## thumbor Releases
 
+### 0.8.0 - [[http://pypi.python.org/pypi/thumbor/0.8.0]]
+
+* [Ticket #41 - Store in the storage the detection results for later usage.](https://github.com/globocom/thumbor/issues#issue/41)
+
 ### 0.7.14 - [[http://pypi.python.org/pypi/thumbor/0.7.14]]
 
 * Minor Fixes.
