@@ -1,6 +1,6 @@
 ## Stable Releases
 
-* **thumbor** - 0.7.14 - [[http://pypi.python.org/pypi/thumbor/0.7.14]] (STABLE)
+* **thumbor** - 0.8.0 - [[http://pypi.python.org/pypi/thumbor/0.8.0]] (STABLE)
 
 ## thumbor Releases
 
