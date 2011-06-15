@@ -1,8 +1,13 @@
 ## Stable Releases
 
-* **thumbor** - 0.8.0 - [[http://pypi.python.org/pypi/thumbor/0.8.0]] (STABLE)
+* **thumbor** - 0.8.2 - [[http://pypi.python.org/pypi/thumbor/0.8.2]] (STABLE)
 
 ## thumbor Releases
+
+### 0.8.2 - [[http://pypi.python.org/pypi/thumbor/0.8.2]]
+
+* Minor Fixes.
+* Performance Fixes.
 
 ### 0.8.0 - [[http://pypi.python.org/pypi/thumbor/0.8.0]]
 
