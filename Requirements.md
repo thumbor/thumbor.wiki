@@ -36,8 +36,6 @@ If you decide on the OpenCV engine, you'll need to have it installed. Below we e
 
 For facial or feature detection (more on that at [[Detection Algorithms]]) thumbor relies on OpenCV's  ([[http://opencv.willowgarage.com/wiki/Welcome]]) detection algorithms. In order to use the detectors that come pre-packaged with thumbor you'll need to have both OpenCV 2.2 (or greater) and it's bindings for python working.
 
-thumbor also requires PIL to be installed if you are using the OpenCV library, since thumbor uses PIL internally to load images from buffers.
-
 Installing OpenCV with python support can be a little tricky, so here are some resources that might help you get started:
 
 * [[http://opencv.willowgarage.com/wiki/InstallGuide]] - Official OpenCV install guide;
