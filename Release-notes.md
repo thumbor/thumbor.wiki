@@ -1,8 +1,12 @@
 ## Stable Releases
 
-* **thumbor** - 0.9.0 - [[http://pypi.python.org/pypi/thumbor/0.9.0]] (STABLE)
+* **thumbor** - 0.9.1 - [[http://pypi.python.org/pypi/thumbor/0.9.1]] (STABLE)
 
 ## thumbor Releases
+
+### 0.9.1 - [[http://pypi.python.org/pypi/thumbor/0.9.1]]
+
+* Fixes issue with redis storage.
 
 ### 0.9.0 - [[http://pypi.python.org/pypi/thumbor/0.9.0]]
 
