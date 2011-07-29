@@ -1,8 +1,12 @@
 ## Stable Releases
 
-* **thumbor** - 0.8.2 - [[http://pypi.python.org/pypi/thumbor/0.8.2]] (STABLE)
+* **thumbor** - 0.9.0 - [[http://pypi.python.org/pypi/thumbor/0.9.0]] (STABLE)
 
 ## thumbor Releases
+
+### 0.9.0 - [[http://pypi.python.org/pypi/thumbor/0.9.0]]
+
+* Serious BUG Fix. OpenCV Detector data was being returned incorrectly.
 
 ### 0.8.2 - [[http://pypi.python.org/pypi/thumbor/0.8.2]]
 
