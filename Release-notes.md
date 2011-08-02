@@ -1,8 +1,12 @@
 ## Stable Releases
 
-* **thumbor** - 0.9.1 - [[http://pypi.python.org/pypi/thumbor/0.9.1]] (STABLE)
+* **thumbor** - 0.9.3 - [[http://pypi.python.org/pypi/thumbor/0.9.3]] (STABLE)
 
 ## thumbor Releases
+
+### 0.9.3 - [[http://pypi.python.org/pypi/thumbor/0.9.3]]
+
+* Fixes issue with mysql storage.
 
 ### 0.9.1 - [[http://pypi.python.org/pypi/thumbor/0.9.1]]
 
