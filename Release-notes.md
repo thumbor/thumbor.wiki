@@ -1,10 +1,10 @@
 ## Stable Releases
 
-* **thumbor** - 0.9.5 - [[http://pypi.python.org/pypi/thumbor/0.9.5]] (STABLE)
+* **thumbor** - 0.9.6 - [[http://pypi.python.org/pypi/thumbor/0.9.6]] (STABLE)
 
 ## thumbor Releases
 
-### 0.9.5 - [[http://pypi.python.org/pypi/thumbor/0.9.5]]
+### 0.9.6 - [[http://pypi.python.org/pypi/thumbor/0.9.6]]
 
 * Crypto Handler refactored. Improved decrypting performance.
 
