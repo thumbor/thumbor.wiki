@@ -1,8 +1,16 @@
 ## Stable Releases
 
-* **thumbor** - 0.9.6 - [[http://pypi.python.org/pypi/thumbor/0.9.6]] (STABLE)
+* **thumbor** - 1.1.0 - [[http://pypi.python.org/pypi/thumbor/1.1.0]] (STABLE)
 
 ## thumbor Releases
+
+### 1.1.0 - [[http://pypi.python.org/pypi/thumbor/1.1.0]]
+
+* Fixed bug with smart cropping manual cropped images.
+
+### 1.0.0 - [[http://pypi.python.org/pypi/thumbor/1.0.0]]
+
+* Fixed major bug with manual cropping.
 
 ### 0.9.6 - [[http://pypi.python.org/pypi/thumbor/0.9.6]]
 
