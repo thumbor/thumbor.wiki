@@ -16,6 +16,24 @@ The storage is responsible for storing the source image bytes and related metada
 
 i.e.: thumbor.storages.file_storage
 
+### MIXED_STORAGE_FILE_STORAGE
+
+If you are using thumbor's mixed storage (thumbor.storages.mixed_storage), this is where you specify the storage that will be used to store images. **This must be a full namespace module (a.k.a. python has to be able to __import__ it).**
+
+i.e.: thumbor.storages.file_storage
+
+### MIXED_STORAGE_CRYPTO_STORAGE
+
+If you are using thumbor's mixed storage (thumbor.storages.mixed_storage), this is where you specify the storage that will be used to store cryptography information. **This must be a full namespace module (a.k.a. python has to be able to __import__ it).**
+
+i.e.: thumbor.storages.redis_storage
+
+### MIXED_STORAGE_DETECTOR_STORAGE
+
+If you are using thumbor's mixed storage (thumbor.storages.mixed_storage), this is where you specify the storage that will be used to store facial and feature detection results. **This must be a full namespace module (a.k.a. python has to be able to __import__ it).**
+
+i.e.: thumbor.storages.mongo_storage
+
 ### ENGINE
 
 The engine is responsible for transforming the image. **This must be a full namespace module (a.k.a. python has to be able to __import__ it).**
@@ -26,6 +44,34 @@ Thumbor ships with four imaging engines:
 * thumbor.engines.opencv
 * thumbor.engines.imagemagick
 * thumbor.engines.graphicsmagick
+
+### MAGICKWAND_PATH
+
+If you are using thumbor's imagemagick engine (thumbor.engines.imagemagick), this is where you specify the path(s) where magickwand might be found.
+
+i.e.: ["/usr/lib", "/usr/local/lib"]
+
+## Metadata Section
+
+### META_CALLBACK_NAME
+
+If you want thumbor to use JSONP for image metadata instead of using JSON, just set this variable to the callback name you want.
+
+i.e.: "thumbor_callback"
+
+## Face and Feature Detection Section
+
+### DETECTORS
+
+This options specifies the detectors that should run the image to check for focal points.
+
+i.e.: ["thumbor.detectors.face_detector", "thumbor.detectors.feature_detector"]
+
+### FACE_DETECTOR_CASCADE_FILE
+
+This option specifies the cascade (XML) file path to train openCV to find faces.
+
+i.e.: haarcascade_frontalface_alt.xml
 
 ## Imaging Section
 
@@ -62,7 +108,7 @@ This option specifies that the /unsafe url should be available in this thumbor i
 
 ## Loader Options Section
 
-## FILE_LOADER_ROOT_PATH
+### FILE_LOADER_ROOT_PATH
 
 In case you are using thumbor's built-in file loader, this is the option that allows you to specify where to find the images.
 
@@ -130,9 +176,43 @@ i.e.: 0
 
 ## MySQL Storage Section
 
+### MYSQL_STORAGE_SERVER_HOST
 
+The host where MySQL is running in.
 
-The full-form of the configuration file is this:
+i.e.: localhost
+
+### MYSQL_STORAGE_SERVER_PORT
+
+The port where MySQL is listening.
+
+i.e.: 3306
+
+### MYSQL_STORAGE_SERVER_USER
+
+The user that thumbor will use to connect with MySQL.
+
+i.e.: thumbor
+
+### MYSQL_STORAGE_SERVER_PASSWORD
+
+The password that thumbor will use to connect with MySQL.
+
+i.e.: mypass
+
+### MYSQL_STORAGE_SERVER_DB
+
+The database name where thumbor will store images and metadata.
+
+i.e.: thumbor
+
+### MYSQL_STORAGE_SERVER_TABLE
+
+The table name where thumbor will store images and metadata.
+
+i.e.: images
+
+## Example of Configuration File
 
 ```python
 # the domains that can have their images resized
