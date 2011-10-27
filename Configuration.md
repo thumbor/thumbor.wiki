@@ -2,19 +2,19 @@
 
 thumbor's configuration file is just a regular python script. Tornado loads it and places the specified options under the Tornado.options.options dictionary.
 
-### Loader
+### LOADER
 
 The loader is responsible for retrieving the source image that thumbor will work with. This configuration defines the module that thumbor will use for it. **This must be a full namespace module (a.k.a. python has to be able to __import__ it).**
 
 i.e.: thumbor.loaders.http_loader
 
-### Storage
+### STORAGE
 
 The storage is responsible for storing the source image bytes and related metadata (face-detection, encryption and such) so that we don't keep loading it every time. **This must be a full namespace module (a.k.a. python has to be able to __import__ it).**
 
 i.e.: thumbor.storages.file_storage
 
-### Engine
+### ENGINE
 
 The engine is responsible for transforming the image. **This must be a full namespace module (a.k.a. python has to be able to __import__ it).**
 
@@ -25,8 +25,18 @@ Thumbor ships with four imaging engines:
 * thumbor.engines.imagemagick
 * thumbor.engines.graphicsmagick
 
-### Allowed Sources
-This configuration defines the source of the images that thumbor will load. This is only used in the HttpLoader (check the loader configuration above).
+### ALLOWED_SOURCES
+This configuration defines the source of the images that thumbor will load. This is only used in the HttpLoader (check the LOADER configuration above).
+
+i.e.: ALLOWED_SOURCE=['http://s.glbimg.com']
+
+### MAX_WIDTH and MAX_HEIGHT
+
+These define the box that the resulting image for thumbor must fit-in. This means that no image that thumbor generates will have a width larger than MAX_WIDTH or height larger than MAX_HEIGHT.
+
+i.e.:
+MAX_WIDTH = 1200
+MAX_HEIGHT = 800 
 
 The full-form of the configuration file is this:
 
