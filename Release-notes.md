@@ -1,8 +1,12 @@
 ## Stable Releases
 
-* **thumbor** - 1.1.0 - [[http://pypi.python.org/pypi/thumbor/1.1.0]] (STABLE)
+* **thumbor** - 1.2.1 - [[http://pypi.python.org/pypi/thumbor/1.2.1]] (STABLE)
 
 ## thumbor Releases
+
+### 1.2.1 - [[http://pypi.python.org/pypi/thumbor/1.2.1]]
+
+* Fixed minor issues with storing openCV results.
 
 ### 1.1.0 - [[http://pypi.python.org/pypi/thumbor/1.1.0]]
 
