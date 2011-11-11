@@ -38,12 +38,12 @@ i.e.: thumbor.storages.mongo_storage
 
 The engine is responsible for transforming the image. **This must be a full namespace module (a.k.a. python has to be able to __import__ it).**
 
-Thumbor ships with four imaging engines:
+Thumbor ships with three imaging engines:
 
 * thumbor.engines.pil
 * thumbor.engines.opencv
-* thumbor.engines.imagemagick
 * thumbor.engines.graphicsmagick
+* <del>thumbor.engines.imagemagick</del> (This engine isn't supported anymore, check [#52](https://github.com/globocom/thumbor/issues/52))
 
 ### MAGICKWAND_PATH
 
