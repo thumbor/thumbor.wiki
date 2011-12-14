@@ -21,7 +21,6 @@ And that's not even counting varying the available options.
 Other than that, the user can ask for images that do not exist, thus forcing us to perform useless http GET operations or filesystem operations.
 
 We classified both scenarios above as **URL Tampering**.
-
 ### Stopping Tampering
 
 In order to prevent users from tampering with the URL, thumbor provides a configuration called `SECURITY_KEY`. This is the key used to encrypt and decrypt the url.
