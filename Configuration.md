@@ -51,6 +51,22 @@ If you are using thumbor's imagemagick engine (thumbor.engines.imagemagick), thi
 
 i.e.: ["/usr/lib", "/usr/local/lib"]
 
+## Filters Section
+
+In order to specify the filters that thumbor will use, you need a configuration key called FILTERS. This is a regular python list with the full names (names that python can import) of the filter modules you want to use.
+
+An example:
+
+FILTERS = [
+    'thumbor.filters.brightness',
+    'thumbor.filters.contrast',
+    'thumbor.filters.rgb',
+    'thumbor.filters.round_corner',
+    'thumbor.filters.quality',
+    'thumbor.filters.noise',
+    'thumbor.filters.watermark',
+]
+
 ## Metadata Section
 
 ### META_CALLBACK_NAME
