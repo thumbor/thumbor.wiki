@@ -4,7 +4,7 @@ Using thumbor is really straightforward. thumbor offers one endpoint for retriev
 
 ## Image Endpoint
 
-> **http://_<thumbor-server>_/AxB:CxD/fit-in/-Ex-F/HALIGN/VALIGN/smart/filters:FILTERNAME(ARGUMENT):FILTERNAME(ARGUMENT)/_<image-uri>_**
+> **http://_<thumbor-server>_/AxB:CxD/fit-in/-Ex-F/HALIGN/VALIGN/smart/filters:FILTERNAME(ARGUMENT)/_<image-uri>_**
 
 * _<thumbor-server>_ is the address of the service currently running;
 * AxB:CxD means manually crop the image at left-top point AxB and right-bottom point CxD;
