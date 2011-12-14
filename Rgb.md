@@ -14,6 +14,6 @@ This filter changes the amount of color in each of the three channels.
 
 http://thumbor-server/filters:rgb(20,-20,40)/some/image.jpg
 
-[[tom_before_brightness.jpg|frame|alt=Picture before the contrast filter]]
+[[tom_before_brightness.jpg|frame|alt=Picture before the RGB filter]]
 
 [[tom_after_rgb.jpg|frame|alt=Picture after RGB filter]]
