@@ -1,3 +1,5 @@
+brightness(amount)
+
 ## Description
 
 This filter increases or decreases the image brightness.
