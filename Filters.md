@@ -20,5 +20,7 @@ Currently it has the following built-in filters:
 * [[Brightness]]
 * [[Contrast]]
 * [[Noise]]
+* [[Quality]]
 * [[RGB]]
 * [[Round Corners]]
+* [[Watermark]]
