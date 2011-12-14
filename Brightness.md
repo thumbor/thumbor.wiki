@@ -1,4 +1,4 @@
-brightness(amount)
+Usage: brightness(amount)
 
 ## Description
 
