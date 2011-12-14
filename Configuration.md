@@ -57,6 +57,7 @@ In order to specify the filters that thumbor will use, you need a configuration 
 
 An example:
 
+```python
 FILTERS = [
     'thumbor.filters.brightness',
     'thumbor.filters.contrast',
