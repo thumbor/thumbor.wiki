@@ -67,6 +67,7 @@ FILTERS = [
     'thumbor.filters.noise',
     'thumbor.filters.watermark',
 ]
+```
 
 ## Metadata Section
 
