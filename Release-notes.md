@@ -1,8 +1,17 @@
 ## Stable Releases
 
-* **thumbor** - 1.2.1 - [[http://pypi.python.org/pypi/thumbor/1.2.1]] (STABLE)
+* **thumbor** - 2.0.0 - [[http://pypi.python.org/pypi/thumbor/2.0.0]] (STABLE)
 
 ## thumbor Releases
+
+### 2.0.0 - [[http://pypi.python.org/pypi/thumbor/2.0.0]]
+
+* Debug mode.
+* Filter Support.
+* Brightness, Contrast, Noise, Quality, RGB, Round Corner and Watermark filters.
+* ImageMagick engine removed.
+* JSONP callback can now be passed as an argument.
+* Minor fixes.
 
 ### 1.2.1 - [[http://pypi.python.org/pypi/thumbor/1.2.1]]
 
