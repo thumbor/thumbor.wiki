@@ -5,7 +5,7 @@ Even though the process of generating safe image URLs is explained in the [[Secu
 ### Python
 * [libthumbor](https://github.com/heynemann/libthumbor) - Python library to enable easy usage of thumbor.
 
-### Node.js
+### Node.js (not yet functional)
 * [node-thumbor](https://github.com/fabiomcosta/node-thumbor) - Node.js module to easily generate thumbor encrypted urls.
 
 ### Ruby
