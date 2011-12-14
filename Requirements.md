@@ -22,15 +22,13 @@ The mySQL storage requires the "MySQLdb" python package.
 
 ## Imaging Engine
 
-Choosing at least one imaging engine is required. The imaging engine is responsible for loading, resizing, cropping, etc. thumbor comes pre-packaged with PIL, ImageMagick, GraphicsMagick and OpenCV image engines.
+Choosing at least one imaging engine is required. The imaging engine is responsible for loading, resizing, cropping, etc. thumbor comes pre-packaged with PIL, GraphicsMagick and OpenCV image engines.
+
+We dropped support for ImageMagick as GraphicsMagick is a better option with similar API and requirements.
 
 We recommend the GraphicsMagick image engine as it produce better results, faster.
 
 If you choose the PIL ([[http://www.pythonware.com/products/pil/]]) engine, there are no aditional steps as it is installed during thumbor's install. The team behind thumbor uses the pip installation version of PIL.
-
-If you decide on the ImageMagick ([[http://www.imagemagick.org/]]) one, you have to install it yourself. There are also several tutorials on installing it depending on your operating system.
-
-thumbor comes pre-packaged with the necessary bindings to talk to your installation of imagemagick in python, so you just need to install the ImageMagick library itself.
 
 If you go with the graphicsmagick engine, you have to install it. More info on their website at http://www.graphicsmagick.org/. thumbor also requires pgmagick (python bindings for GraphicsMagick) to be installed. More info on https://bitbucket.org/hhatto/pgmagick/src.
 
