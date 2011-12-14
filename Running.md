@@ -20,6 +20,10 @@ The port that Tornado will listen for incoming request. It defaults to _8888_.
 
 The full path for the configuration file for this server.
 
+### -k or --keyfile
+
+The full path for the file containing the security key to be used for this server.
+
 ### -l or --log-level
 
 The log level to be used. Possible values are: _debug_, _info_, _warning_, _error_, _critical_ or _notset_. More on that at [[http://docs.python.org/library/logging.html]]. It defaults to _warning_.
