@@ -4,7 +4,7 @@ Using thumbor is really straightforward. thumbor offers one endpoint for retriev
 
 ## Image Endpoint
 
-> **http://_<thumbor-server>_/AxB:CxD/fit-in/-Ex-F/HALIGN/VALIGN/smart/_<image-uri>_**
+> **http://_<thumbor-server>_/AxB:CxD/fit-in/-Ex-F/HALIGN/VALIGN/smart/filters:FILTERNAME(ARGUMENT):FILTERNAME(ARGUMENT)/_<image-uri>_**
 
 * _<thumbor-server>_ is the address of the service currently running;
 * AxB:CxD means manually crop the image at left-top point AxB and right-bottom point CxD;
@@ -13,6 +13,7 @@ Using thumbor is really straightforward. thumbor offers one endpoint for retriev
 * HALIGN is horizontal alignment of crop;
 * VALIGN is vertical alignment of crop;
 * smart means using smart detection of focal points;
+* filters can be applied sequentially to the image before returning;
 * _<image-uri>_ is the public URI for the image you want resized.
 
 ### Manual Crop
@@ -88,6 +89,12 @@ Even though Thumbor comes with facial recognition of Focal Points as well as fea
 There's not much to this option, since we'll cover it in the [[Detection Algorithms]] page. If you use it in the url, smart cropping will be performed and will override both horizontal and vertical alignments if it finds any Focal Points.
 
 **The default value (in case it is omitted) for this option is not to use smart cropping.**
+
+### Filters
+
+Thumbor allows for usage of a filter pipeline that will be applied sequentially to the image. Filters are covered in the [[Filters]] page if you want to know more.
+
+To use filters add a "filters:" part in your URL. Filters are like function calls "filter_name(argument, argument2, etc)" and are separated using the ':' character.
 
 ### Image URI
 
