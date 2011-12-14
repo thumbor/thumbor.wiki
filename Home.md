@@ -22,6 +22,6 @@ The safe url for the above URL would look like (check [[Security]] for more deta
 * [[Crop and Resize Algorithms]] and [[Detection Algorithms]]
 * [[Custom Detection]]
 * [[Image Loader]] and [[Image Storage]]
-* [[Logging and Signals]]
+* [[Logging]]
 * [[Release Notes]]
 * [[Licensing]]
