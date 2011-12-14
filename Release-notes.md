@@ -1,10 +1,10 @@
 ## Stable Releases
 
-* **thumbor** - 2.0.0 - [[http://pypi.python.org/pypi/thumbor/2.0.0]] (STABLE)
+* **thumbor** - 2.0.1 - [[http://pypi.python.org/pypi/thumbor/2.0.1]] (STABLE)
 
 ## thumbor Releases
 
-### 2.0.0 - [[http://pypi.python.org/pypi/thumbor/2.0.0]]
+### 2.0.1 - [[http://pypi.python.org/pypi/thumbor/2.0.1]]
 
 * Debug mode.
 * Filter Support.
