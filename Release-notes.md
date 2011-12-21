@@ -1,8 +1,12 @@
 ## Stable Releases
 
-* **thumbor** - 2.0.1 - [[http://pypi.python.org/pypi/thumbor/2.0.1]] (STABLE)
+* **thumbor** - 2.0.2 - [[http://pypi.python.org/pypi/thumbor/2.0.2]] (STABLE)
 
 ## thumbor Releases
+
+### 2.0.2 - [[http://pypi.python.org/pypi/thumbor/2.0.2]]
+
+* Fixed issue with specifying the jsonp callback.
 
 ### 2.0.1 - [[http://pypi.python.org/pypi/thumbor/2.0.1]]
 
