@@ -1,8 +1,12 @@
 ## Stable Releases
 
-* **thumbor** - 2.0.2 - [[http://pypi.python.org/pypi/thumbor/2.0.2]] (STABLE)
+* **thumbor** - 2.0.3 - [[http://pypi.python.org/pypi/thumbor/2.0.3]] (STABLE)
 
 ## thumbor Releases
+
+### 2.0.3 - [[http://pypi.python.org/pypi/thumbor/2.0.3]]
+
+* Fixes to native extensions used in filters.
 
 ### 2.0.2 - [[http://pypi.python.org/pypi/thumbor/2.0.2]]
 
