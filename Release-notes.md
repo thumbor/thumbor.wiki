@@ -1,8 +1,12 @@
 ## Stable Releases
 
-* **thumbor** - 2.0.3 - [[http://pypi.python.org/pypi/thumbor/2.0.3]] (STABLE)
+* **thumbor** - 2.0.5 - [[http://pypi.python.org/pypi/thumbor/2.0.5]] (STABLE)
 
 ## thumbor Releases
+
+### 2.0.5 - [[http://pypi.python.org/pypi/thumbor/2.0.5]]
+
+* Improved PIL graphics engine to support different ICC profiles. It now keeps the existing ICC profile if there is one. This improves drastically the image quality. Very recommended update.
 
 ### 2.0.3 - [[http://pypi.python.org/pypi/thumbor/2.0.3]]
 
