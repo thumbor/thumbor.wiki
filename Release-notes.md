@@ -1,8 +1,12 @@
 ## Stable Releases
 
-* **thumbor** - 2.0.5 - [[http://pypi.python.org/pypi/thumbor/2.0.5]] (STABLE)
+* **thumbor** - 2.1.0 - [[http://pypi.python.org/pypi/thumbor/2.1.0]] (STABLE)
 
 ## thumbor Releases
+
+### 2.1.0 - [[http://pypi.python.org/pypi/thumbor/2.1.0]]
+
+* Updated tornado to release 2.1.1.
 
 ### 2.0.5 - [[http://pypi.python.org/pypi/thumbor/2.0.5]]
 
