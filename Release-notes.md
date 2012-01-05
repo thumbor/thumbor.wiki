@@ -1,8 +1,12 @@
 ## Stable Releases
 
-* **thumbor** - 2.1.0 - [[http://pypi.python.org/pypi/thumbor/2.1.0]] (STABLE)
+* **thumbor** - 2.2.0 - [[http://pypi.python.org/pypi/thumbor/2.2.0]] (STABLE)
 
 ## thumbor Releases
+
+### 2.2.0 - [[http://pypi.python.org/pypi/thumbor/2.2.0]]
+
+* Included support for remotecv.
 
 ### 2.1.0 - [[http://pypi.python.org/pypi/thumbor/2.1.0]]
 
