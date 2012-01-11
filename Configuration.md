@@ -192,44 +192,6 @@ This option specifies the database that thumbor should use.
 
 i.e.: 0
 
-## MySQL Storage Section
-
-### MYSQL_STORAGE_SERVER_HOST
-
-The host where MySQL is running in.
-
-i.e.: localhost
-
-### MYSQL_STORAGE_SERVER_PORT
-
-The port where MySQL is listening.
-
-i.e.: 3306
-
-### MYSQL_STORAGE_SERVER_USER
-
-The user that thumbor will use to connect with MySQL.
-
-i.e.: thumbor
-
-### MYSQL_STORAGE_SERVER_PASSWORD
-
-The password that thumbor will use to connect with MySQL.
-
-i.e.: mypass
-
-### MYSQL_STORAGE_SERVER_DB
-
-The database name where thumbor will store images and metadata.
-
-i.e.: thumbor
-
-### MYSQL_STORAGE_SERVER_TABLE
-
-The table name where thumbor will store images and metadata.
-
-i.e.: images
-
 ## Example of Configuration File
 
 ```python
