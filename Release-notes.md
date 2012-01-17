@@ -4,6 +4,10 @@
 
 ## thumbor Releases
 
+### 2.4.0 - [[http://pypi.python.org/pypi/thumbor/2.4.0]]
+
+* Major refactoring of thumbor internals. Should not affect thumbor usage.
+
 ### 2.3.0 - [[http://pypi.python.org/pypi/thumbor/2.3.0]]
 
 * Features a RemoteCompleteDetector to perform both detections in one round-trip to remotecv.
