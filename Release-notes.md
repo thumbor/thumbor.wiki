@@ -4,6 +4,10 @@
 
 ## thumbor Releases
 
+### 2.4.2 - [[http://pypi.python.org/pypi/thumbor/2.4.2]]
+
+* Minor tweaks to result storage.
+
 ### 2.4.1 - [[http://pypi.python.org/pypi/thumbor/2.4.1]]
 
 * Internal minor refactoring.
