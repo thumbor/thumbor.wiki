@@ -4,6 +4,10 @@
 
 ## thumbor Releases
 
+### 2.4.1 - [[http://pypi.python.org/pypi/thumbor/2.4.1]]
+
+* Internal minor refactoring.
+
 ### 2.4.0 - [[http://pypi.python.org/pypi/thumbor/2.4.0]]
 
 * Major refactoring of thumbor internals. Should not affect thumbor usage.
