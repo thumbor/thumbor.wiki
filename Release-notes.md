@@ -1,18 +1,22 @@
-## Stable Releases
+## Stable Release
 
-* **thumbor** - 2.3.0 - [[http://pypi.python.org/pypi/thumbor/2.3.0]] (STABLE)
+* **thumbor** - 2.3.0 - [[http://pypi.python.org/pypi/thumbor/2.3.0]]
+
+## Unstable Release
+
+* **thumbor** - 2.4.2 - [[http://pypi.python.org/pypi/thumbor/2.4.2]] - 17-Jan-2012
 
 ## thumbor Releases
 
-### 2.4.2 - [[http://pypi.python.org/pypi/thumbor/2.4.2]]
+### 2.4.2 - [[http://pypi.python.org/pypi/thumbor/2.4.2]] - 17-Jan-2012
 
 * Minor tweaks to result storage.
 
-### 2.4.1 - [[http://pypi.python.org/pypi/thumbor/2.4.1]]
+### 2.4.1 - [[http://pypi.python.org/pypi/thumbor/2.4.1]] - 17-Jan-2012
 
 * Internal minor refactoring.
 
-### 2.4.0 - [[http://pypi.python.org/pypi/thumbor/2.4.0]]
+### 2.4.0 - [[http://pypi.python.org/pypi/thumbor/2.4.0]] - 17-Jan-2012
 
 * Major refactoring of thumbor internals. Should not affect thumbor usage.
 
