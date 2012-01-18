@@ -4,9 +4,13 @@
 
 ## Unstable Release
 
-* **thumbor** - 2.4.2 - [[http://pypi.python.org/pypi/thumbor/2.4.2]] - 17-Jan-2012
+* **thumbor** - 2.4.3 - [[http://pypi.python.org/pypi/thumbor/2.4.3]] - 18-Jan-2012
 
 ## thumbor Releases
+
+### 2.4.3 - [[http://pypi.python.org/pypi/thumbor/2.4.3]] - 18-Jan-2012
+
+* New setting that allows users to specify if unsafe images should be in result storage.
 
 ### 2.4.2 - [[http://pypi.python.org/pypi/thumbor/2.4.2]] - 17-Jan-2012
 
