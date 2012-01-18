@@ -4,9 +4,13 @@
 
 ## Unstable Release
 
-* **thumbor** - 2.4.3 - [[http://pypi.python.org/pypi/thumbor/2.4.3]] - 18-Jan-2012
+* **thumbor** - 2.4.4 - [[http://pypi.python.org/pypi/thumbor/2.4.4]] - 18-Jan-2012
 
 ## thumbor Releases
+
+### 2.4.4 - [[http://pypi.python.org/pypi/thumbor/2.4.4]] - 18-Jan-2012
+
+* Minor fixes in file descriptor management.
 
 ### 2.4.3 - [[http://pypi.python.org/pypi/thumbor/2.4.3]] - 18-Jan-2012
 
