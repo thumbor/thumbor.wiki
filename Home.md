@@ -27,3 +27,4 @@ The safe url for the above URL would look like (check [[Security]] for more deta
 * [[Logging]]
 * [[Release Notes]]
 * [[Licensing]]
+* [[Hacking on thumbor]] - If you want to extend thumbor go here!
