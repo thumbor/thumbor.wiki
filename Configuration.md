@@ -45,11 +45,11 @@ Thumbor ships with three imaging engines:
 * thumbor.engines.graphicsmagick
 * <del>thumbor.engines.imagemagick</del> (This engine isn't supported anymore, check [#52](https://github.com/globocom/thumbor/issues/52))
 
-### MAGICKWAND_PATH
+### RESULT_STORAGE
 
-If you are using thumbor's imagemagick engine (thumbor.engines.imagemagick), this is where you specify the path(s) where magickwand might be found.
+The result storage is responsible for storing the resulting image with the specified parameters (think of it as a cache), so that we don't keep processing it every time a request comes in. **This must be a full namespace module (a.k.a. python has to be able to __import__ it).**
 
-i.e.: ["/usr/lib", "/usr/local/lib"]
+i.e.: thumbor.result_storages.file_storage
 
 ## Filters Section
 
