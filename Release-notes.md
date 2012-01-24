@@ -4,9 +4,13 @@
 
 ## Unstable Release
 
-* **thumbor** - 2.4.4 - [[http://pypi.python.org/pypi/thumbor/2.4.4]] - 18-Jan-2012
+* **thumbor** - 2.4.6 - [[http://pypi.python.org/pypi/thumbor/2.4.6]] - 24-Jan-2012
 
 ## thumbor Releases
+
+### 2.4.6 - [[http://pypi.python.org/pypi/thumbor/2.4.6]] - 24-Jan-2012
+
+* Bug fixes in Mongo and Redis Storages.
 
 ### 2.4.4 - [[http://pypi.python.org/pypi/thumbor/2.4.4]] - 18-Jan-2012
 
