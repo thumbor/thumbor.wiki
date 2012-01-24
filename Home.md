@@ -23,6 +23,7 @@ The safe url for the above URL would look like (check [[Security]] for more deta
 * [[Custom Detection]]
 * [[Filters]]
 * [[Image Loader]] and [[Image Storage]]
+* [[Result Storage]]
 * [[Logging]]
 * [[Release Notes]]
 * [[Licensing]]
