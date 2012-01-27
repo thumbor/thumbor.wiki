@@ -192,6 +192,12 @@ This option specifies the database that thumbor should use.
 
 i.e.: 0
 
+### REDIS_STORAGE_SERVER_PASSWORD
+
+This option specifies the password that thumbor should use to authenticate with redis.
+
+i.e.: my-redis-password
+
 ## Example of Configuration File
 
 ```python
@@ -237,6 +243,7 @@ FILE_STORAGE_ROOT_PATH = '/tmp'
 REDIS_STORAGE_SERVER_PORT = 6379
 REDIS_STORAGE_SERVER_HOST = 'localhost'
 REDIS_STORAGE_SERVER_DB = 0
+REDIS_STORAGE_SERVER_PASSWORD = 'my-redis-password'
 
 # imaging engine to use to process images
 ENGINE = 'thumbor.engines.imagemagick'
