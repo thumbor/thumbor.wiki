@@ -1,8 +1,6 @@
-## Configuration File
-
 thumbor's configuration file is just a regular python script. Tornado loads it and places the specified options under the Tornado.options.options dictionary.
 
-## Extensibility Section
+# Extensibility Section
 
 ### LOADER
 
@@ -51,7 +49,7 @@ The result storage is responsible for storing the resulting image with the speci
 
 i.e.: thumbor.result_storages.file_storage
 
-## Filters Section
+# Filters Section
 
 In order to specify the filters that thumbor will use, you need a configuration key called FILTERS. This is a regular python list with the full names (names that python can import) of the filter modules you want to use.
 
@@ -69,7 +67,7 @@ FILTERS = [
 ]
 ```
 
-## Metadata Section
+# Metadata Section
 
 ### META_CALLBACK_NAME
 
@@ -77,7 +75,7 @@ If you want thumbor to use JSONP for image metadata instead of using JSON, just 
 
 i.e.: "thumbor_callback"
 
-## Face and Feature Detection Section
+# Face and Feature Detection Section
 
 ### DETECTORS
 
@@ -91,7 +89,7 @@ This option specifies the cascade (XML) file path to train openCV to find faces.
 
 i.e.: haarcascade_frontalface_alt.xml
 
-## Imaging Section
+# Imaging Section
 
 ### ALLOWED_SOURCES
 This configuration defines the source of the images that thumbor will load. This is only used in the HttpLoader (check the LOADER configuration above).
@@ -112,7 +110,7 @@ This option defines the quality that JPEG images will be generated with. It defa
 
 i.e.: QUALITY = 90
 
-## Security Section
+# Security Section
 
 ### SECURITY_KEY
 
@@ -124,13 +122,13 @@ i.e.: 1234567890123456
 
 This option specifies that the /unsafe url should be available in this thumbor instance. It is boolean (True or False).
 
-## Loader Options Section
+# Loader Options Section
 
 ### FILE_LOADER_ROOT_PATH
 
 In case you are using thumbor's built-in file loader, this is the option that allows you to specify where to find the images.
 
-## Storage Options Section
+# Storage Options Section
 
 ### STORAGE_EXPIRATION_SECONDS
 
@@ -142,11 +140,13 @@ i.e.: 60 (1 minute)
 
 This option specifies whether thumbor should store the key for each image (thus allowing the image to be found even if the security key changes). This is a boolean flag (True or False).
 
+# File Storage Section
+
 ### FILE_STORAGE_ROOT_PATH
 
 In case you are using thumbor's built-in file storage, this is the option that allows you to specify where to save the images.
 
-## MongoDB Storage Section
+# MongoDB Storage Section
 
 ### MONGO_STORAGE_SERVER_HOST
 
@@ -172,7 +172,7 @@ This is the option that specifies the collection for thumbor's documents.
 
 i.e.: images
 
-## Redis Storage Section
+# Redis Storage Section
 
 ### REDIS_STORAGE_SERVER_HOST
 
