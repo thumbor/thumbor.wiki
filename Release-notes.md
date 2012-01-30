@@ -4,9 +4,13 @@
 
 ## Unstable Release
 
-* **thumbor** - 2.4.7 - [[http://pypi.python.org/pypi/thumbor/2.4.7]] - 27-Jan-2012
+* **thumbor** - 2.4.9 - [[http://pypi.python.org/pypi/thumbor/2.4.9]] - 30-Jan-2012
 
 ## thumbor Releases
+
+### 2.4.9 - [[http://pypi.python.org/pypi/thumbor/2.4.9]] - 30-Jan-2012
+
+* Atomic file move for ResultStorage.
 
 ### 2.4.7 - [[http://pypi.python.org/pypi/thumbor/2.4.7]] - 27-Jan-2012
 
