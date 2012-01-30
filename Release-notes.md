@@ -4,9 +4,13 @@
 
 ## Unstable Release
 
-* **thumbor** - 2.4.9 - [[http://pypi.python.org/pypi/thumbor/2.4.9]] - 30-Jan-2012
+* **thumbor** - 2.5.0 - [[http://pypi.python.org/pypi/thumbor/2.5.0]] - 30-Jan-2012
 
 ## thumbor Releases
+
+### 2.5.0 - [[http://pypi.python.org/pypi/thumbor/2.5.0]] - 30-Jan-2012
+
+* Refactored base detector not to depend on opencv anymore.
 
 ### 2.4.9 - [[http://pypi.python.org/pypi/thumbor/2.4.9]] - 30-Jan-2012
 
