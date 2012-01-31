@@ -1,4 +1,6 @@
-# Rationale
+# Lazy Detection
+
+## Rationale
 
 Thumbor performs pipeline detection of focal points for a given image. What this means is that it tries to determine one detection at a time, only skipping to the next if the current one fails.
 
@@ -6,7 +8,7 @@ We could configure it to run frontal face detection, then if it fails, try profi
 
 As you can imagine, this is a cumbersome process and can take up precious cpu time from your server(s), eventually leading it to starvation of CPU. This is why we've implemented what we call Queued Detection.
 
-# Queued Detection
+## Queued Detection
 
 Configuring thumbor for lazy detecting is as simple as specifying a detector that supports queued detection.
 
@@ -20,7 +22,7 @@ These are responsible, respectively, for pipeline detection of face and feature,
 
 You can check what additional configuration you need to add to your configuration file (thumbor.conf) in order to have the bundled detectors working.
 
-# How thumbor deals with queued detection?
+## How thumbor deals with queued detection?
 
 When an image request arrives with a flag of "smart" detection, a call is made to the queued detector and it tells thumbor to skip smart detection and to serve the image with non-smart cropping (much faster).
 
