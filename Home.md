@@ -14,17 +14,32 @@ The safe url for the above URL would look like (check [[Security]] for more deta
 
 **http://thumbor-server/K97LekICOXT9MbO3X1u8BB.../s.glbimg.com/et/bb/f/original/2011/03/24/VN0JiwzmOw0b0lg.jpg**
 
+## Installing
+* [[Requirements]]
+* [[Installing]]
+
+## Usage
 * [[Usage]]
-* [[Requirements]] and [[Installing]]
-* [[Security]] and [[Libraries]]
-* [[Running]] and [[Hosting]]
+* [[Running]]
 * [[Configuration]]
+* [[Libraries]]
+* [[Logging]]
+
+## Security and Hosting
+* [[Security]] 
+* [[Hosting]]
+
+## Crop, Resize, Detection and Filters
 * [[Crop and Resize Algorithms]] and [[Detection Algorithms]]
 * [[Custom Detection]]
+* [[Lazy Detection]]
 * [[Filters]]
+
+## Thumbor Extensible Parts
 * [[Image Loader]] and [[Image Storage]]
 * [[Result Storage]]
-* [[Logging]]
+
+## Others
 * [[Release Notes]]
 * [[Licensing]]
 * [[Hacking on thumbor]] - If you want to extend thumbor go here!
