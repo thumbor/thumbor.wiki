@@ -32,7 +32,7 @@ The safe url for the above URL would look like (check [[Security]] for more deta
 ## Crop, Resize, Detection and Filters
 * [[Crop and Resize Algorithms]] and [[Detection Algorithms]]
 * [[Custom Detection]]
-* [[Lazy Detection]]
+* [[Lazy Detection]] and [[Available Lazy Detectors]]
 * [[Filters]]
 
 ## Thumbor Extensible Parts
