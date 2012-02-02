@@ -4,9 +4,15 @@
 
 ## Unstable Release
 
-* **thumbor** - 2.5.0 - [[http://pypi.python.org/pypi/thumbor/2.5.0]] - 30-Jan-2012
+* **thumbor** - 2.5.1 - [[http://pypi.python.org/pypi/thumbor/2.5.1]] - 02-Feb-2012
 
 ## thumbor Releases
+
+### 2.5.1 - [[http://pypi.python.org/pypi/thumbor/2.5.1]] - 02-Feb-2012
+
+* Better handling errors in queued detectors;
+* Fallback to jpeg when we don't know the image type;
+* Increased test coverage.
 
 ### 2.5.0 - [[http://pypi.python.org/pypi/thumbor/2.5.0]] - 30-Jan-2012
 
