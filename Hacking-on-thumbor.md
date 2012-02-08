@@ -18,10 +18,13 @@ The following packages are required:
 * Pillow >= 1.7.5
 * redis >= 2.4.11
 * pymongo >= 2.1.1
+* thrift >= 0.8.0
 
 You'll also need a recent version of [OpenCV](http://opencv.willowgarage.com/wiki/) installed. When installing OpenCV, it will create a python binding. Make sure this binding is visible to your current virtualenv (if you are using it).
 
 Other than that, you'll also need a mongo database running, as well as a redis database running. Both are trivial to setup at modern linux or mac os systems.
+
+For the HBase tests to run you'll need to install it in your operating system. Ubuntu/Debian has packages for it, while installing it on Mac OS X is trivial with homebrew (brew install hbase).
 
 ## Running the Tests
 
