@@ -18,7 +18,7 @@ The following packages are required:
 * Pillow >= 1.7.5
 * redis >= 2.4.11
 * pymongo >= 2.1.1
-* thrift >= 0.8.0
+* hbase-thrift >= 0.20.4
 
 You'll also need a recent version of [OpenCV](http://opencv.willowgarage.com/wiki/) installed. When installing OpenCV, it will create a python binding. Make sure this binding is visible to your current virtualenv (if you are using it).
 
