@@ -6,7 +6,7 @@ This way you can send thumbor your original images by doing a simple post to its
 
 thumbor comes with the upload end-point disabled by default. In order to enable it, just set the ``ENABLE_ORIGINAL_PHOTO_UPLOAD`` configuration in your thumbor.conf file to ``True``.
 
-thumbor will then use the storage specified in the ``ORIGINAL_PHOTO_STORAGE`` configuration to save your originals.
+thumbor will then use the storage specified in the ``ORIGINAL_PHOTO_STORAGE`` configuration to save your originals. To create your own storage check the [[creating my own storage]] page.
 
 If you want your thumbor service to allow image deletions, simply set the ``ALLOW_ORIGINAL_PHOTO_DELETION`` configuration to ``True``.
 
@@ -20,4 +20,4 @@ In order to ensure that thumbor remains secure, you must do something like only 
 
 The second catch relates to how thumbor stores loaded files.
 
-The third and minor catch is about the verbs. You can read more about it in [[GET PAGE]].
+The third and minor catch is about the verbs. You can read more about it in [[Posting, Putting and Deleting]].
