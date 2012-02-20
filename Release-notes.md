@@ -4,14 +4,14 @@
 
 ## Unstable Release
 
-* **thumbor** - 2.5.1 - [[http://pypi.python.org/pypi/thumbor/2.5.1]] - 02-Feb-2012
+* **thumbor** - 2.6.0 - [[http://pypi.python.org/pypi/thumbor/2.6.0]] - 20-Feb-2012
 
 ## thumbor Releases
 
 ### 2.6.0 - [[http://pypi.python.org/pypi/thumbor/2.6.0]] - 20-Feb-2012
 
-* Ticket #25 in experimental status.
-* Ticket #59 done.
+* Ticket [#25](https://github.com/globocom/thumbor/issues/25) in experimental status.
+* Ticket [#59](https://github.com/globocom/thumbor/issues/59) done.
 
 ### 2.5.1 - [[http://pypi.python.org/pypi/thumbor/2.5.1]] - 02-Feb-2012
 
