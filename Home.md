@@ -29,6 +29,11 @@ The safe url for the above URL would look like (check [[Security]] for more deta
 * [[Security]] 
 * [[Hosting]]
 
+## Uploading Original Pictures
+* [[Enabling Upload]]
+* [[Storage]]
+* [[Posting, Putting and Deleting]]
+
 ## Crop, Resize, Detection and Filters
 * [[Crop and Resize Algorithms]] and [[Detection Algorithms]]
 * [[Custom Detection]]
