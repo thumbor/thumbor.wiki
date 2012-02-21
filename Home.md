@@ -14,6 +14,8 @@ The safe url for the above URL would look like (check [[Security]] for more deta
 
 **http://thumbor-server/K97LekICOXT9MbO3X1u8BB.../s.glbimg.com/et/bb/f/original/2011/03/24/VN0JiwzmOw0b0lg.jpg**
 
+## [[Getting Started]]
+
 ## Installing
 * [[Requirements]]
 * [[Installing]]
