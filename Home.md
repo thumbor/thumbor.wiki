@@ -24,7 +24,7 @@ The safe url for the above URL would look like (check [[Security]] for more deta
 * [[Usage]]
 * [[Running]]
 * [[Configuration]]
-* [[Libraries]]
+* [[Libraries and Plugins]]
 * [[Logging]]
 
 ## Security and Hosting
