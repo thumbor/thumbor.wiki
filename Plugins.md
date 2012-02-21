@@ -1,0 +1,17 @@
+With its pluggable architecture, thumbor provides extension points for a myriad of plug-in: storages, loaders, detectors, filters.
+
+If your plug-in is not listed here, please create an issue with the details and we'll add it here.
+
+## Storages
+
+### thumbor_hbase
+
+[Thumbor](https://github.com/globocom/thumbor/wiki) is a smart imaging service. It enables on-demand crop, resizing and flipping of images.
+  
+[Hbase](https://hbase.apache.org/) is a column oriented database from the hadoop ecosystem.
+
+This module provide support for Hadoop Hbase as large auto replicant key/value backend storage for images in Thumbor.
+
+*URL:* https://github.com/dhardy92/thumbor_hbase
+*Installing:* ``pip install thumbor_hbase``
+*Usage:* Just change your ``STORAGE`` configuration in thumbor.conf to ``thumbor_hbase.storage``.
