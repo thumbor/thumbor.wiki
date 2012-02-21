@@ -24,8 +24,11 @@ The safe url for the above URL would look like (check [[Security]] for more deta
 * [[Usage]]
 * [[Running]]
 * [[Configuration]]
-* [[Libraries]] and [[Plugins]]
 * [[Logging]]
+
+## Extending Thumbor
+* [[Libraries]]
+* [[Plugins]]
 
 ## Security and Hosting
 * [[Security]] 
