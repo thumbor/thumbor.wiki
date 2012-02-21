@@ -1,4 +1,4 @@
-If you just want to give thumbor a try, it is pretty easy to get started.
+If you just want to give thumbor a try, it is pretty easy to get started. **It won't take more than a minute.**
 
 Just install it with ``pip install thumbor`` and start the process with ``thumbor`` in a console.
 
