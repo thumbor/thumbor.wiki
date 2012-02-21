@@ -4,9 +4,13 @@
 
 ## Unstable Release
 
-* **thumbor** - 2.6.2 - [[http://pypi.python.org/pypi/thumbor/2.6.2]] - 20-Feb-2012
+* **thumbor** - 2.6.3 - [[http://pypi.python.org/pypi/thumbor/2.6.3]] - 21-Feb-2012
 
 ## thumbor Releases
+
+### 2.6.3 - [[http://pypi.python.org/pypi/thumbor/2.6.3]] - 21-Feb-2012
+
+* Minor fixes in the image uploading area.
 
 ### 2.6.2 - [[http://pypi.python.org/pypi/thumbor/2.6.2]] - 20-Feb-2012
 
