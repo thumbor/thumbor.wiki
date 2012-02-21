@@ -1,6 +1,6 @@
 thumbor original photo uploading end-point supports three different [http verbs](http://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol): put, post and delete.
 
-By default, put and delete are disabled. This is done to tighten thumbor's security. If you wish to enable them, please refer to the [[some page]] page.
+By default, put and delete are disabled. This is done to tighten thumbor's security. If you wish to enable them, please refer to the [[How Upload works in thumbor]] page.
 
 ## Posting
 
