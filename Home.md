@@ -26,10 +26,6 @@ The safe url for the above URL would look like (check [[Security]] for more deta
 * [[Configuration]]
 * [[Logging]]
 
-## Extending Thumbor
-* [[Libraries]]
-* [[Plugins]]
-
 ## Security and Hosting
 * [[Security]] 
 * [[Hosting]]
@@ -48,6 +44,8 @@ The safe url for the above URL would look like (check [[Security]] for more deta
 ## Thumbor Extensible Parts
 * [[Image Loader]] and [[Image Storage]]
 * [[Result Storage]]
+* [[Libraries]]
+* [[Plugins]]
 
 ## Others
 * [[Release Notes]]
