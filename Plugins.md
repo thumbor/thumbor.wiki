@@ -4,7 +4,7 @@ If your plug-in is not listed here, please create an issue with the details and 
 
 ## Storages
 
-### thumbor_hbase
+### [thumbor_hbase](https://github.com/dhardy92/thumbor_hbase) (by [Damien Hardy](https://github.com/dhardy92))
 
 [Thumbor](https://github.com/globocom/thumbor/wiki) is a smart imaging service. It enables on-demand crop, resizing and flipping of images.
   
