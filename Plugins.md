@@ -12,6 +12,6 @@ If your plug-in is not listed here, please create an issue with the details and 
 
 This module provide support for Hadoop Hbase as large auto replicant key/value backend storage for images in Thumbor.
 
-*URL:* https://github.com/dhardy92/thumbor_hbase
-*Installing:* ``pip install thumbor_hbase``
-*Usage:* Just change your ``STORAGE`` configuration in thumbor.conf to ``thumbor_hbase.storage``.
+* *URL:* https://github.com/dhardy92/thumbor_hbase
+* *Installing:* ``pip install thumbor_hbase``
+* *Usage:* Just change your ``STORAGE`` configuration in thumbor.conf to ``thumbor_hbase.storage``.
