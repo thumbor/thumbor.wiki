@@ -1,4 +1,4 @@
-thumbor provides a /upload end-point so you can use it as a central point for all your imaging needs.
+thumbor provides a ``/upload`` end-point so you can use it as a central point for all your imaging needs.
 
 This way you can send thumbor your original images by doing a simple post to its urls.
 
