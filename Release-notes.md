@@ -1,12 +1,12 @@
 ## Stable Release
 
-* **thumbor** - 2.3.0 - [[http://pypi.python.org/pypi/thumbor/2.3.0]]
-
-## Unstable Release
-
-* **thumbor** - 2.6.3 - [[http://pypi.python.org/pypi/thumbor/2.6.3]] - 21-Feb-2012
+* **thumbor** - 2.6.4 - [[http://pypi.python.org/pypi/thumbor/2.6.4]] - 23-Feb-2012
 
 ## thumbor Releases
+
+### 2.6.4 - [[http://pypi.python.org/pypi/thumbor/2.6.4]] - 23-Feb-2012
+
+* Minor fixes in the red eye and equalize filters.
 
 ### 2.6.3 - [[http://pypi.python.org/pypi/thumbor/2.6.3]] - 21-Feb-2012
 
