@@ -15,3 +15,22 @@ This module provide support for Hadoop Hbase as large auto replicant key/value b
 * *URL:* https://github.com/dhardy92/thumbor_hbase
 * *Installing:* ``pip install thumbor_hbase``
 * *Usage:* Just change your ``STORAGE`` configuration in thumbor.conf to ``thumbor_hbase.storage``.
+
+### [thumbor_mongodb](https://github.com/dhardy92/thumbor_mongodb) (by [Damien Hardy](https://github.com/dhardy92))
+
+[Thumbor](https://github.com/globocom/thumbor/wiki) is a smart imaging service. It enables on-demand crop, resizing and flipping of images.
+  
+[MongoDB](http://www.mongodb.org/) is a document oriented NoSQL database.
+
+This plugin for Thumbor is a loader that can reach images from a mongodb collection based on its Object(_id).
+
+* *URL:* https://github.com/dhardy92/thumbor_mongodb
+* *Installing:* ``pip install thumbor_mongodb``
+
+Using it is simple, just change your configuration in thumbor.conf:
+
+    LOADER = 'thumbor_mongodb.loader'
+    MONGO_LOADER_CNX_STRING = 'mongodb://mongodbserver01,mongodbserver02:27017'
+    MONGO_LOADER_SERVER_DB = 'thumbor'
+    MONGO_LOADER_SERVER_COLLECTION = 'images'
+    MONGO_LOADER_DOC_FIELD = 'content'
