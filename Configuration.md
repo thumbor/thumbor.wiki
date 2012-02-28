@@ -246,7 +246,7 @@ REDIS_STORAGE_SERVER_DB = 0
 REDIS_STORAGE_SERVER_PASSWORD = 'my-redis-password'
 
 # imaging engine to use to process images
-ENGINE = 'thumbor.engines.imagemagick'
+ENGINE = 'thumbor.engines.graphicsmagick'
 
 # in case imagemagick engine is used
 # the path for the magickwand bindings
