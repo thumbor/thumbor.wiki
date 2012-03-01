@@ -1,8 +1,12 @@
 ## Stable Release
 
-* **thumbor** - 2.6.4 - [[http://pypi.python.org/pypi/thumbor/2.6.4]] - 23-Feb-2012
+* **thumbor** - 2.6.5 - [[http://pypi.python.org/pypi/thumbor/2.6.5]] - 01-Mar-2012
 
 ## thumbor Releases
+
+### 2.6.5 - [[http://pypi.python.org/pypi/thumbor/2.6.5]] - 01-Mar-2012
+
+* Fixed issue with fill filter.
 
 ### 2.6.4 - [[http://pypi.python.org/pypi/thumbor/2.6.4]] - 23-Feb-2012
 
