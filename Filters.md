@@ -13,6 +13,7 @@ Thumbor's extensible nature allows you to write your own filters, but it comes w
 * [[RGB]]
 * [[Round Corners]]
 * [[Watermark]]
+* [[Sharpen]]
 
 ## Writing a Custom Filter
 
