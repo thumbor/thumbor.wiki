@@ -1,8 +1,12 @@
 ## Stable Release
 
-* **thumbor** - 2.6.5 - [[http://pypi.python.org/pypi/thumbor/2.6.5]] - 01-Mar-2012
+* **thumbor** - 2.6.12 - [[http://pypi.python.org/pypi/thumbor/2.6.12]] - 05-Mar-2012
 
 ## thumbor Releases
+
+### 2.6.12 - [[http://pypi.python.org/pypi/thumbor/2.6.12]] - 05-Mar-2012
+
+* New sharpen filter.
 
 ### 2.6.5 - [[http://pypi.python.org/pypi/thumbor/2.6.5]] - 01-Mar-2012
 
