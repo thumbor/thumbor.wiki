@@ -2,14 +2,16 @@ Usage: fill(color)
 
 ## Description
 
-This filter permit to return an image sized exactly as requested wherever is its ratio by filling withj predetermined color the missing parts. Usually used with "fit-in"
+This filter permit to return an image sized exactly as requested wherever is its ratio by filling with chosen color the missing parts. Usually used with "fit-in" or "adaptive-fit-in"
 
 ## Arguments
 
 * color - the color code (like in HTML) or hexadecimal rgb expression (see 
 
-
 ## Example
+
+As original image is :
+[[tom_before_brightness.jpg|frame|alt=Original picture]]
 
 http://localhost:8888/unsafe/fit-in/300x300/filters:fill(blue)/https://github.com/globocom/thumbor/wiki/tom_before_brightness.jpg
 
