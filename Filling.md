@@ -1,4 +1,4 @@
-Usage: fill(<color>)
+Usage: fill(color)
 
 ## Description
 
