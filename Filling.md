@@ -6,7 +6,7 @@ This filter permit to return an image sized exactly as requested wherever is its
 
 ## Arguments
 
-* color - the color code (like in HTML) or hexadecimal rgb expression (see 
+* color - the color code (like in HTML) or hexadecimal rgb expression (see https://en.wikipedia.org/wiki/Web_colors for example)
 
 ## Example
 
