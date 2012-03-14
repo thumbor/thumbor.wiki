@@ -72,7 +72,7 @@ Need mcrypt module enabled.
     // parameters
     $cmd = "fit-in/560x420/filters:fill(green)"; //transformation command
     $path = "my/big/image.jpg"; //original image path
-    $key = "MY_SECURE_KEY"; //Crypot key
+    $key = "MY_SECURE_KEY"; //Crypto key
     $server = "thumbor-server"; // Thumbor host
     $port = ":8888"; // Thumbor port
     
