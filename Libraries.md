@@ -167,6 +167,7 @@ Scenarios after these scenarios.
         I get a decrypted dictionary that contains the following:
             halign = 'right'
             image_hash = 84996242f65a4d864aceb125e1c4c5ba
+    (or I get this URL: /R7JICjkMQjLpWu7yS49k81wy7xC-EHp44LIQqyPYPIqa-dX7JCv4LSeObHxPyY17/my.server.com/some/path/to/image.jpg)
 
 ####Scenario 9 - Thumbor decryption of my library encryption with valign
     Given
@@ -180,6 +181,7 @@ Scenarios after these scenarios.
         I get a decrypted dictionary that contains the following:
             valign = 'top'
             image_hash = 84996242f65a4d864aceb125e1c4c5ba
+    (or I get this URL: /ib7aw8i4eZgB4O1uKGYPK60opAJfqN_5yh0XwqPlyM2mH5xrM-n_C6iUxpp8Tepa/my.server.com/some/path/to/image.jpg)
 
 ####Scenario 10 - Thumbor decryption of my library encryption with manual cropping
     Given
@@ -197,6 +199,7 @@ Scenarios after these scenarios.
             crop['right'] = 30
             crop['bottom'] = 40
             image_hash = 84996242f65a4d864aceb125e1c4c5ba
+    (or I get this URL: /pppJViujgf3FyaOp5F6fQGIk5HS6ZXXDd-hzIwNvNXOv5wrU_0atPzQvFE2xPgQU/my.server.com/some/path/to/image.jpg)
 
 ### URL Testing
 
