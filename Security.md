@@ -61,3 +61,33 @@ base64.urlsafe_b64decode(s)
 Decode string s using a URL-safe alphabet, which substitutes
 - instead of + and _ instead of / in the standard Base64 alphabet.
 ```
+
+## Implementations
+
+### PHP
+
+Need mcrypt module enabled.
+
+    <?php
+    // parameters
+    $cmd = "fit-in/560x420/filters:fill(green)"; //transformation command
+    $path = "my/big/image.jpg"; //original image path
+    $key = "MY_SECURE_KEY"; //Crypot key
+    $server = "thumbor-server"; // Thumbor host
+    $port = ":8888"; // Thumbor port
+    
+    // Code
+    $msg = $cmd .'/'. md5($path);
+    $msg .= str_repeat('{',16 - strlen($msg)%16);
+    
+    $key = "MY_SECURE_KEY";
+    $key = substr(str_repeat($key,16),0,16);
+    
+    //chiffrement
+    $encrypted_data = mcrypt_encrypt (MCRYPT_RIJNDAEL_128, $key, $msg, MCRYPT_MODE_ECB);
+    
+    echo "http://$server$port/", strtr(base64_encode($encrypted_data ),'/+','_-'),"/",$path,"\n";
+
+Results in :
+
+    http://thumbor-server:8888/lfcBvO4PIwuukgT6cY_PJrWEqhLWXcKiGEqLOyRseBO7IzyUg-AlK-ftcy68VgcOKlewVp6N12rEkjjZyEJwo13vEbGmm96kDjbBP84piPk=/my/big/image.jpg
