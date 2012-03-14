@@ -139,7 +139,7 @@ Scenarios after these scenarios.
         I get a decrypted dictionary that contains the following:
             flip_horizontally = True
             image_hash = 84996242f65a4d864aceb125e1c4c5ba
-    (or I get this URL: /Lsv8MJOB9pWvyR3f7pCzw2bAw6QlHjWErhweUvBt6WTlXXGXm2Ux9PV6we7enK02/my.server.com/some/path/to/image.jpg)
+    (or I get this URL: /lMySk3L-Z2oa-RXQs4MgWWB3j5atA7X1ntF0irz-YGXUcE3-QpqkDbDnVUmBhHi-/my.server.com/some/path/to/image.jpg)
 
 ####Scenario 7 - Thumbor decryption of my library encryption with flop
     Given
@@ -153,6 +153,7 @@ Scenarios after these scenarios.
         I get a decrypted dictionary that contains the following:
             flip_vertically = True
             image_hash = 84996242f65a4d864aceb125e1c4c5ba
+    (or I get this URL: /Yq1tjo95ZWIKrntANgW-UGB3j5atA7X1ntF0irz-YGXUcE3-QpqkDbDnVUmBhHi-/my.server.com/some/path/to/image.jpg)
 
 ####Scenario 8 - Thumbor decryption of my library encryption with halign
     Given
