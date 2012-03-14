@@ -11,6 +11,9 @@ Even though the process of generating safe image URLs is explained in the [[Secu
 ### Ruby
 * [ruby-thumbor](https://rubygems.org/gems/ruby-thumbor) - Ruby's gem to interact with thumbor server.
 
+### Java
+* [thumbor-enterprise-edition](https://github.com/heynemann/thumbor-enterprise-edition) - Java library to enable generating encrypted URLs.
+
 ## Implementing a library
 
 If you want to provide a library to enable easy usage of thumbor in your favorite programming language, please send an e-mail to **timehome@corp.globo.com** and we'll add it here.
