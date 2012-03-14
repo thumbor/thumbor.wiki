@@ -97,6 +97,7 @@ Scenarios after these scenarios.
         I get a decrypted dictionary that contains the following:
             meta = True
             image_hash = 84996242f65a4d864aceb125e1c4c5ba
+    (or I get this URL: /Jj2Xp-__GWUzZ5zemvPGW2B3j5atA7X1ntF0irz-YGXUcE3-QpqkDbDnVUmBhHi-/my.server.com/some/path/to/image.jpg)
 
 ####Scenario 4 - Thumbor decryption of my library encryption with smart
     Given
@@ -110,6 +111,7 @@ Scenarios after these scenarios.
         I get a decrypted dictionary that contains the following:
             smart = True
             image_hash = 84996242f65a4d864aceb125e1c4c5ba
+    (or I get this URL: /YV6ASUwnbI8XwBw6LpMdv1wy7xC-EHp44LIQqyPYPIqa-dX7JCv4LSeObHxPyY17/my.server.com/some/path/to/image.jpg)
 
 ####Scenario 5 - Thumbor decryption of my library encryption with fit-in
     Given
