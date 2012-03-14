@@ -80,7 +80,6 @@ Need mcrypt module enabled.
     $msg = $cmd .'/'. md5($path);
     $msg .= str_repeat('{',16 - strlen($msg)%16);
     
-    $key = "MY_SECURE_KEY";
     $key = substr(str_repeat($key,16),0,16);
     
     //chiffrement
