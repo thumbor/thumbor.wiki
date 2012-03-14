@@ -333,7 +333,7 @@ Scenarios after these scenarios.
     When
         I ask my library for an URL
     Then
-        I get "left/84996242f65a4d864aceb125e1c4c5ba" as URL
+        I get "center/84996242f65a4d864aceb125e1c4c5ba" as URL
 
 ####Scenario 15 - URL method returns proper vertical alignment specified
     Given
