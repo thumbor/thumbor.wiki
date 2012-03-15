@@ -1,8 +1,13 @@
 ## Stable Release
 
-* **thumbor** - 2.6.12 - [[http://pypi.python.org/pypi/thumbor/2.6.12]] - 05-Mar-2012
+* **thumbor** - 2.7.0 - [[http://pypi.python.org/pypi/thumbor/2.7.0]] - 14-Mar-2012
 
 ## thumbor Releases
+
+### 2.7.0 - [[http://pypi.python.org/pypi/thumbor/2.7.0]] - 14-Mar-2012
+
+* Improvements in the upload feature.
+* Improvements in the C-Based filters.
 
 ### 2.6.12 - [[http://pypi.python.org/pypi/thumbor/2.6.12]] - 05-Mar-2012
 
