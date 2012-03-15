@@ -14,6 +14,31 @@ Even though the process of generating safe image URLs is explained in the [[Secu
 ### Java
 * [thumbor-enterprise-edition](https://github.com/heynemann/thumbor-enterprise-edition) - Java library to enable generating encrypted URLs.
 
+### PHP
+
+No library yet, but if you need to encrypt URLs using thumbor, just use the code below as a reference. **Need mcrypt module enabled**. Please be advised that unlike other libraries, you have to provide the proper $path to your code. Guidance on how to build paths can be found in the test cases below (in the _Implementing a Library_ section).
+
+    <?php
+    // parameters
+    $cmd = "fit-in/560x420/filters:fill(green)"; //transformation command
+    $path = "my/big/image.jpg"; //original image path
+    $key = "MY_SECURE_KEY"; //Crypto key
+    $server = "thumbor-server"; // Thumbor host
+    $port = ":8888"; // Thumbor port
+    
+    // Code
+    $msg = $cmd .'/'. md5($path);
+    $msg .= str_repeat('{',16 - strlen($msg)%16);
+    
+    $key = substr(str_repeat($key,16),0,16);
+    
+    //padding
+    $encrypted_data = mcrypt_encrypt (MCRYPT_RIJNDAEL_128, $key, $msg, MCRYPT_MODE_ECB);
+    
+    echo "http://$server$port/", strtr(base64_encode($encrypted_data ),'/+','_-'),"/",$path,"\n";
+
+    //prints http://thumbor-server:8888/lfcBvO4PIwuukgT6cY_PJrWEqhLWXcKiGEqLOyRseBO7IzyUg-AlK-ftcy68VgcOKlewVp6N12rEkjjZyEJwo13vEbGmm96kDjbBP84piPk=/my/big/image.jpg
+
 ## Implementing a library
 
 If you want to provide a library to enable easy usage of thumbor in your favorite programming language, please send an e-mail to **timehome@corp.globo.com** and we'll add it here.
