@@ -94,7 +94,7 @@ i.e.: haarcascade_frontalface_alt.xml
 ### ALLOWED_SOURCES
 This configuration defines the source of the images that thumbor will load. This is only used in the HttpLoader (check the LOADER configuration above).
 
-i.e.: ALLOWED_SOURCE=['http://s.glbimg.com']
+i.e.: ALLOWED_SOURCES=['http://s.glbimg.com']
 
 ### MAX_WIDTH and MAX_HEIGHT
 
