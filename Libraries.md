@@ -429,3 +429,13 @@ Scenarios after these scenarios.
         I ask my library for an URL
     Then
         I get "left/smart/84996242f65a4d864aceb125e1c4c5ba" as URL
+
+####Scenario 22 - URL with filters
+    Given
+        An image URL of "my.server.com/some/path/to/image.jpg"
+        And a 'quality(20)' filter
+        And a 'brightness(10)' filter
+    When
+        I ask my library for an URL
+    Then
+        I get "filters:quality(20):brightness(10)/84996242f65a4d864aceb125e1c4c5ba" as URL
