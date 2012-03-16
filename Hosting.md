@@ -62,3 +62,41 @@ stderr_logfile_backups=10
 ```
 
 This configuration file makes sure that supervisor starts 4 processes of thumbor on the 8000, 8001, 8002 and 8003 ports, each with a different configuration file (thumbor8000.conf, thumbor8001.conf, thumbor8002.conf, thumbor8003.conf all under /etc folder). The other settings are optional, but if you need help with supervisor's settings it has extensive documentation online ([[http://supervisord.org/introduction.html]]).
+
+## Thumbor in the Cloud
+
+You can deploy and test Thumbor in the CLoud it's quite easy with [Heroku](http://www.heroku.com) :
+
+Create a account like describe at http://devcenter.heroku.com/articles/quickstart
+Install the heroku Toolbelt as discribe in the same page
+Create a small git project for the configuration of your Thumbor instance.
+
+    mkdir heroku
+    cd heroku/
+    echo "thumbor>=2.7.0" >> requirements.txt # let heroku deploy and compile prerequisite package via PIP
+    echo "web: thumbor -p $PORT" >> Procfile # listening port is automatically affected at deployment (we use here the default config)
+    git init
+    git add .
+    git commit -m "init"
+    heroku create --stack cedar
+    git push heroku master
+
+1 heroku web instance is free of charges so don't try with more yet :)
+
+    heroku scale web=1
+
+to see where is your new instance of thumbor (servername is something like cold-river-4933.herokuapp.com )
+
+    heroku logs
+
+to open a browser on the new app but without query string you get a 404. just augment it then with some proper Thumbor request
+
+    heroku open
+
+And try something like :
+
+  http://cold-river-4933.herokuapp.com/unsafe/100x100/https://github.com/globocom/thumbor/wiki/tom_before_brightness.jpg
+
+(notice there is no listening port specified)
+
+Time to play with it.
