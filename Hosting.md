@@ -88,9 +88,9 @@ The whole script to deploy and start an instance :
 
     heroku scale web=1
 
-- Verify your new instance is up (server name should be something like cold-river-4933.herokuapp.com):
+- Verify your new instance is up (in the case of our sample project is stormy-stone-5336.herokuapp.com):
 
-    heroku logs
+    heroku ps
 
 - Now if you point your browser to the server name, you'll get a 404 HTTP Error. Just try with an URL that thumbor understands. To open your web browser pointing to the new server:
 
@@ -98,8 +98,10 @@ The whole script to deploy and start an instance :
 
 - Then try something like:
 
-  http://cold-river-4933.herokuapp.com/unsafe/100x100/https://github.com/globocom/thumbor/wiki/tom_before_brightness.jpg
+http://stormy-stone-5336.herokuapp.com/unsafe/300x200/http://s.glbimg.com/jo/g1/f/original/2012/03/16/supersonic-skydiver_fran.jpg
 
 (notice there is no listening port specified)
 
 If you need to scale thumbor server, read more about it in Heroku's documentation.
+
+The sample implementation for the above links can be found at https://github.com/heynemann/thumbor-heroku and is open-source and MIT Licensed.
