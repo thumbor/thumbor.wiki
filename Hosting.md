@@ -69,7 +69,10 @@ You can deploy and test Thumbor in the CLoud it's quite easy with [Heroku](http:
 
 * Create a account like described at http://devcenter.heroku.com/articles/quickstart
 * Install the heroku Toolbelt as discribed in the same page
+* logon Heroku in your shell
 * Create a small git project for the configuration of your Thumbor instance.
+
+The whole script to deploy and start an instance :
 
     mkdir heroku
     cd heroku/
