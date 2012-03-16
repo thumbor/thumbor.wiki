@@ -77,7 +77,7 @@ The whole script to deploy and start an instance :
     mkdir heroku
     cd heroku/
     echo "thumbor>=2.7.0" >> requirements.txt # let heroku deploy and compile prerequisite package via PIP
-    echo "web: thumbor -p $PORT" >> Procfile # listening port is automatically affected at deployment (we use here the default config)
+    echo "web: thumbor -p $$PORT" >> Procfile # listening port is automatically affected at deployment (we use here the default config)
     git init
     git add .
     git commit -m "init"
