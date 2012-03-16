@@ -67,9 +67,9 @@ This configuration file makes sure that supervisor starts 4 processes of thumbor
 
 You can deploy and test Thumbor in the CLoud it's quite easy with [Heroku](http://www.heroku.com) :
 
-Create a account like describe at http://devcenter.heroku.com/articles/quickstart
-Install the heroku Toolbelt as discribe in the same page
-Create a small git project for the configuration of your Thumbor instance.
+* Create a account like described at http://devcenter.heroku.com/articles/quickstart
+* Install the heroku Toolbelt as discribed in the same page
+* Create a small git project for the configuration of your Thumbor instance.
 
     mkdir heroku
     cd heroku/
