@@ -65,11 +65,11 @@ This configuration file makes sure that supervisor starts 4 processes of thumbor
 
 ## Thumbor in the Cloud
 
-You can deploy and test Thumbor in the CLoud it's quite easy with [Heroku](http://www.heroku.com) :
+You can deploy and test Thumbor in the cloud. It's quite easy with [Heroku](http://www.heroku.com) :
 
-* Create a account like described at http://devcenter.heroku.com/articles/quickstart
-* Install the heroku Toolbelt as discribed in the same page
-* logon Heroku in your shell
+* Create an account like described at http://devcenter.heroku.com/articles/quickstart
+* Install the heroku Toolbelt as described in the same page
+* Log to Heroku in your shell
 * Create a small git project for the configuration of your Thumbor instance.
 
 The whole script to deploy and start an instance :
@@ -84,22 +84,22 @@ The whole script to deploy and start an instance :
     heroku create --stack cedar
     git push heroku master
 
-1 heroku web instance is free of charges so don't try with more yet :)
+- Start the instance (Remember: 1 heroku web instance is free of charges, so don't try with more yet):
 
     heroku scale web=1
 
-to see where is your new instance of thumbor (servername is something like cold-river-4933.herokuapp.com )
+- Verify your new instance is up (server name should be something like cold-river-4933.herokuapp.com):
 
     heroku logs
 
-to open a browser on the new app but without query string you get a 404. just augment it then with some proper Thumbor request
+- Now if you point your browser to the server name, you'll get a 404 HTTP Error. Just try with an URL that thumbor understands. To open your web browser pointing to the new server:
 
     heroku open
 
-And try something like :
+- Then try something like:
 
   http://cold-river-4933.herokuapp.com/unsafe/100x100/https://github.com/globocom/thumbor/wiki/tom_before_brightness.jpg
 
 (notice there is no listening port specified)
 
-Time to play with it.
+If you need to scale thumbor server, read more about it in Heroku's documentation.
