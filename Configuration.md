@@ -110,6 +110,20 @@ This option defines the quality that JPEG images will be generated with. It defa
 
 i.e.: QUALITY = 90
 
+### MAX_AGE
+
+This option defines the number of seconds that images should remain in the browser's cache. It relates directly with the Expires and Cache-Control headers.
+
+i.e.: MAX_AGE = 24 * 60 * 60 # A day of caching
+
+### MAX_AGE_TEMP_IMAGE
+
+When an image has some error in its detection or it has deferred queueing, it's convenient to set a much lower expiration time for the image cache. This way the browser will request the proper image faster.
+
+This option defines the number of seconds that images in this scenario should remain in the browser's cache. It relates directly with the Expires and Cache-Control headers.
+
+i.e.: MAX_AGE_TEMP_IMAGE = 60 # A minute of caching
+
 # Security Section
 
 ### SECURITY_KEY
