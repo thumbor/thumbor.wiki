@@ -1,8 +1,12 @@
 ## Stable Release
 
-* **thumbor** - 2.7.0 - [[http://pypi.python.org/pypi/thumbor/2.7.0]] - 14-Mar-2012
+* **thumbor** - 2.7.1 - [[http://pypi.python.org/pypi/thumbor/2.7.1]] - 19-Mar-2012
 
 ## thumbor Releases
+
+### 2.7.1 - [[http://pypi.python.org/pypi/thumbor/2.7.1]] - 19-Mar-2012
+
+* Filter infrastructure refactored.
 
 ### 2.7.0 - [[http://pypi.python.org/pypi/thumbor/2.7.0]] - 14-Mar-2012
 
