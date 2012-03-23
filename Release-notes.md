@@ -6,7 +6,7 @@
 
 ### 2.7.3 - [[http://pypi.python.org/pypi/thumbor/2.7.3]] - 23-Mar-2012
 
-* Issue #90 fixed. thumbor-url command now works properly.
+* Issue [[https://github.com/globocom/thumbor/issues/90]] fixed. thumbor-url command now works properly.
 * Key file and adaptive cropping support in thumbor-url.
 
 ### 2.7.1 - [[http://pypi.python.org/pypi/thumbor/2.7.1]] - 19-Mar-2012
