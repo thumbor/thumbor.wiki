@@ -48,7 +48,7 @@ If you specify one of the dimensions as the string "orig" (as in origx100, 100xo
 
 If you use origxorig, Thumbor will use the original size of the image and thus won't do any cropping or resizing.
 
-**The default value (in case it is omitted) for this option is to use the same size as the original image.**
+**The default value (in case it is omitted) for this option is to use proportional size (0) to the original image.**
 
 ### Horizontal Align
 
