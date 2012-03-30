@@ -1,8 +1,12 @@
 ## Stable Release
 
-* **thumbor** - 2.7.3 - [[http://pypi.python.org/pypi/thumbor/2.7.3]] - 23-Mar-2012
+* **thumbor** - 2.7.4 - [[http://pypi.python.org/pypi/thumbor/2.7.4]] - 30-Mar-2012
 
 ## thumbor Releases
+
+### 2.7.4 - [[http://pypi.python.org/pypi/thumbor/2.7.4]] - 30-Mar-2012
+
+* Support to "orig" style widths and heights.
 
 ### 2.7.3 - [[http://pypi.python.org/pypi/thumbor/2.7.3]] - 23-Mar-2012
 
