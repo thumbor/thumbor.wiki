@@ -44,6 +44,10 @@ If you omit one of the dimensions or use zero as a value (as in 300x, 300x0, x20
 
 If you use 0x0, Thumbor will use the original size of the image and thus won't do any cropping or resizing.
 
+If you specify one of the dimensions as the string "orig" (as in origx100, 100xorig, origxorig), thumbor will interpret that you want that dimension to remain the same as in the original image. Consider an image of 800x600. If you ask for a 300xorig version of it, thumbor will interpret that you want a 300x600 image. If you instead ask for a origx300 version, thumbor will serve you an 800x300 image.
+
+If you use origxorig, Thumbor will use the original size of the image and thus won't do any cropping or resizing.
+
 **The default value (in case it is omitted) for this option is to use the same size as the original image.**
 
 ### Horizontal Align
