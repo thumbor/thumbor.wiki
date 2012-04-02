@@ -1,4 +1,4 @@
-Usage: round_corners(a|b,r,g,b)
+Usage: round_corner(a|b,r,g,b)
 
 ## Description
 
@@ -10,8 +10,8 @@ a|b - amount of pixels to use as radius. The argument b is not required, but it 
 
 ## Examples
 
-* http://thumbor-server/filters:round_corners(20,255,255,255)/some/image.jpg
-* http://thumbor-server/filters:round_corners(20|40,0,0,0)/some/image.jpg
+* http://thumbor-server/filters:round_corner(20,255,255,255)/some/image.jpg
+* http://thumbor-server/filters:round_corner(20|40,0,0,0)/some/image.jpg
 
 [[tom_before_brightness.jpg|frame|alt=Picture before the rounded corners filter]]
 
