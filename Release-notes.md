@@ -1,8 +1,14 @@
 ## Stable Release
 
-* **thumbor** - 2.7.4 - [[http://pypi.python.org/pypi/thumbor/2.7.4]] - 30-Mar-2012
+* **thumbor** - 2.7.7 - [[http://pypi.python.org/pypi/thumbor/2.7.7]] - 01-Jun-2012
 
 ## thumbor Releases
+
+### 2.7.7 - [[http://pypi.python.org/pypi/thumbor/2.7.7]] - 01-Jun-2012
+
+* New filter to strip ICC heders
+* Issue with ORIG size and Max Height.
+* Encoding issues for Unicode named images.
 
 ### 2.7.4 - [[http://pypi.python.org/pypi/thumbor/2.7.4]] - 30-Mar-2012
 
