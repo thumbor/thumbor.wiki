@@ -1,8 +1,12 @@
 ## Stable Release
 
-* **thumbor** - 2.7.7 - [[http://pypi.python.org/pypi/thumbor/2.7.7]] - 01-Jun-2012
+* **thumbor** - 2.7.8 - [[http://pypi.python.org/pypi/thumbor/2.7.8]] - 21-Jun-2012
 
 ## thumbor Releases
+
+### 2.7.8 - [[http://pypi.python.org/pypi/thumbor/2.7.8]] - 21-Jun-2012
+
+* Fixes to the fill and watermark filters.
 
 ### 2.7.7 - [[http://pypi.python.org/pypi/thumbor/2.7.7]] - 01-Jun-2012
 
