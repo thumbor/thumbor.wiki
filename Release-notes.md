@@ -1,8 +1,13 @@
 ## Stable Release
 
-* **thumbor** - 2.7.8 - [[http://pypi.python.org/pypi/thumbor/2.7.8]] - 21-Jun-2012
+* **thumbor** - 2.8.1 - [[http://pypi.python.org/pypi/thumbor/2.8.1]] - 29-Jun-2012
 
 ## thumbor Releases
+
+### 2.8.1 - [[http://pypi.python.org/pypi/thumbor/2.8.1]] - 29-Jun-2012
+
+* Fixes #97. Request parameters for the source image are now properly appended to the image URI.
+* Fixes #96. Experimental support for animated gifs. Most filters are working. Only for PIL engine. Other engines to come.
 
 ### 2.7.8 - [[http://pypi.python.org/pypi/thumbor/2.7.8]] - 21-Jun-2012
 
