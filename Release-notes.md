@@ -1,8 +1,15 @@
 ## Stable Release
 
-* **thumbor** - 3.0.0 - [[http://pypi.python.org/pypi/thumbor/3.0.0]] - 2-Jul-2012
+* **thumbor** - 3.0.1 - [[http://pypi.python.org/pypi/thumbor/3.0.1]] - 2-Jul-2012
 
 ## thumbor Releases
+
+### 3.0.1 - [[http://pypi.python.org/pypi/thumbor/3.0.1]] - 2-Jul-2012
+
+Some fixes:
+* Fixed issue with filters in old style URLs.
+* Supporting meta in the thumbor-url console.
+* Using storage crypto keys for hmac.
 
 ### 3.0.0 - [[http://pypi.python.org/pypi/thumbor/3.0.0]] - 2-Jul-2012
 
