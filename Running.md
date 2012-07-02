@@ -32,8 +32,8 @@ The log level to be used. Possible values are: _debug_, _info_, _warning_, _erro
 
 Allows the user to specify the application class to be used. This is a very advanced usage of thumbor. This argument is specified like: "namespace1.namespace2.class_name" as in "myproj.thumbor_support.MyProjThumborApp".
 
-## Encrypting thumbor urls
+## Signing thumbor urls
 
-To help users create encrypted URLs (mostly for debugging purposes, since we recommend using the SDKs), thumbor comes with an application called thumbor-url.
+To help users create signed URLs (mostly for debugging purposes, since we recommend using the [[Libraries]]), thumbor comes with an application called thumbor-url.
 
 In order to use it, type `thumbor-url -h` and it will present all options available.
