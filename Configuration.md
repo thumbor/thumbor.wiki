@@ -1,4 +1,4 @@
-thumbor's configuration file is just a regular python script. Tornado loads it and places the specified options under the Tornado.options.options dictionary.
+thumbor's configuration file is just a regular python script that thumbor loads.
 
 # Extensibility Section
 
