@@ -4,9 +4,10 @@ Using thumbor is really straightforward. thumbor offers one endpoint for retriev
 
 ## Image Endpoint
 
-> **http://_thumbor-server_/AxB:CxD/fit-in/-Ex-F/HALIGN/VALIGN/smart/filters:FILTERNAME(ARGUMENT):FILTERNAME(ARGUMENT)/_image-uri_**
+> **http://_thumbor-server_/HMAC/AxB:CxD/fit-in/-Ex-F/HALIGN/VALIGN/smart/filters:FILTERNAME(ARGUMENT):FILTERNAME(ARGUMENT)/_image-uri_**
 
 * _thumbor-server_ is the address of the service currently running;
+* HMAC is the signature that ensures [[Security]];
 * AxB:CxD means manually crop the image at left-top point AxB and right-bottom point CxD;
 * fit-in means that the generated image should not be auto-cropped and otherwise just fit in an imaginary box specified by ExF;
 * -Ex-F means resize the image to be ExF of width per height size. The minus signs mean flip horizontally and vertically;
