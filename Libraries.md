@@ -440,3 +440,7 @@ Scenarios after these scenarios.
         I ask my library for an URL
     Then
         I get "filters:quality(20):brightness(10)/84996242f65a4d864aceb125e1c4c5ba" as URL
+
+## More Information
+
+* [[Security]]
