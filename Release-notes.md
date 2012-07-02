@@ -1,8 +1,14 @@
 ## Stable Release
 
-* **thumbor** - 2.8.1 - [[http://pypi.python.org/pypi/thumbor/2.8.1]] - 29-Jun-2012
+* **thumbor** - 3.0.0 - [[http://pypi.python.org/pypi/thumbor/3.0.0]] - 2-Jul-2012
 
 ## thumbor Releases
+
+### 3.0.0 - [[http://pypi.python.org/pypi/thumbor/3.0.0]] - 2-Jul-2012
+
+**This release features a major change in the way URLs are handled**. It's still backwards compatible, but the old style URLs are deprecated and will go away in the next major. For more information read the [[3.0.0 release changes]].
+
+* Fixes [#98](https://github.com/globocom/thumbor/issues/98). 
 
 ### 2.8.1 - [[http://pypi.python.org/pypi/thumbor/2.8.1]] - 29-Jun-2012
 
