@@ -17,6 +17,8 @@ Even though the process of generating safe image URLs is explained in the [[Secu
 
 ### PHP
 
+**THIS IS DEPRECATED AND SOMEONE NEEDS TO COME UP WITH THE PROPER WAY OF GENERATING URLS!!!**
+
 No library yet, but if you need to encrypt URLs using thumbor, just use the code below as a reference. **Need mcrypt module enabled**. Please be advised that unlike other libraries, you have to provide the proper $path to your code. Guidance on how to build paths can be found in the test cases below (in the _Implementing a Library_ section).
 
     <?php
@@ -46,21 +48,21 @@ If you want to provide a library to enable easy usage of thumbor in your favorit
 
 Below are all the scenarios we think are worth testing automatically so you can guarantee compatibility with thumbor. Please note that this is not meant to be a replacement for TDD or for any other testing methodology you might want to use. These are just helper scenarios that we thought would help any library developers.
 
-## Library Tests - Decryption of the Encrypted URL
+## Library Tests - Generating HMAC of the URLs
 
-We sincerely advise you to have thumbor installed in your machine, so you can implement a method in your tests that has thumbor decrypt your URL and return a hash with the decrypted options. This way you can make sure your url formatting and encryption are working properly. Here's how it was implemented in Ruby:
+We sincerely advise you to have thumbor installed in your machine, so you can implement a method in your tests that has thumbor generate a signature for your URL so you can compare with your own signature. This way you can make sure your url formatting and signing are working properly. 
 
-    def decrypt_in_thumbor(key, str)
+Here's how it was implemented in Ruby:
+
+    def sign_in_thumbor(key, str)
         #bash command to call thumbor's decrypt method
-        command = "python -c 'from thumbor.crypto import Crypto; cr = Crypto(\"" << key << "\"); print cr.decrypt(\"" << str << "\")'"
+        command = "python -c 'from thumbor.crypto import Signer; signer = Signer(\"" << key << "\"); print signer.signature(\"" << str << "\")'"
 
         #execute it in the shell using ruby's popen mechanism
         result = Array.new
         IO.popen(command) { |f| result.push(f.gets) }
 
-        #convert the results from JSON to a Hash so we can assert on it.
-        result = result.join('').strip.gsub('"', "@@@").gsub("'", '"').gsub("@@@", '\\"').gsub('True', 'true').gsub('False', 'false') #replacements required to compply with JSON
-        JSON.parse(result)
+        result.join('')
     end
 
 You should be able to implement this easily in any modern programming language. It makes for very reliable tests.
@@ -72,10 +74,21 @@ Remember that these are in pseudo-code (BDD-like) language, and not in any progr
 ### Encryption Testing
 
 These scenarios assume that you separate the logic of composing the url to be
-encrypted into a different "module", that is to be tested with the URL Testing
+signed into a different "module", that is to be tested with the URL Testing
 Scenarios after these scenarios.
 
-####Scenario 1 - Encryption of a known url results
+####Scenario 1 - Signing of a known url results
+    Given
+        A security key of 'my-security-key'
+        And an image URL of "my.server.com/some/path/to/image.jpg"
+        And a width of 300
+        And a height of 200
+    When
+        I ask my library for a signed url
+    Then
+        I get '/8ammJH8D-7tXy6kU3lTvoXlhu4o=/300x200/my.server.com/some/path/to/image.jpg' as url
+
+####Scenario 2 - Thumbor matching of signature with my library signature
     Given
         A security key of 'my-security-key'
         And an image URL of "my.server.com/some/path/to/image.jpg"
@@ -84,77 +97,37 @@ Scenarios after these scenarios.
     When
         I ask my library for an encrypted URL
     Then
-        I get
-        '/l42l54VqaV_J-EcB5quNMP6CnsN9BX7htrh-QbPuDv0C7adUXX7LTo6DHm_woJtZ/my.server.com/some/path/to/image.jpg'
-        as url
+        I get the proper url (/8ammJH8D-7tXy6kU3lTvoXlhu4o=/300x200/my.server.com/some/path/to/image.jpg)
 
-####Scenario 2 - Thumbor decryption of my library encryption
-    Given
-        A security key of 'my-security-key'
-        And an image URL of "my.server.com/some/path/to/image.jpg"
-        And a width of 300
-        And a height of 200
-    When
-        I ask my library for an encrypted URL
-        And I call the aforementioned 'decrypt_in_thumbor' method
-    Then
-        I get a decrypted dictionary that contains the following:
-            horizontal_flip = False
-            vertical_flip = False
-            smart = False
-            meta = False
-            fit_in = False
-            crop['left'] = 0
-            crop['top'] = 0
-            crop['right'] = 0
-            crop['bottom'] = 0
-            valign = "middle"
-            halign = "center"
-            width = 300
-            height = 200
-            image_hash = 84996242f65a4d864aceb125e1c4c5ba
-
-####Scenario 3 - Thumbor decryption of my library encryption with meta
+####Scenario 3 - Thumbor matching of signature with my library signature with meta
     Given
         A security key of 'my-security-key'
         And an image URL of "my.server.com/some/path/to/image.jpg"
         And the meta flag
     When
         I ask my library for an encrypted URL
-        And I call the aforementioned 'decrypt_in_thumbor' method
     Then
-        I get a decrypted dictionary that contains the following:
-            meta = True
-            image_hash = 84996242f65a4d864aceb125e1c4c5ba
-    (or I get this URL: /Jj2Xp-__GWUzZ5zemvPGW2B3j5atA7X1ntF0irz-YGXUcE3-QpqkDbDnVUmBhHi-/my.server.com/some/path/to/image.jpg)
+        I get the proper url (/Ps3ORJDqxlSQ8y00T29GdNAh2CY=/meta/my.server.com/some/path/to/image.jpg)
 
-####Scenario 4 - Thumbor decryption of my library encryption with smart
+####Scenario 4 - Thumbor matching of signature with my library signature with smart
     Given
         A security key of 'my-security-key'
         And an image URL of "my.server.com/some/path/to/image.jpg"
         And the smart flag
     When
         I ask my library for an encrypted URL
-        And I call the aforementioned 'decrypt_in_thumbor' method
     Then
-        I get a decrypted dictionary that contains the following:
-            smart = True
-            image_hash = 84996242f65a4d864aceb125e1c4c5ba
-    (or I get this URL: /YV6ASUwnbI8XwBw6LpMdv1wy7xC-EHp44LIQqyPYPIqa-dX7JCv4LSeObHxPyY17/my.server.com/some/path/to/image.jpg)
+        I get the proper url (/-2NHpejRK2CyPAm61FigfQgJBxw=/smart/my.server.com/some/path/to/image.jpg)
 
-####Scenario 5 - Thumbor decryption of my library encryption with fit-in
+####Scenario 5 - Thumbor matching of signature with my library signature with fit-in
     Given
         A security key of 'my-security-key'
         And an image URL of "my.server.com/some/path/to/image.jpg"
         And the fit-in flag
     When
         I ask my library for an encrypted URL
-        And I call the aforementioned 'decrypt_in_thumbor' method
     Then
-        I get a decrypted dictionary that contains the following:
-            fit_in = True
-            image_hash = 84996242f65a4d864aceb125e1c4c5ba
-    (or I get this URL: /nZlz3CEKZFMVFcNo7KKFzFWKWb7W2fFEqo_LQ2omj13fQPzSSENNk7Iz8Pc4sFen/my.server.com/some/path/to/image.jpg)
+        I get the proper url (/uvLnA6TJlF-Cc-L8z9pEtfasO3s=/fit-in/my.server.com/some/path/to/image.jpg)
 
 ####Scenario 6 - Thumbor decryption of my library encryption with flip
     Given
