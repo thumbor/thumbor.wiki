@@ -46,6 +46,10 @@ In order to convert that to a "safe" url, we must sign the part `/300x200/smart/
 1. Encode the `signature` as base64. thumbor uses `urlsafe_b64encode` method of the native python's base64 module. This method replaces some characters in the base64 string so it becomes more url friendly.
 1. Append the `encoded_signature` to the beginning of the URL, like: `/1234567890123456789012345678/300x200/smart/path/to/image.jpg`.
 
+That last part gives you the new url: http://thumbor-server/1234567890123456789012345678/300x200/smart/path/to/image.jpg. Notice that the url includes the options part `/300x200/smart`. That's required for thumbor to generate an authentication code to match the one that signs the image (`1234567890123456789012345678`).
+
+__The code included in this documentation is illustrational and should not be used for any purposes.__
+
 The description of the base64 method is: [reference](http://docs.python.org/library/base64.html)
 
 ```
@@ -54,3 +58,7 @@ Encode string s using a URL-safe alphabet, which substitutes
 - instead of + and _ instead of / in the standard Base64 alphabet. 
 The result can still contain =.
 ```
+
+## The old way
+
+thumbor used to generate URL's differently using AES encryption/decryption. If you need more info on the old way of generating URLs, read the [[3.0.0 release changes]].
