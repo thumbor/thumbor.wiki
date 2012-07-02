@@ -136,6 +136,12 @@ i.e.: 1234567890123456
 
 This option specifies that the /unsafe url should be available in this thumbor instance. It is boolean (True or False).
 
+### ALLOW_OLD_URLS
+
+This option specifies that the format prior to [[3.0.0-release-changes]] should be allowed. It defaults to True.
+
+**THIS OPTION IS DEPRECATED AND WILL DEFAULT TO FALSE IN THE NEXT MAJOR.**
+
 # Loader Options Section
 
 ### FILE_LOADER_ROOT_PATH
