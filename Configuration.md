@@ -128,7 +128,7 @@ i.e.: MAX_AGE_TEMP_IMAGE = 60 # A minute of caching
 
 ### SECURITY_KEY
 
-This option specifies the security key that thumbor uses to decrypt encrypted URLs. This should be a 16-char key.
+This option specifies the security key that thumbor uses to sign secure URLs.
 
 i.e.: 1234567890123456
 
