@@ -36,13 +36,13 @@ The secure endpoint looks like this: `/<authentication code with 28 characters>/
 
 We intend to supply toolkits in many languages that automate the signing process, but we might need help from the community in this direction.
 
-**thumbor uses standard HMAC with SHA1 encryption.**
+**thumbor uses standard HMAC with SHA1 signing.**
 
 Let's use as an example the url `http://some.server.com/unsafe/300x200/smart/path/to/image.jpg`.
 
 In order to convert that to a "safe" url, we must sign the part `/300x200/smart/path/to/image.jpg`:
 
-1. Generate a `signature` of that part using SHA1 for the encryption.
+1. Generate a `signature` of that part using HMAC-SHA1 with the **SECURITY_KEY**.
 1. Encode the `signature` as base64. thumbor uses `urlsafe_b64encode` method of the native python's base64 module. This method replaces some characters in the base64 string so it becomes more url friendly.
 1. Append the `encoded_signature` to the beginning of the URL, like: `/1234567890123456789012345678/300x200/smart/path/to/image.jpg`.
 
