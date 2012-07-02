@@ -24,8 +24,6 @@ Choosing at least one imaging engine is required. The imaging engine is responsi
 
 We dropped support for ImageMagick as GraphicsMagick is a better option with similar API and requirements.
 
-We recommend the GraphicsMagick image engine as it produce better results, faster.
-
 If you choose the PIL ([[http://www.pythonware.com/products/pil/]]) engine, there are no aditional steps as it is installed during thumbor's install. The team behind thumbor uses the pip installation version of PIL.
 
 If you go with the graphicsmagick engine, you have to install it. More info on their website at http://www.graphicsmagick.org/. thumbor also requires pgmagick (python bindings for GraphicsMagick) to be installed. More info on https://bitbucket.org/hhatto/pgmagick/src.
