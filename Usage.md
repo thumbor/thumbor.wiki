@@ -19,9 +19,9 @@ Using thumbor is really straightforward. thumbor offers one endpoint for retriev
 
 ### Manual Crop
 
-The manual crop is entirely optional. This is very useful for anyone that wants to provide custom real-time cropping capabilities to their users.
+The manual crop is entirely optional. This is very useful for applications that provide custom real-time cropping capabilities to their users.
 
-The manual crop part of the url takes two points as arguments, separated by a colon. The first point is the left-top point of the cropping rectangle. The second point is the bottom-right point.
+The manual crop part of the url takes two points as arguments, separated by a colon. The first point is the left-top point of the cropping rectangle. The second point is the right-bottom point.
 
 This crop is performed before the rest of the operations, so it can be used as a _prepare_ step before resizing and smart-cropping. It is **very** useful when you just need to get that celebrity face on a big picture full of people, as an example.
 
@@ -41,7 +41,7 @@ This is very useful when you need to fit an image somewhere, but you have no ide
 
 The image size argument specifies the size of the image that will be returned by the service. Thumbor uses smart [[Crop and resize algorithms]].
 
-If you omit one of the dimensions or use zero as a value (as in 300x, 300x0, x200, 0x200, and so on), Thumbor will determine that dimension as to be proportional to the original image. Say you have an 800x600 image and asks for a 400x0 image. Thumbor will infer that since 400 is half of 800, then the height you are looking for is half of 600, which is 300px.
+If you omit one of the dimensions or use zero as a value (as in 300x, 300x0, x200, 0x200, and so on), Thumbor will determine that dimension as to be proportional to the original image. Say you have an 800x600 image and ask for a 400x0 image. Thumbor will infer that since 400 is half of 800, then the height you are looking for is half of 600, which is 300px.
 
 If you use 0x0, Thumbor will use the original size of the image and thus won't do any cropping or resizing.
 
@@ -119,11 +119,11 @@ Since it has the same options as the other endpoint, we won't repeat all of them
 
 Say we have the following crop URL:
 
-http://my-server.thumbor.org/-300x-200/left/top/smart/path/to/my/nice/image.jpg
+http://my-server.thumbor.org/unsafe/-300x-200/left/top/smart/path/to/my/nice/image.jpg
 
 If we want the metadata on what thumbor would do, just change the url to be
 
-http://my-server.thumbor.org/meta/-300x-200/left/top/smart/path/to/my/nice/image.jpg
+http://my-server.thumbor.org/unsafe/meta/-300x-200/left/top/smart/path/to/my/nice/image.jpg
 
 After the processing is finished, thumbor will return a json object containing metadata on the image and the operations that would have been performed.
 
