@@ -10,15 +10,13 @@ The filesystem loader does not have any dependencies, while the Http loader requ
 
 ## Storage
 
-The storage class is responsible for keeping the original images in a local cache. Currently supported options are redis, mongodb, mySQL and filesystem.
+The storage class is responsible for keeping the original images in a local cache. Currently supported options are redis, mongodb and filesystem.
 
 The filesystem storage does not have any dependencies (other than setting the proper configurations in the configuration file).
 
 The Redis storage requires the "redis" python package, which is installed during thumbor's install.
 
 The mongodb storage requires the "pymongo" python package.
-
-The mySQL storage requires the "MySQLdb" python package.
 
 ## Imaging Engine
 
