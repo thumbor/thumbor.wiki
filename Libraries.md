@@ -17,9 +17,31 @@ Even though the process of generating safe image URLs is explained in the [[Secu
 
 ### PHP
 
-**THIS IS DEPRECATED AND SOMEONE NEEDS TO COME UP WITH THE PROPER WAY OF GENERATING URLS!!!**
 
-No library yet, but if you need to encrypt URLs using thumbor, just use the code below as a reference. **Need mcrypt module enabled**. Please be advised that unlike other libraries, you have to provide the proper $path to your code. Guidance on how to build paths can be found in the test cases below (in the _Implementing a Library_ section).
+
+No library yet, but if you need to encrypt URLs using thumbor, just use the code below as a reference. Please be advised that unlike other libraries, you have to provide the proper $path to your code. Guidance on how to build paths can be found in the test cases below (in the _Implementing a Library_ section).
+
+***New url encryption***
+
+     <?php
+     // parameters
+     $cmd = "fit-in/560x420/filters:fill(green)"; //transformation command
+     $path = "my/big/image.jpg"; //original image path
+     $key = "MY_SECURE_KEY"; //Crypto key
+     $server = "thumbor-server"; // Thumbor host
+     $port = ":8888"; // Thumbor port
+
+     // Code
+     $msg = $cmd .'/'. $path;
+
+     //padding
+     $encrypted_data = hash_hmac("sha1", $msg, $key, true);
+
+     echo "http://$server$port/", strtr(base64_encode($encrypted_data ),'/+','_-'),"/",$msg,"\n";
+
+    //prints http://thumbor-server:8888/bDv76lTvUdX6vORS96scx7P185c=/fit-in/560x420/filters:fill(green)/my/big/image.jpg
+
+**THIS IS DEPRECATED !!!** **Need mcrypt module enabled**
 
     <?php
     // parameters
