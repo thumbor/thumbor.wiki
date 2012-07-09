@@ -1,8 +1,12 @@
 ## Stable Release
 
-* **thumbor** - 3.0.1 - [[http://pypi.python.org/pypi/thumbor/3.0.1]] - 2-Jul-2012
+* **thumbor** - 3.0.2 - [[http://pypi.python.org/pypi/thumbor/3.0.2]] - 9-Jul-2012
 
 ## thumbor Releases
+
+### 3.0.2 - [[http://pypi.python.org/pypi/thumbor/3.0.2]] - 9-Jul-2012
+
+* Fixing size and manual crop for animated gifs.
 
 ### 3.0.1 - [[http://pypi.python.org/pypi/thumbor/3.0.1]] - 2-Jul-2012
 
@@ -16,6 +20,10 @@ Some fixes:
 **This release features a major change in the way URLs are handled**. It's still backwards compatible, but the old style URLs are deprecated and will go away in the next major. For more information read the [[3.0.0 release changes]].
 
 * Fixes [#98](https://github.com/globocom/thumbor/issues/98). 
+
+### 2.8.2 - [[http://pypi.python.org/pypi/thumbor/2.8.2]] - 9-Jul-2012
+
+* Fixing size and manual crop for animated gifs. (Backport from 3.0.2)
 
 ### 2.8.1 - [[http://pypi.python.org/pypi/thumbor/2.8.1]] - 29-Jun-2012
 
