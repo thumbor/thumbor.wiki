@@ -1,8 +1,14 @@
 ## Stable Release
 
-* **thumbor** - 3.0.2 - [[http://pypi.python.org/pypi/thumbor/3.0.2]] - 9-Jul-2012
+* **thumbor** - 3.1.0 - [[http://pypi.python.org/pypi/thumbor/3.1.0]] - 17-Jul-2012
 
 ## thumbor Releases
+
+### 3.1.0 - [[http://pypi.python.org/pypi/thumbor/3.1.0]] - 17-Jul-2012
+
+* Fixed issue with gifsicle when optimizing GIF images.
+* Fixes [#102](https://github.com/globocom/thumbor/issues/102). This was an issue with OpenCV and palette images.
+* Fixes with URL regexes. 
 
 ### 3.0.2 - [[http://pypi.python.org/pypi/thumbor/3.0.2]] - 9-Jul-2012
 
