@@ -1,8 +1,12 @@
 ## Stable Release
 
-* **thumbor** - 3.1.0 - [[http://pypi.python.org/pypi/thumbor/3.1.0]] - 17-Jul-2012
+* **thumbor** - 3.1.1 - [[http://pypi.python.org/pypi/thumbor/3.1.1]] - 17-Jul-2012
 
 ## thumbor Releases
+
+### 3.1.1 - [[http://pypi.python.org/pypi/thumbor/3.1.1]] - 17-Jul-2012
+
+* Fixes [#102](https://github.com/globocom/thumbor/issues/102). There was an additional issue with images with alpha channels (LA). 
 
 ### 3.1.0 - [[http://pypi.python.org/pypi/thumbor/3.1.0]] - 17-Jul-2012
 
