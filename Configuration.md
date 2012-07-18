@@ -130,14 +130,14 @@ If this option is set to True, thumbor will reorient the image according to it's
 
 The operations performed in the image are as follow (considering the value of the Orientation EXIF tag):
 
-1 - Nothing
-2 - Flips the image horizontally
-3 - Rotates the image 180 degrees
-4 - Flips the image vertically
-5 - Flips the image vertically and rotates 270 degrees
-6 - Rotates the image 270 degrees
-7 - Flips the image horizontally and rotates 270 degrees
-8 - Rotates the image 90 degrees
+1. Nothing
+1. Flips the image horizontally
+1. Rotates the image 180 degrees
+1. Flips the image vertically
+1. Flips the image vertically and rotates 270 degrees
+1. Rotates the image 270 degrees
+1. Flips the image horizontally and rotates 270 degrees
+1. Rotates the image 90 degrees
 
 i.e.: RESPECT_ORIENTATION = False
 
