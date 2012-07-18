@@ -1,5 +1,9 @@
 thumbor's configuration file is just a regular python script that thumbor loads.
 
+In order to get a commented configuration file, just run:
+
+    thumbor-config > ./thumbor.conf
+
 # Extensibility Section
 
 ### LOADER
