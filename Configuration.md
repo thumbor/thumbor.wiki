@@ -126,7 +126,7 @@ i.e.: MAX_AGE_TEMP_IMAGE = 60 # A minute of caching
 
 ### RESPECT_ORIENTATION
 
-If this option is set to True, thumbor will reorient the image according to it's EXIF Orientation tag (if one can be found).
+If this option is set to True, thumbor will reorient the image according to it's EXIF Orientation tag (if one can be found). This options defaults to False.
 
 The operations performed in the image are as follow (considering the value of the Orientation EXIF tag):
 
@@ -139,7 +139,7 @@ The operations performed in the image are as follow (considering the value of th
 7 - Flips the image horizontally and rotates 270 degrees
 8 - Rotates the image 90 degrees
 
-i.e.: RESPECT_ORIENTATION = True
+i.e.: RESPECT_ORIENTATION = False
 
 # Security Section
 
