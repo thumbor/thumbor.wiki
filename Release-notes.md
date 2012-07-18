@@ -1,8 +1,14 @@
 ## Stable Release
 
-* **thumbor** - 3.2.0 - [[http://pypi.python.org/pypi/thumbor/3.2.0]] - 18-Jul-2012
+* **thumbor** - 3.3.0 - [[http://pypi.python.org/pypi/thumbor/3.3.0]] - 18-Jul-2012
 
 ## thumbor Releases
+
+### 3.3.0 - [[http://pypi.python.org/pypi/thumbor/3.3.0]] - 18-Jul-2012
+
+* Fixes [#82](https://github.com/globocom/thumbor/issues/82). There's a new command called 'thumbor-config' that will output thumbor's default configuration file.
+
+* Fixes [#94](https://github.com/globocom/thumbor/issues/94). There's a new configuration called 'RESPECT_ORIENTATION' that instructs thumbor to rotate images according to an EXIF orientation (if one can be found in the image headers).
 
 ### 3.2.0 - [[http://pypi.python.org/pypi/thumbor/3.2.0]] - 18-Jul-2012
 
