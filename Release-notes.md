@@ -1,8 +1,12 @@
 ## Stable Release
 
-* **thumbor** - 3.1.1 - [[http://pypi.python.org/pypi/thumbor/3.1.1]] - 17-Jul-2012
+* **thumbor** - 3.2.0 - [[http://pypi.python.org/pypi/thumbor/3.2.0]] - 18-Jul-2012
 
 ## thumbor Releases
+
+### 3.2.0 - [[http://pypi.python.org/pypi/thumbor/3.2.0]] - 18-Jul-2012
+
+* Fixes [#103](https://github.com/globocom/thumbor/issues/103). Tornado unquotes URL's passed to thumbor and that screws up some URLs. 
 
 ### 3.1.1 - [[http://pypi.python.org/pypi/thumbor/3.1.1]] - 17-Jul-2012
 
