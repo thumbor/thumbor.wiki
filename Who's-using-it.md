@@ -10,4 +10,6 @@ http://squareup.com
 
 Square is using thumbor's capacity to use facial detection to generate accurate crops of user's faces.
 
-If you are using thumbor and your website/product is not listed here, please create an issue and we'll include your logo here.
+## How to add my site or product here
+
+If you are using thumbor and your site or product is not listed here, please create an issue and we'll include your logo and a short description on how you are using it here.
