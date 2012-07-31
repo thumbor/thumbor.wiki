@@ -4,4 +4,6 @@ globo.com uses thumbor to generate dynamic images through all products across th
 
 [[logo-squareup.png]]
 
+Square is using thumbor's capacity to use facial detection to generate accurate crops of user's faces.
+
 If you are using thumbor and your website/product is not listed here, please create an issue and we'll include your logo here.
