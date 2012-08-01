@@ -1,8 +1,15 @@
 ## Stable Release
 
-* **thumbor** - 3.3.0 - [[http://pypi.python.org/pypi/thumbor/3.3.0]] - 18-Jul-2012
+* **thumbor** - 3.4.0 - [[http://pypi.python.org/pypi/thumbor/3.4.0]] - 01-Aug-2012
 
 ## thumbor Releases
+
+### 3.4.0 - [[http://pypi.python.org/pypi/thumbor/3.4.0]] - 01-Aug-2012
+
+* Fixes [#107](https://github.com/globocom/thumbor/pull/107). 9-Patch filter to support android 9-patch format-like images.
+* Fixes [#103](https://github.com/globocom/thumbor/issues/103). Fixes handling special characters in the URLs.
+* A couple configuration keys renamed. For some time the old names will be kept compatible.
+* Introduction of https://github.com/globocom/derpconf, an abstraction for configuration files.
 
 ### 3.3.0 - [[http://pypi.python.org/pypi/thumbor/3.3.0]] - 18-Jul-2012
 
