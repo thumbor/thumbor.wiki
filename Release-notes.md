@@ -1,8 +1,12 @@
 ## Stable Release
 
-* **thumbor** - 3.4.0 - [[http://pypi.python.org/pypi/thumbor/3.4.0]] - 01-Aug-2012
+* **thumbor** - 3.4.1 - [[http://pypi.python.org/pypi/thumbor/3.4.1]] - 02-Aug-2012
 
 ## thumbor Releases
+
+### 3.4.1 - [[http://pypi.python.org/pypi/thumbor/3.4.1]] - 02-Aug-2012
+
+* Fixes [#115](https://github.com/globocom/thumbor/pull/115).
 
 ### 3.4.0 - [[http://pypi.python.org/pypi/thumbor/3.4.0]] - 01-Aug-2012
 
