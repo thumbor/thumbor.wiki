@@ -6,7 +6,7 @@
 
 ### 3.5.1 - [[http://pypi.python.org/pypi/thumbor/3.5.1]] - 03-Aug-2012
 
-* Added a new exception in the upload handler called BadRequestError as a way for storages to report to thumbor that some information that they required in the request was not provided. This way thumbor can return a 400 BAD REQUEST response to the upload request.
+* Added a new exception in the upload handler called ``BadRequestError`` as a way for storages to report to thumbor that some information that they required in the request was not provided. This way thumbor can return a ``400 BAD REQUEST`` response to the upload request.
 
 ### 3.5.0 - [[http://pypi.python.org/pypi/thumbor/3.5.0]] - 03-Aug-2012
 
