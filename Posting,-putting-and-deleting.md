@@ -23,6 +23,7 @@ In order to put a new image, all you have to do is send a multi-part form with a
 
 ### HTTP status code
 * 201 Created (success)
+* 405 Method Not Allowed (if thumbor's configuration disallows putting images)
 * 412 Precondition Failed (image is too small or file is not an image)
 
 ## Deleting
@@ -33,3 +34,4 @@ If you do enable it, in order to delete an image, all you have to do is send a r
 
 ### HTTP status code
 * 200 OK (success)
+* 405 Method Not Allowed (if thumbor's configuration disallows deleting images)
