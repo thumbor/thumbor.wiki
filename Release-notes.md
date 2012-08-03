@@ -1,8 +1,14 @@
 ## Stable Release
 
-* **thumbor** - 3.4.1 - [[http://pypi.python.org/pypi/thumbor/3.4.1]] - 02-Aug-2012
+3.5.0 - [[http://pypi.python.org/pypi/thumbor/3.5.0]] - 03-Aug-2012
 
 ## thumbor Releases
+
+### 3.5.0 - [[http://pypi.python.org/pypi/thumbor/3.5.0]] - 03-Aug-2012
+
+* Fixes [#113](https://github.com/globocom/thumbor/issues/113) and [#114](https://github.com/globocom/thumbor/issues/113), that were related.
+
+**WARNING** - This release introduces a BREAKING CHANGE if you have your own storage implemented. The method ``resolve_original_photo_path`` now has a new signature. It used to be ``resolve_original_photo_path(filename)`` and now is ``resolve_original_photo_path(request, filename)``.
 
 ### 3.4.1 - [[http://pypi.python.org/pypi/thumbor/3.4.1]] - 02-Aug-2012
 
