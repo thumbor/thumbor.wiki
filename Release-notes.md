@@ -1,8 +1,15 @@
 ## Stable Release
 
-3.5.1 - [[http://pypi.python.org/pypi/thumbor/3.5.1]] - 03-Aug-2012
+3.5.2 - [[http://pypi.python.org/pypi/thumbor/3.5.2]] - 14-Aug-2012
 
 ## thumbor Releases
+
+### 3.5.2 - [[http://pypi.python.org/pypi/thumbor/3.5.2]] - 14-Aug-2012
+
+* Fixed support to custom apps;
+* Fixed issue with graphicsmagick manual crop method;
+* Added a custom-header to thumbor that specifies its name and version;
+* Changed filestorage to store uploaded files using a MD5 based hash algorithm similar to what git does.
 
 ### 3.5.1 - [[http://pypi.python.org/pypi/thumbor/3.5.1]] - 03-Aug-2012
 
