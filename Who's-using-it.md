@@ -1,12 +1,10 @@
 [[logo-globocom.png]]
 
-http://www.globo.com
-
-globo.com uses thumbor to generate dynamic images through all products across the portal. Around 15 billion images served per month.
+http://www.globo.com - globo.com uses thumbor to generate dynamic images through all products across the portal. Around 15 billion images served per month.
 
 [[properati-logo.png]]
 
-properati is also using thumbor to generate several different sizes of their properties photos, using smart cropping to get the best possible thumbnails.
+http://www.properati.com.ar/ - properati is also using thumbor to generate several different sizes of their properties photos, using smart cropping to get the best possible thumbnails.
 
 ## How to add my site or product here
 
