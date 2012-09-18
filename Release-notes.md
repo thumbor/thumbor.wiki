@@ -4,29 +4,29 @@
 
 ## thumbor Releases
 
-### 3.5.2 - [[http://pypi.python.org/pypi/thumbor/3.5.2]] - 14-Aug-2012
+### 3.5.2 - [[http://pypi.python.org/pypi/thumbor/3.5.2]] - 14-Aug-2012 - [diff](https://github.com/globocom/thumbor/compare/3.5.1...3.5.2)
 
 * Fixed support to custom apps;
 * Fixed issue with graphicsmagick manual crop method;
 * Added a custom-header to thumbor that specifies its name and version;
 * Changed filestorage to store uploaded files using a MD5 based hash algorithm similar to what git does.
 
-### 3.5.1 - [[http://pypi.python.org/pypi/thumbor/3.5.1]] - 03-Aug-2012
+### 3.5.1 - [[http://pypi.python.org/pypi/thumbor/3.5.1]] - 03-Aug-2012 - [diff](https://github.com/globocom/thumbor/compare/3.5.0...3.5.1)
 
 * Added a new exception in the upload handler called ``BadRequestError`` as a way for storages to report to thumbor that some information that they required in the request was not provided. This way thumbor can return a ``400 BAD REQUEST`` response to the upload request.
 
-### 3.5.0 - [[http://pypi.python.org/pypi/thumbor/3.5.0]] - 03-Aug-2012
+### 3.5.0 - [[http://pypi.python.org/pypi/thumbor/3.5.0]] - 03-Aug-2012 - [diff](https://github.com/globocom/thumbor/compare/3.4.1...3.5.0)
 
 * Fixes [#113](https://github.com/globocom/thumbor/issues/113) and [#114](https://github.com/globocom/thumbor/issues/113), that were related.
 * Allow storage classes to retrieve request information in the ``resolve_original_path`` method.
 
 **WARNING** - This release introduces a BREAKING CHANGE if you have your own storage implemented. The method ``resolve_original_photo_path`` now has a new signature. It used to be ``resolve_original_photo_path(filename)`` and now is ``resolve_original_photo_path(request, filename)``.
 
-### 3.4.1 - [[http://pypi.python.org/pypi/thumbor/3.4.1]] - 02-Aug-2012
+### 3.4.1 - [[http://pypi.python.org/pypi/thumbor/3.4.1]] - 02-Aug-2012 - [diff](https://github.com/globocom/thumbor/compare/3.4.0...3.4.1)
 
 * Fixes [#115](https://github.com/globocom/thumbor/pull/115).
 
-### 3.4.0 - [[http://pypi.python.org/pypi/thumbor/3.4.0]] - 01-Aug-2012
+### 3.4.0 - [[http://pypi.python.org/pypi/thumbor/3.4.0]] - 01-Aug-2012 - [diff](https://github.com/globocom/thumbor/compare/3.3.0...3.4.0)
 
 * Fixes [#107](https://github.com/globocom/thumbor/pull/107). 9-Patch filter to support android 9-patch format-like images.
 * Fixes [#103](https://github.com/globocom/thumbor/issues/103). Fixes handling special characters in the URLs.
