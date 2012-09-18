@@ -1,8 +1,15 @@
 ## Stable Release
 
-3.5.2 - [[http://pypi.python.org/pypi/thumbor/3.5.2]] - 14-Aug-2012
+3.6.0 - [[http://pypi.python.org/pypi/thumbor/3.6.0]] - 18-Sep-2012
 
 ## thumbor Releases
+
+### 3.6.0 - [[http://pypi.python.org/pypi/thumbor/3.6.0]] - 18-Sep-2012 - [diff](https://github.com/globocom/thumbor/compare/3.5.2...3.6.0)
+
+* Fixed compilation under clang (Mac OS X Lion);
+* Included trim option to remove surrounding space in images [more info](https://github.com/globocom/thumbor/wiki/Usage);
+* Fixes [#125](https://github.com/globocom/thumbor/issues/125).
+* Pull request [#124](https://github.com/globocom/thumbor/pull/124).
 
 ### 3.5.2 - [[http://pypi.python.org/pypi/thumbor/3.5.2]] - 14-Aug-2012 - [diff](https://github.com/globocom/thumbor/compare/3.5.1...3.5.2)
 
