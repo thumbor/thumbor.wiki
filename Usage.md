@@ -4,10 +4,11 @@ Using thumbor is really straightforward. thumbor offers one endpoint for retriev
 
 ## Image Endpoint
 
-> **http://_thumbor-server_/HMAC/AxB:CxD/fit-in/-Ex-F/HALIGN/VALIGN/smart/filters:FILTERNAME(ARGUMENT):FILTERNAME(ARGUMENT)/_image-uri_**
+> **http://_thumbor-server_/hmac/trim/AxB:CxD/fit-in/-Ex-F/HALIGN/VALIGN/smart/filters:FILTERNAME(ARGUMENT):FILTERNAME(ARGUMENT)/_image-uri_**
 
 * _thumbor-server_ is the address of the service currently running;
-* HMAC is the signature that ensures [[Security]];
+* hmac is the signature that ensures [[Security]];
+* trim removes surrounding space in images using top-left pixel color unless specified otherwise;
 * AxB:CxD means manually crop the image at left-top point AxB and right-bottom point CxD;
 * fit-in means that the generated image should not be auto-cropped and otherwise just fit in an imaginary box specified by ExF;
 * -Ex-F means resize the image to be ExF of width per height size. The minus signs mean flip horizontally and vertically;
@@ -16,6 +17,19 @@ Using thumbor is really straightforward. thumbor offers one endpoint for retriev
 * smart means using smart detection of focal points;
 * filters can be applied sequentially to the image before returning;
 * _image-uri_ is the public URI for the image you want resized.
+
+### Trim
+
+Removing surrounding space in images can be done using the trim option.
+
+Unless specified trim assumes the top-left pixel color and no tolerance (more on tolerance below).
+
+To use it, just add a `/trim` part to your URL.
+
+If you need to specify the orientation from where to get the pixel color, just use `/trim:top-left` for the top-left pixel color or `/trim:bottom-right` for the bottom-right pixel color.
+
+Trim also supports color tolerance. The euclidian distance between the colors of the reference pixel
+and the surrounding pixels is used. If the distance is within the tolerance they'll get trimmed. For a RGB image the tolerance would be within the range 0-442.
 
 ### Manual Crop
 
