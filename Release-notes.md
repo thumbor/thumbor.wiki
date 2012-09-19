@@ -1,6 +1,6 @@
 ## Stable Release
 
-3.6.0 - [[http://pypi.python.org/pypi/thumbor/3.6.0]] - 18-Sep-2012
+3.6.1 - [[http://pypi.python.org/pypi/thumbor/3.6.1]] - 19-Sep-2012
 
 ## thumbor Releases
 
