@@ -4,6 +4,10 @@
 
 ## thumbor Releases
 
+### 3.6.1 - [[http://pypi.python.org/pypi/thumbor/3.6.1]] - 19-Sep-2012 - [diff](https://github.com/globocom/thumbor/compare/3.6.0...3.6.1)
+
+* Fixes [#125](https://github.com/globocom/thumbor/issues/125) properly. Both libthumbor and ruby-thumbor verified now (Big Kudos to @robolson).
+
 ### 3.6.0 - [[http://pypi.python.org/pypi/thumbor/3.6.0]] - 18-Sep-2012 - [diff](https://github.com/globocom/thumbor/compare/3.5.2...3.6.0)
 
 * Fixed compilation under clang (Mac OS X Lion);
