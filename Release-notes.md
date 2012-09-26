@@ -1,8 +1,12 @@
 ## Stable Release
 
-3.6.2 - [[http://pypi.python.org/pypi/thumbor/3.6.2]] - 19-Sep-2012
+3.6.3 - [[http://pypi.python.org/pypi/thumbor/3.6.3]] - 26-Sep-2012
 
 ## thumbor Releases
+
+### 3.6.3 - [[http://pypi.python.org/pypi/thumbor/3.6.3]] - 26-Sep-2012 - [diff](https://github.com/globocom/thumbor/compare/3.6.2...3.6.3)
+
+* Fixes [#127](https://github.com/globocom/thumbor/issues/127).
 
 ### 3.6.2 - [[http://pypi.python.org/pypi/thumbor/3.6.2]] - 19-Sep-2012 - [diff](https://github.com/globocom/thumbor/compare/3.6.1...3.6.2)
 
