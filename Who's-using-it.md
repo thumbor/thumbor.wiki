@@ -6,6 +6,8 @@ http://www.globo.com - globo.com uses thumbor to generate dynamic images through
 
 http://www.properati.com.ar/ - properati is also using thumbor to generate several different sizes of their properties photos, using smart cropping to get the best possible thumbnails.
 
+> Thumbor made our lives better. At Properati.com.ar we care a lot about user experience. When our design team came up with a beautiful design that included thumbnails of 5 different sizes and specific cropping specs, instead of enhancing our home-made, simple thumbnail-generator process we moved to Thumbor and now, we cannot live without it. Thanks a lot!
+
 ## How to add my site or product here
 
 If you are using thumbor and your site or product is not listed here, please create an issue and we'll include your logo and a short description on how you are using it here.
