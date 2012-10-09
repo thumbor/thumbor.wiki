@@ -3,7 +3,7 @@ Even though the process of generating safe image URLs is explained in the [[Secu
 ## Available Libraries
 
 ### Python
-* [libthumbor](https://github.com/heynemann/libthumbor) - Python library to enable easy usage of thumbor.
+* [libthumbor](https://github.com/heynemann/libthumbor) - Python's extensions to thumbor. These are used to generate safe urls among others.
 
 ### Node.js
 * [ThumborJS](https://github.com/rafaelcaricio/ThumborJS) - Javascript's extension to thumbor. These are used to generate safe urls, encrypted urls among others.
