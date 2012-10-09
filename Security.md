@@ -63,8 +63,11 @@ The result can still contain =.
 
 thumbor used to generate URL's differently using AES encryption/decryption. If you need more info on the old way of generating URLs, read the [[3.0.0 release changes]].
 
+## Libraries
+
+There are implementations of url generators in various languages, take a look at the [[Libraries]] page to find information about them.
+
 ## More Information
 
-* [[Libraries]] - If you want to dig deeper in how thumbor generates URLs or want to find a library to generate URLs in your language of choice, this is where to find it
 * [[3.0.0 release changes]] - The release that introduced the new URLs format
 * [[Release Notes]]
