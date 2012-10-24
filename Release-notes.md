@@ -1,8 +1,15 @@
 ## Stable Release
 
-3.6.3 - [[http://pypi.python.org/pypi/thumbor/3.6.3]] - 26-Sep-2012
+3.6.4 - [[http://pypi.python.org/pypi/thumbor/3.6.4]] - 24-Oct-2012
 
 ## thumbor Releases
+
+### 3.6.4 - [[http://pypi.python.org/pypi/thumbor/3.6.4]] - 24-Oct-2012 - [diff](https://github.com/globocom/thumbor/compare/3.6.3...3.6.4)
+
+* Fix glasses detector - Pull request [#124](https://github.com/globocom/thumbor/pull/124).
+* Pull request [#128](https://github.com/globocom/thumbor/pull/128) from wichert.
+* Update encrypted string to allow trim parameter;
+* Allow specifying trim option in URL composure and thumbor-url.
 
 ### 3.6.3 - [[http://pypi.python.org/pypi/thumbor/3.6.3]] - 26-Sep-2012 - [diff](https://github.com/globocom/thumbor/compare/3.6.2...3.6.3)
 
