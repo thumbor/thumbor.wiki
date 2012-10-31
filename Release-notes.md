@@ -7,6 +7,7 @@
 ### 3.6.7 - [[http://pypi.python.org/pypi/thumbor/3.6.7]] - 24-Oct-2012 - [diff](https://github.com/globocom/thumbor/compare/3.6.6...3.6.7)
 
 * Pull request [#133](https://github.com/globocom/thumbor/pull/133) from gcirne. 
+* Fixes [#132](https://github.com/globocom/thumbor/issues/132). Thumbor has a rest API for uploading images from this version onwards. Documentation to follow.
 
 ### 3.6.6 - [[http://pypi.python.org/pypi/thumbor/3.6.6]] - 24-Oct-2012 - [diff](https://github.com/globocom/thumbor/compare/3.6.4...3.6.6)
 
