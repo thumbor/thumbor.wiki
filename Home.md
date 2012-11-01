@@ -38,6 +38,7 @@ The safe url for the above URL would look like (check [[Security]] for more deta
 
 ## Crop, Resize, Detection and Filters
 * [[Crop and Resize Algorithms]] and [[Detection Algorithms]]
+* [[Enabling Detectors]] and [[Available Detectors]]
 * [[Custom Detection]]
 * [[Lazy Detection]] and [[Available Lazy Detectors]]
 * [[Filters]]
