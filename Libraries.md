@@ -13,7 +13,7 @@ Even though the process of generating safe image URLs is explained in the [[Secu
 * [ruby-thumbor](https://rubygems.org/gems/ruby-thumbor) - Ruby's gem to interact with thumbor server.
 
 ### Java
-* [thumbor-enterprise-edition](https://github.com/heynemann/thumbor-enterprise-edition) - Java library to enable generating encrypted URLs.
+* [thumbor-enterprise-edition](https://github.com/heynemann/thumbor-enterprise-edition) - Java library to enable generating encrypted URLs. This library is deprecated in favor of [Pollexor](http://square.github.com/pollexor).
 * [Pollexor](http://square.github.com/pollexor) - Java client for the Thumbor image service which allows you to build URIs in an expressive fashion using a fluent API.
 
 ### PHP
