@@ -1,8 +1,12 @@
 ## Stable Release
 
-3.6.8 - [[http://pypi.python.org/pypi/thumbor/3.6.8]] - 12-Dec-2012
+3.6.9 - [[http://pypi.python.org/pypi/thumbor/3.6.9]] - 12-Dec-2012
 
 ## thumbor Releases
+
+### 3.6.9 - [[http://pypi.python.org/pypi/thumbor/3.6.9]] - 12-Dec-2012 - [diff](https://github.com/globocom/thumbor/compare/3.6.8...3.6.9)
+
+* Improved error handling on http loader.
 
 ### 3.6.8 - [[http://pypi.python.org/pypi/thumbor/3.6.8]] - 12-Dec-2012 - [diff](https://github.com/globocom/thumbor/compare/3.6.7...3.6.8)
 
