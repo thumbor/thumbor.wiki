@@ -1,8 +1,13 @@
 ## Stable Release
 
-3.6.7 - [[http://pypi.python.org/pypi/thumbor/3.6.7]] - 31-Oct-2012
+3.6.8 - [[http://pypi.python.org/pypi/thumbor/3.6.8]] - 12-Dec-2012
 
 ## thumbor Releases
+
+### 3.6.8 - [[http://pypi.python.org/pypi/thumbor/3.6.8]] - 12-Dec-2012 - [diff](https://github.com/globocom/thumbor/compare/3.6.7...3.6.8)
+
+* Fixes [#139](https://github.com/globocom/thumbor/issues/139). Libmagic is not required anymore.
+* Improved image type detection.
 
 ### 3.6.7 - [[http://pypi.python.org/pypi/thumbor/3.6.7]] - 24-Oct-2012 - [diff](https://github.com/globocom/thumbor/compare/3.6.6...3.6.7)
 
