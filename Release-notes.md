@@ -1,8 +1,12 @@
 ## Stable Release
 
-3.6.9 - [[http://pypi.python.org/pypi/thumbor/3.6.9]] - 12-Dec-2012
+3.6.10 - [[http://pypi.python.org/pypi/thumbor/3.6.10]] - 14-Dec-2012
 
 ## thumbor Releases
+
+### 3.6.10 - [[http://pypi.python.org/pypi/thumbor/3.6.10]] - 14-Dec-2012 - [diff](https://github.com/globocom/thumbor/compare/3.6.9...3.6.10)
+
+* Fixes [#138](https://github.com/globocom/thumbor/issues/138). Filters are not required for using thumbor.
 
 ### 3.6.9 - [[http://pypi.python.org/pypi/thumbor/3.6.9]] - 12-Dec-2012 - [diff](https://github.com/globocom/thumbor/compare/3.6.8...3.6.9)
 
