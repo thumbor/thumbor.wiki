@@ -105,3 +105,10 @@ http://stormy-stone-5336.herokuapp.com/unsafe/300x200/http://s.glbimg.com/jo/g1/
 If you need to scale thumbor server, read more about it in Heroku's documentation.
 
 The sample implementation for the above links can be found at https://github.com/heynemann/thumbor-heroku and is open-source and MIT Licensed.
+
+## Thumbor behind CloudFront
+
+The awesome people at [yipit](http://yipit.com) are using thumbor behind the CloudFront
+[CDN](http://en.wikipedia.org/wiki/Content_delivery_network) at Amazon.
+
+The detailed information on how to do it can be seen at [this blog post](http://tech.yipit.com/2013/01/03/how-yipit-scales-thumbnailing-with-thumbor-and-cloudfront/).
