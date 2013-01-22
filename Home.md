@@ -31,8 +31,10 @@ The safe url for the above URL would look like (check [[Security]] for more deta
 * [[Security]] 
 * [[Hosting]]
 
-## Uploading Original Pictures
+## Uploading Original Pictures (new API)
 * [[How to upload images]]
+
+## Uploading Original Pictures (old API)
 * [[How Upload works in thumbor]]
 * [[Creating my own Storage]]
 * [[Posting, Putting and Deleting]]
