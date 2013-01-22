@@ -32,6 +32,7 @@ The safe url for the above URL would look like (check [[Security]] for more deta
 * [[Hosting]]
 
 ## Uploading Original Pictures
+* [[How to upload images]]
 * [[How Upload works in thumbor]]
 * [[Creating my own Storage]]
 * [[Posting, Putting and Deleting]]
