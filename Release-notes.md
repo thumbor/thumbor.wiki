@@ -1,8 +1,16 @@
 ## Stable Release
 
-3.6.10 - [[http://pypi.python.org/pypi/thumbor/3.6.10]] - 14-Dec-2012
+3.6.11 - [[http://pypi.python.org/pypi/thumbor/3.6.11]] - 23-Jan-2013
 
 ## thumbor Releases
+
+### 3.6.11 - [[http://pypi.python.org/pypi/thumbor/3.6.11]] - 23-Jan-2013 - [diff](https://github.com/globocom/thumbor/compare/3.6.10...3.6.11)
+
+* Implementing methods that were missing in the json engine;
+* Merge pull request [#143](https://github.com/globocom/thumbor/pull/143) from nhuray/master;
+* Disable REST Upload by default;
+* Merge pull request [#142](https://github.com/globocom/thumbor/pull/142) from morpheu/master;
+* Other detector options in thumbor.conf.
 
 ### 3.6.10 - [[http://pypi.python.org/pypi/thumbor/3.6.10]] - 14-Dec-2012 - [diff](https://github.com/globocom/thumbor/compare/3.6.9...3.6.10)
 
