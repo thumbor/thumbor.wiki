@@ -32,6 +32,10 @@ By default thumbor will be disabled. Open ``/etc/default/thumbor`` and change th
 
 The configuration for thumbor will be at ``/etc/thumbor.conf`` and the security key at ``/etc/thumbor.key``. There will be one instance running at ``http://localhost:8888``.
 
+If you want to run many instances of thumbor you'll need to run it in many ports. That means you'll need to use some form of load balancing (NGINX, Apache, Varnish, Haproxy, etc).
+
+Running many instances of thumbor is as simple as editing  ``/etc/default/thumbor`` and changing the ``port`` key to as many ports as you want, comma-separated: ``port=8888,8889,8890``.
+
 If you need more detail head to [https://launchpad.net/~thumbor/+archive/ppa](https://launchpad.net/~thumbor/+archive/ppa).
 
 ## From the source of a stable release
