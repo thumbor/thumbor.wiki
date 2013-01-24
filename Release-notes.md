@@ -1,8 +1,12 @@
 ## Stable Release
 
-3.6.11 - [[http://pypi.python.org/pypi/thumbor/3.6.11]] - 23-Jan-2013
+3.7.0 - [[http://pypi.python.org/pypi/thumbor/3.7.0]] - 24-Jan-2013
 
 ## thumbor Releases
+
+### 3.7.0 - [[http://pypi.python.org/pypi/thumbor/3.7.0]] - 24-Jan-2013 - [diff](https://github.com/globocom/thumbor/compare/3.6.11...3.7.0)
+
+* Multi-Instance deb support. Merge pull request [#146](https://github.com/globocom/thumbor/pull/146) from nhuray/master.
 
 ### 3.6.11 - [[http://pypi.python.org/pypi/thumbor/3.6.11]] - 23-Jan-2013 - [diff](https://github.com/globocom/thumbor/compare/3.6.10...3.6.11)
 
