@@ -28,7 +28,7 @@ And install using plain old aptitude install:
 
 A service will be created for you that gets started when the machine starts up (using upstart).
 
-By default thumbor will be disabled. Open ``/etc/default/thumbor`` and change the flag ``enabled`` to ``1`` or use the command ``sudo service thumbor start force_start=1`` to temporarily start thumbor. You can also override other defaults like the location of the configuration file by editing ``/etc/default/thumbor``.
+By default thumbor will be disabled. Open ``/etc/default/thumbor`` and change (or remove) the flag ``enabled`` to ``1`` or use the command ``sudo service thumbor start force=1`` to temporarily start thumbor. You can also override other defaults like the location of the configuration file by editing ``/etc/default/thumbor``.
 
 The configuration for thumbor will be at ``/etc/thumbor.conf`` and the security key at ``/etc/thumbor.key``. There will be one instance running at ``http://localhost:8888``.
 
