@@ -6,7 +6,7 @@ This filter permit to return an image sized exactly as requested wherever is its
 
 ## Arguments
 
-* color - the color code (like in HTML) or hexadecimal rgb expression (see https://en.wikipedia.org/wiki/Web_colors for example)
+* color - the color name (like in HTML) or hexadecimal rgb expression without the "#" character (see https://en.wikipedia.org/wiki/Web_colors for example). If color is "auto", a color will be smartly chosen (based on the image pixels) to be the filling color.
 
 ## Example
 
@@ -24,3 +24,7 @@ http://localhost:8888/unsafe/fit-in/300x300/filters:fill(f00)/https://github.com
 http://localhost:8888/unsafe/fit-in/300x300/filters:fill(add8e6)/https://github.com/globocom/thumbor/wiki/tom_before_brightness.jpg
 
 [[tom_fill_lightblue.jpg|frame|alt=Picture after the fill(add8e6) filter]]
+
+http://localhost:8888/unsafe/fit-in/300x300/filters:fill(auto)/https://github.com/globocom/thumbor/wiki/tom_before_brightness.jpg
+
+[[tom_fill_auto.jpg|frame|alt=Picture after the fill(auto) filter (since 3.7.1)]]
