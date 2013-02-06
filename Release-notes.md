@@ -1,8 +1,15 @@
 ## Stable Release
 
-3.7.0 - [[http://pypi.python.org/pypi/thumbor/3.7.0]] - 24-Jan-2013
+3.7.1 - [[http://pypi.python.org/pypi/thumbor/3.7.1]] - 06-Feb-2013
 
 ## thumbor Releases
+
+### 3.7.1 - [[http://pypi.python.org/pypi/thumbor/3.7.1]] - 06-Feb-2013 - [diff](https://github.com/globocom/thumbor/compare/3.7.0...3.7.1)
+
+* Fix bug with quoting valid characters in URL (by cdemonchy);
+* Fix in debian packaging for Debian Squeeze (by dhardy92);
+* Fix in the mongo storage (by phpconnect);
+* Auto option for the fill filter (by fabiomcosta).
 
 ### 3.7.0 - [[http://pypi.python.org/pypi/thumbor/3.7.0]] - 24-Jan-2013 - [diff](https://github.com/globocom/thumbor/compare/3.6.11...3.7.0)
 
