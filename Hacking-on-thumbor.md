@@ -35,6 +35,12 @@ Running the tests is as easy as:
 
 You should see the results of running your tests after an instant.
 
+If you are experiencing "Too many open files" errors while running the tests, try increasing the number of open files per process, by running this command:
+
+    ulimit -S -n 2048
+
+Read http://superuser.com/questions/433746/is-there-a-fix-for-the-too-many-open-files-in-system-error-on-os-x-10-7-1 for more info on this.
+
 ## Pull Requests
 
 After hacking and testing your contribution, it is time to make a pull request. Make sure that your code is already integrated with the master branch of thumbor before asking for a pull request.
