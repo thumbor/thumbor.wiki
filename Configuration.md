@@ -309,7 +309,7 @@ DETECTORS = [
 # fine, so change this at your own peril.
 # if you set a relative path it will be relative to
 # the thumbor/detectors/face_detector folder
-FACE_DETECTOR_CASCADE_FILE = 'haarcascade_frontface_alt.xml'
+FACE_DETECTOR_CASCADE_FILE = 'haarcascade_frontalface_alt.xml'
 
 # if you need to use Jsonp to get metadata (cross-domain)
 # use this option to specify the callback name to use
