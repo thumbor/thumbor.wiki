@@ -14,6 +14,10 @@ The safe url for the above URL would look like (check [[Security]] for more deta
 
 **http://thumbor-server/K97LekICOXT9MbO3X1u8BBkrjbu5/300x200/smart/s.glbimg.com/et/bb/f/original/2011/03/24/VN0JiwzmOw0b0lg.jpg**
 
+# WARNING
+
+> The graphicsmagick engine has an issue with GIF images right now. Most GIF images will error out. We are working on a fix. If you need to update thumbor or graphicsmagick, we strongly recommend using PIL engine.
+
 ### [[Getting Started]]
 ### [[Who's using it]]
 
