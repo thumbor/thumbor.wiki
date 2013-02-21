@@ -2,7 +2,7 @@ thumbor uses image storages to perform less retrievals of images from the source
 
 ## Pre-Packaged Storages
 
-thumbor comes with **filesystem**, **redis** and **mongodb** storages. There's also a nostorage storage for debugging or benchmarking purposes.
+thumbor comes with **filesystem**, **redis** and **mongodb** storages. There's also a **nostorage** storage for debugging or benchmarking purposes.
 
 ### Filesystem Storage
 
