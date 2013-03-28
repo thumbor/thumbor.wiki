@@ -53,6 +53,7 @@ The safe url for the above URL would look like (check [[Security]] for more deta
 ## Thumbor Extensible Parts
 * [[Image Loader]] and [[Image Storage]]
 * [[Result Storage]]
+* [[Custom Error Handling]]
 * [[Libraries]]
 * [[Plugins]]
 
