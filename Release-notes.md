@@ -1,8 +1,12 @@
 ## Stable Release
 
-3.8.1 - [[http://pypi.python.org/pypi/thumbor/3.8.1]] - 27-Mar-2013
+3.9.0 - [[http://pypi.python.org/pypi/thumbor/3.9.0]] - 28-Mar-2013
 
 ## thumbor Releases
+
+### 3.9.0 - [[http://pypi.python.org/pypi/thumbor/3.9.0]] - 28-Mar-2013 - [diff](https://github.com/globocom/thumbor/compare/3.8.1...3.9.0)
+
+* Fixes [#165](https://github.com/globocom/thumbor/issues/165). Setting the `ALLOW_ANIMATED_GIFS` configuration to `False` will remove the experimental support for animated gifs.
 
 ### 3.8.1 - [[http://pypi.python.org/pypi/thumbor/3.8.1]] - 27-Mar-2013 - [diff](https://github.com/globocom/thumbor/compare/3.7.1...3.8.1)
 
