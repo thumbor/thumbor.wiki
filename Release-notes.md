@@ -12,6 +12,7 @@
 
 * Fixes [#175](https://github.com/globocom/thumbor/issues/175). Thumbor now support custom error handling. This can be very useful for users that have a centralized error application (like [sentry](https://github.com/getsentry/sentry)).
 * [Sentry's](https://github.com/getsentry/sentry) custom error handler comes built-in with thumbor.
+* Optimized fill filter, which is now implemented in C (by fabiomcosta).
 
 ### 3.7.1 - [[http://pypi.python.org/pypi/thumbor/3.7.1]] - 06-Feb-2013 - [diff](https://github.com/globocom/thumbor/compare/3.7.0...3.7.1)
 
