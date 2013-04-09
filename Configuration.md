@@ -161,6 +161,52 @@ This option indicates whether animated gifs should be supported.
 
 i.e.: `ALLOW_ANIMATED_GIFS = True`
 
+# Queueing - Redis
+
+### REDIS_QUEUE_SERVER_HOST
+
+Server host for the queued redis detector.
+
+i.e.: `REDIS_QUEUE_SERVER_HOST = 'localhost'`
+
+### REDIS_QUEUE_SERVER_PORT
+
+Server port for the queued redis detector.
+
+i.e.: `REDIS_QUEUE_SERVER_PORT = 6379`
+
+### REDIS_QUEUE_SERVER_DB
+
+Server database index for the queued redis detector
+
+i.e.: `REDIS_QUEUE_SERVER_DB = 0`
+
+### REDIS_QUEUE_SERVER_PASSWORD
+
+Server password for the queued redis detector
+
+i.e.: `REDIS_QUEUE_SERVER_PASSWORD = None`
+
+# Queueing - Amazon SQS
+
+### SQS_QUEUE_KEY_ID
+
+Amazon AWS key id.
+
+i.e.: `SQS_QUEUE_KEY_ID = None`
+
+### SQS_QUEUE_KEY_SECRET
+
+Amazon AWS key secret.
+
+i.e.: `SQS_QUEUE_KEY_SECRET = None`
+
+### SQS_QUEUE_REGION
+
+Amazon AWS SQS region.
+
+i.e.: `SQS_QUEUE_REGION = 'us-east-1'`
+
 # Security Section
 
 ### SECURITY_KEY
