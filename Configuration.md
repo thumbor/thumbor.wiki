@@ -255,6 +255,14 @@ This option specifies the password that thumbor should use to authenticate with 
 
 i.e.: my-redis-password
 
+# Memcached Storage Section
+
+### MEMCACHE_STORAGE_SERVERS
+
+List of Memcache storage server hosts.
+
+i.e.: `MEMCACHE_STORAGE_SERVERS = ['localhost:11211']`
+
 # Logging
 
 ###THUMBOR_LOG_FORMAT
