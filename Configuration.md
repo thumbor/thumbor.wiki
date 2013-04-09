@@ -155,6 +155,12 @@ The operations performed in the image are as follow (considering the value of th
 
 i.e.: RESPECT_ORIENTATION = False
 
+### ALLOW_ANIMATED_GIFS
+
+This option indicates whether animated gifs should be supported.
+
+i.e.: `ALLOW_ANIMATED_GIFS = True`
+
 # Security Section
 
 ### SECURITY_KEY
