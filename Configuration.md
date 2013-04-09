@@ -295,13 +295,6 @@ QUALITY = 80
 # the way images are to be loaded
 LOADER = 'thumbor.loaders.http_loader'
 
-# maximum size of the source image in Kbytes.
-# use 0 for no limit.
-# this is a very important measure to disencourage very
-# large source images.
-# THIS ONLY WORKS WITH http_loader.
-MAX_SOURCE_SIZE = 500
-
 # how to store the original images
 STORAGE = 'thumbor.storages.redis_storage'
 
