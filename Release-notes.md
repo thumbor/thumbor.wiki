@@ -1,8 +1,12 @@
 ## Stable Release
 
-3.9.1 - [[http://pypi.python.org/pypi/thumbor/3.9.1]] - 09-Apr-2013
+3.9.2 - [[http://pypi.python.org/pypi/thumbor/3.9.2]] - 09-Apr-2013
 
 ## thumbor Releases
+
+### 3.9.2 - [[http://pypi.python.org/pypi/thumbor/3.9.2]] - 09-Apr-2013 - [diff](https://github.com/globocom/thumbor/compare/3.9.1...3.9.2)
+
+* Logging format can now be configured using `THUMBOR_LOG_FORMAT` and `THUMBOR_LOG_DATE_FORMAT` configuration variables. These are just passed through to python's `format` and `datefmt` arguments of the `logging.basicConfig` method.
 
 ### 3.9.1 - [[http://pypi.python.org/pypi/thumbor/3.9.1]] - 09-Apr-2013 - [diff](https://github.com/globocom/thumbor/compare/3.9.0...3.9.1)
 
