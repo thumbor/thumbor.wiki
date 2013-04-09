@@ -269,6 +269,44 @@ This option specifies the date format to be used by logging messages sent from t
 
 i.e.: '%Y-%m-%d %H:%M:%S'
 
+# Upload
+
+### UPLOAD_MAX_SIZE
+
+Max size in Kb for images uploaded to thumbor.
+
+i.e.: `UPLOAD_MAX_SIZE = 0`
+
+### UPLOAD_ENABLED
+
+Indicates whether thumbor should enable File uploads.
+
+i.e.: `UPLOAD_ENABLED = False`
+
+### UPLOAD_PHOTO_STORAGE
+
+The type of storage to store uploaded images with.
+
+i.e.: `UPLOAD_PHOTO_STORAGE = 'thumbor.storages.file_storage'`
+
+### UPLOAD_DELETE_ALLOWED
+
+Indicates whether image deletion should be allowed.
+
+i.e.: `UPLOAD_DELETE_ALLOWED = False`
+
+### UPLOAD_PUT_ALLOWED
+
+Indicates whether image overwrite should be allowed.
+
+i.e.: `UPLOAD_PUT_ALLOWED = False`
+
+### UPLOAD_DEFAULT_FILENAME
+
+Default filename for image uploaded.
+
+i.e.: `UPLOAD_DEFAULT_FILENAME = 'image'`
+
 ## Example of Configuration File
 
 ```python
