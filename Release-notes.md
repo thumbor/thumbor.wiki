@@ -1,8 +1,12 @@
 ## Stable Release
 
-3.9.0 - [[http://pypi.python.org/pypi/thumbor/3.9.0]] - 28-Mar-2013
+3.9.1 - [[http://pypi.python.org/pypi/thumbor/3.9.1]] - 09-Apr-2013
 
 ## thumbor Releases
+
+### 3.9.1 - [[http://pypi.python.org/pypi/thumbor/3.9.1]] - 09-Apr-2013 - [diff](https://github.com/globocom/thumbor/compare/3.9.0...3.9.1)
+
+* Makes error handling a little safer.
 
 ### 3.9.0 - [[http://pypi.python.org/pypi/thumbor/3.9.0]] - 28-Mar-2013 - [diff](https://github.com/globocom/thumbor/compare/3.8.1...3.9.0)
 
