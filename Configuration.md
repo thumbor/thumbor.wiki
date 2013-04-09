@@ -263,6 +263,26 @@ List of Memcache storage server hosts.
 
 i.e.: `MEMCACHE_STORAGE_SERVERS = ['localhost:11211']`
 
+# Result Storage Section
+
+### RESULT_STORAGE_EXPIRATION_SECONDS
+
+Expiration in seconds of generated images in the result storage.
+
+i.e.: `RESULT_STORAGE_EXPIRATION_SECONDS = 0`
+
+### RESULT_STORAGE_FILE_STORAGE_ROOT_PATH
+
+Path where the Result storage will store generated images.
+
+i.e.: `RESULT_STORAGE_FILE_STORAGE_ROOT_PATH = '/tmp/thumbor/result_storage'`
+
+### RESULT_STORAGE_STORES_UNSAFE
+
+Indicates whether unsafe requests should also be stored in the Result Storage.
+
+i.e.: `RESULT_STORAGE_STORES_UNSAFE = False`
+
 # Logging
 
 ###THUMBOR_LOG_FORMAT
