@@ -239,6 +239,20 @@ This option specifies the password that thumbor should use to authenticate with 
 
 i.e.: my-redis-password
 
+# Logging
+
+###THUMBOR_LOG_FORMAT
+
+This option specifies the format to be used by logging messages sent from thumbor.
+
+i.e.: '%(asctime)s %(name)s:%(levelname)s %(message)s'
+
+###THUMBOR_LOG_DATE_FORMAT
+
+This option specifies the date format to be used by logging messages sent from thumbor.
+
+i.e.: '%Y-%m-%d %H:%M:%S'
+
 ## Example of Configuration File
 
 ```python
