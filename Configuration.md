@@ -343,6 +343,26 @@ This option specifies the date format to be used by logging messages sent from t
 
 i.e.: '%Y-%m-%d %H:%M:%S'
 
+# Error Handling
+
+### USE_CUSTOM_ERROR_HANDLING
+This configuration indicates whether thumbor should use a custom error handler.
+
+i.e.: `USE_CUSTOM_ERROR_HANDLING = False`
+
+### ERROR_HANDLER_MODULE
+Error reporting module. Needs to contain a class called ErrorHandler with a handle_error(context, handler, exception) method.
+
+i.e.: `ERROR_HANDLER_MODULE = 'thumbor.error_handlers.sentry'`
+
+# Error Handling - Sentry
+
+### SENTRY_DSN_URL
+
+Sentry thumbor project dsn. i.e.: http://5a63d58ae7b94f1dab3dee740b301d6a:73eea45d3e8649239a973087e8f21f98@localhost:9000/2
+
+i.e.: `SENTRY_DSN_URL = ''`
+
 # Upload
 
 ### UPLOAD_MAX_SIZE
