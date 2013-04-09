@@ -105,8 +105,16 @@ i.e.: ALLOWED_SOURCES=['http://s.glbimg.com']
 These define the box that the resulting image for thumbor must fit-in. This means that no image that thumbor generates will have a width larger than MAX_WIDTH or height larger than MAX_HEIGHT.
 
 i.e.:
-MAX_WIDTH = 1200
-MAX_HEIGHT = 800 
+    MAX_WIDTH = 1200
+    MAX_HEIGHT = 800 
+
+### MIN_WIDTH and MIN_HEIGHT
+
+These define the box that the resulting image for thumbor must fit-in. This means that no image that thumbor generates will have a width smaller than MIN_WIDTH or height smaller than MIN_HEIGHT.
+
+i.e.:
+    MIN_WIDTH = 1
+    MIN_HEIGHT = 1 
 
 ### QUALITY
 
