@@ -2,7 +2,7 @@ If you just want to give thumbor a try, it is pretty easy to get started. **It w
 
 Just install it with ``pip install thumbor`` and start the process with ``thumbor`` in a console.
 
-That's it you are ready to start messing with images. Choose some image online and try the following.
+That's it! You are ready to start messing with images. Choose some image online and try the following.
 
 This tutorial assumes the image you picked is ``http://www.waterfalls.hamilton.ca/images/Waterfall_Collage_home_sm1.jpg``. Replace it with whatever image you want accordingly.
 
