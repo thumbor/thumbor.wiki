@@ -1,8 +1,15 @@
 ## Stable Release
 
-3.9.2 - [[http://pypi.python.org/pypi/thumbor/3.9.2]] - 09-Apr-2013
+3.9.4 - [[http://pypi.python.org/pypi/thumbor/3.9.4]] - 17-Apr-2013
 
 ## thumbor Releases
+
+### 3.9.4 - [[http://pypi.python.org/pypi/thumbor/3.9.4]] - 17-Apr-2013 - [diff](https://github.com/globocom/thumbor/compare/3.9.2...3.9.4)
+
+* Upgraded Pillow dependency to 2.0.0;
+* Normalized the Max Age header for images with smart detection errors around all detectors. Also included the `IGNORE_SMART_ERRORS` setting that enables users to keep responding the image without smart cropping when smart detection throws exceptions. This setting is `False` by default and needs to be enabled explicitly (reverse compatibility);
+* Fixed an issue with sentry error handler;
+* **POSSIBLE BREAKING CHANGE**: We changed the way the http handler requests images. It now passes safer connection timeout, request timeout and follow redirects values to `libcurl`. You can change those values in your configuration file using the `HTTP_LOADER_CONNECT_TIMEOUT`, `HTTP_LOADER_REQUEST_TIMEOUT`, `HTTP_LOADER_FOLLOW_REDIRECTS` and `HTTP_LOADER_MAX_REDIRECTS` settings (more on those in the Configuration page). This change might break you if you have connect times greater than 5 seconds. This setting was previously configured to 20 seconds.
 
 ### 3.9.2 - [[http://pypi.python.org/pypi/thumbor/3.9.2]] - 09-Apr-2013 - [diff](https://github.com/globocom/thumbor/compare/3.9.1...3.9.2)
 
