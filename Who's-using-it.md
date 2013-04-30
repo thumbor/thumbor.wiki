@@ -26,7 +26,9 @@ detailed experience with setting up thumbor can be seen at [this blog post](http
 > 
 > No more going through old images and creating new thumbnails before we can roll out a new design!
 > 
-> Our initial Thumbor installation took less than an hour to set up, and we haven't had to spend much time thinking about it since then. | Zach Smith - VP of Engineering
+> Our initial Thumbor installation took less than an hour to set up, and we haven't had to spend much time thinking about it since then.
+> 
+> Zach Smith - VP of Engineering
 
 [[oony.png]]
 
