@@ -18,8 +18,11 @@ http://yipit.com/ - yipit now uses thumbor behind the CloudFront
 detailed experience with setting up thumbor can be seen at [this blog post](http://tech.yipit.com/2013/01/03/how-yipit-scales-thumbnailing-with-thumbor-and-cloudfront/).
 
 > Thumbor allows Yipit to iterate quickly on new designs without having to worry about introducing new image sizes.
+> 
 > On demand image generation was just too slow when integrated into our application servers, but Thumbor makes it possible.
+> 
 > No more going through old images and creating new thumbnails before we can roll out a new design!
+> 
 > Our initial Thumbor installation took less than an hour to set up, and we haven't had to spend much time thinking about it since then. | Zach Smith - VP of Engineering
 
 [[oony.png]]
