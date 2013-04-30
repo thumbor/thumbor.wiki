@@ -14,13 +14,18 @@ http://yipit.com/ - yipit now uses thumbor behind the CloudFront
 [CDN](http://en.wikipedia.org/wiki/Content_delivery_network) at Amazon. Their
 detailed experience with setting up thumbor can be seen at [this blog post](http://tech.yipit.com/2013/01/03/how-yipit-scales-thumbnailing-with-thumbor-and-cloudfront/).
 
-> Thumbor allows Yipit to iterate quickly on new designs without having to worry about introducing new image sizes. On demand image generation was just too slow when integrated into our application servers, but Thumbor makes it possible. No more going through old images and creating new thumbnails before we can roll out a new design!  Our initial Thumbor installation took less than an hour to set up, and we haven't had to spend much time thinking about it since then. | Zach Smith - VP of Engineering
+> Thumbor allows Yipit to iterate quickly on new designs without having to worry about introducing new image sizes.
+> On demand image generation was just too slow when integrated into our application servers, but Thumbor makes it possible.
+> No more going through old images and creating new thumbnails before we can roll out a new design!
+> Our initial Thumbor installation took less than an hour to set up, and we haven't had to spend much time thinking about it since then. | Zach Smith - VP of Engineering
 
 [[oony.png]]
 
 http://oony.com is using thumbor to serve thumbnail images behing Amazon's Cloudfront CDN.
 
-> We've previously adapted the size of the thumbnails to what was required by our design team, forcing us to have many different versions of the images we have on our site. With Thumbor we don't have to worry about this anymore, and we can quickly iterate and make changes to our layouts serving the optimal image format each time. Thumbor is awesome!
+> We've previously adapted the size of the thumbnails to what was required by our design team, forcing us to have many different versions of the images we have on our site.
+> With Thumbor we don't have to worry about this anymore, and we can quickly iterate and make changes to our layouts serving the optimal image format each time.
+> Thumbor is awesome!
 
 ## How to add my site or product here
 
