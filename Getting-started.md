@@ -4,6 +4,8 @@ Just install it with ``pip install thumbor`` and start the process with ``thumbo
 
 That's it! You are ready to start messing with images. Choose some image online and try the following.
 
+If you can't install thumbor locally, but can use virtualbox, take a look at this repository: https://github.com/torchbox/vagrant-thumbor-base.
+
 This tutorial assumes the image you picked is ``http://www.waterfalls.hamilton.ca/images/Waterfall_Collage_home_sm1.jpg``. Replace it with whatever image you want accordingly.
 
 ## Changing it's size
