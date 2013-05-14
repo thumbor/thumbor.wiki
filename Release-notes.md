@@ -1,8 +1,16 @@
 ## Stable Release
 
-3.9.4 - [[http://pypi.python.org/pypi/thumbor/3.9.4]] - 17-Apr-2013
+3.10.0 - [[http://pypi.python.org/pypi/thumbor/3.10.0]] - 14-May-2013
 
 ## thumbor Releases
+
+### 3.10.0 - [[http://pypi.python.org/pypi/thumbor/3.10.0]] - 14-May-2013 - [diff](https://github.com/globocom/thumbor/compare/3.9.4...3.10.0)
+
+* Fixes [#184](https://github.com/globocom/thumbor/issues/184). Thumbor now reports expected errors as warning, instead of errors. This should allow users to use a logger level of ERROR to reduce the amount of I/O thumbor does for logging.
+* Fixes [#183](https://github.com/globocom/thumbor/issues/183).
+* Fixes [#182](https://github.com/globocom/thumbor/issues/182). There's two new configuration keys: `HTTP_LOADER_DEFAULT_USER_AGENT` and `HTTP_LOADER_FORWARD_USER_AGENT`. These are meant to allow scenarios where the remote image server won't allow thumbor's user agent.
+* Fixes [#180](https://github.com/globocom/thumbor/issues/180). Thumbor now features a grayscale filter. More information can be found in the [[Filters]] page.
+* Code reformatting to conform to PEP-8.
 
 ### 3.9.4 - [[http://pypi.python.org/pypi/thumbor/3.9.4]] - 17-Apr-2013 - [diff](https://github.com/globocom/thumbor/compare/3.9.2...3.9.4)
 
