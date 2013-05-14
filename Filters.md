@@ -8,14 +8,15 @@ Thumbor's extensible nature allows you to write your own filters, but it comes w
 
 * [[Brightness]]
 * [[Contrast]]
+* [[Equalize]]
+* [[Filling]]
+* [[Frame]]
+* [[Grayscale]]
 * [[Noise]]
 * [[Quality]]
+* [[Red-Eye]]
 * [[RGB]]
 * [[Round Corners]]
-* [[Watermark]]
 * [[Sharpen]]
-* [[Filling]]
-
-## Writing a Custom Filter
-
-TBW.
+* [[Strip ICC]]
+* [[Watermark]]
