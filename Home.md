@@ -1,5 +1,7 @@
 # Thumbor Imaging Service
 
+[<img src="https://secure.travis-ci.org/globocom/thumbor.png?branch=master">](http://travis-ci.org/globocom/thumbor) [![PyPi version](https://pypip.in/v/thumbor/badge.png)](https://crate.io/packages/thumbor/) [![PyPi downloads](https://pypip.in/d/thumbor/badge.png)](https://crate.io/packages/thumbor/)
+
 Thumbor is a smart imaging service. It enables on-demand crop, resizing and flipping of images.
 
 It also features a VERY smart detection of important points in the image for better cropping and resizing, using state-of-the-art face and feature detection algorithms (more on that in [[Detection Algorithms]]).
