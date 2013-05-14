@@ -231,6 +231,14 @@ This option specifies that the format prior to [[3.0.0-release-changes]] should 
 
 In case you are using thumbor's built-in file loader, this is the option that allows you to specify where to find the images.
 
+### HTTP_LOADER_DEFAULT_USER_AGENT
+
+This option allows users to specify the default user-agent that thumbor will send when requesting images with the HTTP Loader. Defaults to 'Thumbor/<version>' (like Thumbor/3.10.0).
+
+### HTTP_LOADER_FORWARD_USER_AGENT
+
+This option tells thumbor to forward the request user agent when requesting images using the HTTP Loader. Defaults to False.
+
 # Storage Options Section
 
 ### STORAGE_EXPIRATION_SECONDS
