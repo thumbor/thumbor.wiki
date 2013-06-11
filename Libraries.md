@@ -18,7 +18,7 @@ Even though the process of generating safe image URLs is explained in the [[Secu
 
 ### PHP
 
-No library yet, but if you need to encrypt URLs using thumbor, just use the code below as a reference. Please be advised that unlike other libraries, you have to provide the proper $path to your code. Guidance on how to build paths can be found in the test cases below (in the _Implementing a Library_ section).
+* [Phumbor](https://github.com/99designs/phumbor) - A minimal PHP client for generating Thumbor URLs.
 
 ***New url encryption***
 
