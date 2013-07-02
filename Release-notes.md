@@ -8,6 +8,9 @@
 
 * Added filter format. Now users can specify the output format using filters:format(webp) or filters:format(jpeg) and as follows. More information in the [[Filters]] page.
 * Partial webp support. Now webp images can be read as the source image and be used as the output image. Partial here means that the version we are using of pillow does not yet support ICC Profiles in WebP images. Only Chrome Canary does support ICC profiles right now, so this is not a real issue.
+* Improved openCV engine image resampling.
+* Proper integration with Pillow version 2.0.0.
+* Fixed HMAC signing if the key has unicode characters.
 
 ### 3.10.0 - [[http://pypi.python.org/pypi/thumbor/3.10.0]] - 14-May-2013 - [diff](https://github.com/globocom/thumbor/compare/3.9.4...3.10.0)
 
