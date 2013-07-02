@@ -10,6 +10,7 @@ Thumbor's extensible nature allows you to write your own filters, but it comes w
 * [[Contrast]]
 * [[Equalize]]
 * [[Filling]]
+* [[Format]]
 * [[Frame]]
 * [[Grayscale]]
 * [[Noise]]
