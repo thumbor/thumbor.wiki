@@ -1,8 +1,13 @@
 ## Stable Release
 
-3.11.1 - [[http://pypi.python.org/pypi/thumbor/3.11.1]] - 05-Jul-2013
+3.12.0 - [[http://pypi.python.org/pypi/thumbor/3.12.0]] - 05-Jul-2013
 
 ## thumbor Releases
+
+### 3.12.0 - [[http://pypi.python.org/pypi/thumbor/3.12.0]] - 05-Jul-2013 - [diff](https://github.com/globocom/thumbor/compare/3.11.1...3.12.0)
+
+* Fixed an issue with animated gifs (sigh);
+* Support for the new release of Pillow (2.1.0) and works with Pillow master branch for now.
 
 ### 3.11.1 - [[http://pypi.python.org/pypi/thumbor/3.11.1]] - 05-Jul-2013 - [diff](https://github.com/globocom/thumbor/compare/3.11.0...3.11.1)
 
