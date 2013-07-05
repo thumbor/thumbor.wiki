@@ -7,6 +7,7 @@
 ### 3.12.0 - [[http://pypi.python.org/pypi/thumbor/3.12.0]] - 05-Jul-2013 - [diff](https://github.com/globocom/thumbor/compare/3.11.1...3.12.0)
 
 * Fixed an issue with animated gifs (sigh);
+* Add detection support for WEBP format. Merge pull request [#194](https://github.com/globocom/thumbor/pull/194) from dhardy92:feature_Add_WEBP_Detection;
 * Support for the new release of Pillow (2.1.0) and works with Pillow master branch for now.
 
 ### 3.11.1 - [[http://pypi.python.org/pypi/thumbor/3.11.1]] - 05-Jul-2013 - [diff](https://github.com/globocom/thumbor/compare/3.11.0...3.11.1)
