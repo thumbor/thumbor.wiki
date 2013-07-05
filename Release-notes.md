@@ -1,12 +1,18 @@
 ## Stable Release
 
-3.11.0 - [[http://pypi.python.org/pypi/thumbor/3.11.0]] - 02-Jul-2013
+3.11.1 - [[http://pypi.python.org/pypi/thumbor/3.11.1]] - 05-Jul-2013
 
 ## thumbor Releases
 
+### 3.11.1 - [[http://pypi.python.org/pypi/thumbor/3.11.1]] - 05-Jul-2013 - [diff](https://github.com/globocom/thumbor/compare/3.11.0...3.11.1)
+
+* Finished webp support;
+* Fixed a bug with webp support that would pass 'None' as format if no format specified;
+* Added a configuration `PRESERVE_EXIF_INFO` that when set to True will keep the exif metadata in images intact (including webp resulting images).
+
 ### 3.11.0 - [[http://pypi.python.org/pypi/thumbor/3.11.0]] - 02-Jul-2013 - [diff](https://github.com/globocom/thumbor/compare/3.10.0...3.11.0)
 
-* Added filter format. Now users can specify the output format using filters:format(webp) or filters:format(jpeg) and as follows. More information in the [[Filters]] page.
+* Added 'format' filter. Now users can specify the output format using filters:format(webp) or filters:format(jpeg) and as follows. More information in the [[Filters]] page.
 * Partial webp support. Now webp images can be read as the source image and be used as the output image. Partial here means that the version we are using of pillow does not yet support ICC Profiles in WebP images. Only Chrome Canary does support ICC profiles right now, so this is not a real issue.
 * Improved openCV engine image resampling.
 * Proper integration with Pillow version 2.0.0.
