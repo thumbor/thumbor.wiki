@@ -1,8 +1,12 @@
 ## Stable Release
 
-3.12.0 - [[http://pypi.python.org/pypi/thumbor/3.12.0]] - 05-Jul-2013
+3.12.1 - [[http://pypi.python.org/pypi/thumbor/3.12.1]] - 18-Jul-2013
 
 ## thumbor Releases
+
+### 3.12.1 - [[http://pypi.python.org/pypi/thumbor/3.12.1]] - 18-Jul-2013 - [diff](https://github.com/globocom/thumbor/compare/3.12.0...3.12.1)
+
+* Fixed leak of Redis connections when using queued detectors.
 
 ### 3.12.0 - [[http://pypi.python.org/pypi/thumbor/3.12.0]] - 05-Jul-2013 - [diff](https://github.com/globocom/thumbor/compare/3.11.1...3.12.0)
 
