@@ -1,8 +1,12 @@
 ## Stable Release
 
-3.12.1 - [[http://pypi.python.org/pypi/thumbor/3.12.1]] - 18-Jul-2013
+3.12.2 - [[http://pypi.python.org/pypi/thumbor/3.12.2]] - 12-Ago-2013
 
 ## thumbor Releases
+
+### 3.12.2 - [[http://pypi.python.org/pypi/thumbor/3.12.2]] - 12-Ago-2013 - [diff](https://github.com/globocom/thumbor/compare/3.12.1...3.12.2)
+
+* Added some extra logging to the finish request stage of the image handling.
 
 ### 3.12.1 - [[http://pypi.python.org/pypi/thumbor/3.12.1]] - 18-Jul-2013 - [diff](https://github.com/globocom/thumbor/compare/3.12.0...3.12.1)
 
