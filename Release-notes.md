@@ -1,14 +1,14 @@
 ## Stable Release
 
-3.13.0 - [[http://pypi.python.org/pypi/thumbor/3.13.0]] - 28-Ago-2013
+3.13.0 - [[http://pypi.python.org/pypi/thumbor/3.13.0]] - 28-Aug-2013
 
 ## thumbor Releases
 
-### 3.13.0 - [[http://pypi.python.org/pypi/thumbor/3.13.0]] - 28-Ago-2013 - [diff](https://github.com/globocom/thumbor/compare/3.12.2...3.13.0)
+### 3.13.0 - [[http://pypi.python.org/pypi/thumbor/3.13.0]] - 28-Aug-2013 - [diff](https://github.com/globocom/thumbor/compare/3.12.2...3.13.0)
 
 * Fixes [#204](https://github.com/globocom/thumbor/issues/204). Thumbor now allows users to specify that WebP should be automatically used whenever the request has the proper Accept header (image/webp).
 
-### 3.12.2 - [[http://pypi.python.org/pypi/thumbor/3.12.2]] - 12-Ago-2013 - [diff](https://github.com/globocom/thumbor/compare/3.12.1...3.12.2)
+### 3.12.2 - [[http://pypi.python.org/pypi/thumbor/3.12.2]] - 12-Aug-2013 - [diff](https://github.com/globocom/thumbor/compare/3.12.1...3.12.2)
 
 * Added some extra logging to the finish request stage of the image handling.
 
