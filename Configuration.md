@@ -161,6 +161,12 @@ This option indicates whether animated gifs should be supported.
 
 i.e.: `ALLOW_ANIMATED_GIFS = True`
 
+### AUTO_WEBP
+
+This option indicates whether thumbor should send WebP images automatically if the request comes with an "Accept" header that specifies that the browser supports "image/webp".
+
+i.e.: `AUTO_WEBP = True`
+
 # Queueing - Redis
 
 ### REDIS_QUEUE_SERVER_HOST
