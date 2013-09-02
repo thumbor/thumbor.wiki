@@ -4,6 +4,19 @@
 
 ## thumbor Releases
 
+### 3.13.3 - [[http://pypi.python.org/pypi/thumbor/3.13.3]] - 31-Aug-2013 - [diff](https://github.com/globocom/thumbor/compare/3.13.2...3.13.3)
+
+* Merged [#202](https://github.com/globocom/thumbor/pull/202). Proxy support added to default HTTP Loader.
+
+### 3.13.2 - [[http://pypi.python.org/pypi/thumbor/3.13.2]] - 31-Aug-2013 - [diff](https://github.com/globocom/thumbor/compare/3.13.1...3.13.2)
+
+* Merged [#202](https://github.com/globocom/thumbor/pull/202). Proxy support added to default HTTP Loader.
+
+
+### 3.13.1 - [[http://pypi.python.org/pypi/thumbor/3.13.1]] - 31-Aug-2013 - [diff](https://github.com/globocom/thumbor/compare/3.13.0...3.13.1)
+
+* Merged [#197](https://github.com/globocom/thumbor/pull/197). Healthcheck now replied to HEAD requests.
+
 ### 3.13.0 - [[http://pypi.python.org/pypi/thumbor/3.13.0]] - 28-Aug-2013 - [diff](https://github.com/globocom/thumbor/compare/3.12.2...3.13.0)
 
 * Fixes [#204](https://github.com/globocom/thumbor/issues/204). Thumbor now allows users to specify that WebP should be automatically used whenever the request has the proper Accept header (image/webp).
