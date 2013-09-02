@@ -1,12 +1,16 @@
 ## Stable Release
 
-3.13.0 - [[http://pypi.python.org/pypi/thumbor/3.13.0]] - 28-Aug-2013
+3.14.1 - [[http://pypi.python.org/pypi/thumbor/3.14.1]] - 02-Sep-2013
 
 ## thumbor Releases
 
+### 3.14.1 - [[http://pypi.python.org/pypi/thumbor/3.14.1]] - 02-Sep-2013 - [diff](https://github.com/globocom/thumbor/compare/3.13.3...3.14.1)
+
+* A new filter has been introduced: max_bytes. This filter allows users to specify the maximum number of bytes for the image. Thumbor will vary the quality of the image for JPEG and WebP images (png and gif images do not get affected by this filter).
+
 ### 3.13.3 - [[http://pypi.python.org/pypi/thumbor/3.13.3]] - 31-Aug-2013 - [diff](https://github.com/globocom/thumbor/compare/3.13.2...3.13.3)
 
-* Merged [#202](https://github.com/globocom/thumbor/pull/202). Proxy support added to default HTTP Loader.
+* Fixed [#193](https://github.com/globocom/thumbor/issues/193). File storage now uses atomic storage of files, thus avoiding corruption of stored images.
 
 ### 3.13.2 - [[http://pypi.python.org/pypi/thumbor/3.13.2]] - 31-Aug-2013 - [diff](https://github.com/globocom/thumbor/compare/3.13.1...3.13.2)
 
