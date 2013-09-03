@@ -14,4 +14,4 @@ http://thumbor-server/filters:max_bytes(40000)/some/image.jpg
 
 [[tom_before_brightness.jpg|frame|alt=Picture before the max_bytes filter]]
 
-[[tom_after_quality.jpg|frame|alt=Picture after 10000 max_bytes]]
+[[tom_after_max_bytes.jpg|frame|alt=Picture after 10000 max_bytes]]
