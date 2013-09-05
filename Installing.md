@@ -18,6 +18,10 @@ If you are using ubuntu 12.10 (quantal), it would be:
     deb http://ppa.launchpad.net/thumbor/ppa/ubuntu quantal main 
     deb-src http://ppa.launchpad.net/thumbor/ppa/ubuntu quantal main 
 
+Or you can add the repository to you sources list via the command line:
+
+    sudo add-apt-repository ppa:thumbor/ppa
+
 After that just update your sources:
 
     sudo aptitude update
