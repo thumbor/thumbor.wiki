@@ -8,7 +8,6 @@ Even though the process of generating safe image URLs is explained in the [[Secu
 
 ### Node.js
 * [ThumborJS](https://github.com/rafaelcaricio/ThumborJS) - Javascript's extension to thumbor. These are used to generate safe urls, encrypted urls among others.
-* [node-thumbor](https://github.com/fabiomcosta/node-thumbor) - Node.js module to easily generate thumbor encrypted urls. (not yet functional)
 
 ### Ruby
 * [ruby-thumbor](https://rubygems.org/gems/ruby-thumbor) - Ruby's gem to interact with thumbor server.
