@@ -1,8 +1,12 @@
 ## Stable Release
 
-3.14.1 - [[http://pypi.python.org/pypi/thumbor/3.14.1]] - 02-Sep-2013
+3.14.4 - [[http://pypi.python.org/pypi/thumbor/3.14.4]] - 24-Sep-2013
 
 ## thumbor Releases
+
+### 3.14.4 - [[http://pypi.python.org/pypi/thumbor/3.14.4]] - 24-Sep-2013 - [diff](https://github.com/globocom/thumbor/compare/3.14.1...3.14.4)
+
+* Thumbor now includes a "Vary": "Accept" header to help cache servers to better understand that the image URL can vary by accept header.
 
 ### 3.14.1 - [[http://pypi.python.org/pypi/thumbor/3.14.1]] - 02-Sep-2013 - [diff](https://github.com/globocom/thumbor/compare/3.13.3...3.14.1)
 
