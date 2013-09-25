@@ -1,8 +1,12 @@
 ## Stable Release
 
-3.14.4 - [[http://pypi.python.org/pypi/thumbor/3.14.4]] - 24-Sep-2013
+3.14.5 - [[http://pypi.python.org/pypi/thumbor/3.14.5]] - 25-Sep-2013
 
 ## thumbor Releases
+
+### 3.14.5 - [[http://pypi.python.org/pypi/thumbor/3.14.5]] - 25-Sep-2013 - [diff](https://github.com/globocom/thumbor/compare/3.14.4...3.14.5)
+
+* Not doing vary header or converting to WebP when image is an animated gif or already a WebP.
 
 ### 3.14.4 - [[http://pypi.python.org/pypi/thumbor/3.14.4]] - 24-Sep-2013 - [diff](https://github.com/globocom/thumbor/compare/3.14.1...3.14.4)
 
