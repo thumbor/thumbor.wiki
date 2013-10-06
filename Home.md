@@ -20,7 +20,7 @@ The safe url for the above URL would look like (check [[Security]] for more deta
 
 > The graphicsmagick engine has an issue with GIF images right now. Most GIF images will error out. We are working on a fix. If you need to update thumbor or graphicsmagick, we strongly recommend using PIL engine.
 
-### [Want to know how much thumbor would save from your website?](http://thumborize.me)
+### [Want to know how many kb thumbor would save for your website?](http://thumborize.me)
 ### [[Getting Started]]
 ### [[Who's using it]]
 
