@@ -34,3 +34,24 @@ Using it is simple, just change your configuration in thumbor.conf:
     MONGO_LOADER_SERVER_DB = 'thumbor'
     MONGO_LOADER_SERVER_COLLECTION = 'images'
     MONGO_LOADER_DOC_FIELD = 'content'
+
+### [thumbor_rackspace](https://github.com/CodingNinja/thumbor_rackspace) (by [David Mann](https://github.com/CodingNinja))
+
+This plugin allows users to store objects in the Rackspace cloud for result storage.
+
+* *URL:* https://github.com/CodingNinja/thumbor_rackspace
+* *Installing:* ``pip install thumbor_rackspace``
+
+Using it is simple, just change your configuration in thumbor.conf:
+
+    # Use rackspace for result storage. 
+    # For more info on result storage: https://github.com/globocom/thumbor/wiki/Result-storage
+    RESULT_STORAGE = 'thumbor_rackspace.result_storages.cloudfile_storage'
+
+    # Pyrax Rackspace configuration file location
+    RACKSPACE_PYRAX_CFG = /var/thumbor/.pyrax.cfg
+
+    # Result Storage options
+    RACKSPACE_RESULT_STORAGE_EXPIRES = True # Set TTL on cloudfile objects
+    RACKSPACE_RESULT_STORAGES_CONTAINER = "cloudfile-container-name"
+    RACKSPACE_RESULT_STORAGES_CONTAINER_ROOT = "/"
