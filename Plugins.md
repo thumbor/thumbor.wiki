@@ -43,7 +43,14 @@ This module provide support for Riak as a large auto replicant key/value backend
 
 * *URL:* https://github.com/dhardy92/thumbor_riak
 * *Installing:* ``pip install thumbor_riak`` (require thumbor)
-* *Usage:* Just change your ``STORAGE`` configuration in thumbor.conf to ``thumbor_riak.storage``.
+
+Using it is simple, just change your configuration in thumbor.conf:
+
+    # Use riak for storage.
+    STORAGE = 'thumbor_riak.storage'
+
+    # Put the url for your riak install here
+    RIAK_STORAGE_BASEURL = "http://my-riak-install-base-url"
 
 ### [thumbor_rackspace](https://github.com/CodingNinja/thumbor_rackspace) (by [David Mann](https://github.com/CodingNinja))
 
