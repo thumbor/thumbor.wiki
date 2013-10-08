@@ -14,7 +14,21 @@ This module provide support for Hadoop Hbase as large auto replicant key/value b
 
 * *URL:* https://github.com/dhardy92/thumbor_hbase
 * *Installing:* ``pip install thumbor_hbase``
-* *Usage:* Just change your ``STORAGE`` configuration in thumbor.conf to ``thumbor_hbase.storage``.
+
+Using it is simple, just change your configuration in thumbor.conf:
+
+    HBASE_STORAGE_SERVER_HOST = "localhost"
+    HBASE_STORAGE_SERVER_PORT = 9000
+    HBASE_STORAGE_TABLE = "storage-table"
+    HBASE_STORAGE_FAMILY = "storage-family"
+
+If you want to use thumbor_hbase for loading original images, change your thumbor.conf to read:
+
+    LOADER = "thumbor_hbase.loader"
+    
+If you want to use thumbor_hbase for storage of original images, change your thumbor.conf to read:
+
+    STORAGE = "thumbor_hbase.storage"
 
 ### [thumbor_mongodb](https://github.com/dhardy92/thumbor_mongodb) (by [Damien Hardy](https://github.com/dhardy92))
 
