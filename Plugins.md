@@ -35,6 +35,16 @@ Using it is simple, just change your configuration in thumbor.conf:
     MONGO_LOADER_SERVER_COLLECTION = 'images'
     MONGO_LOADER_DOC_FIELD = 'content'
 
+### [thumbor_riak](https://github.com/dhardy92/thumbor_riak) (by [Damien Hardy](https://github.com/dhardy92))
+
+[Riak](http://basho.com/riak/) is a distributed document oriented database implementing the consistent hashing algorythm from the Dynanmo publication by Amazon.
+
+This module provide support for Riak as a large auto replicant key/value backend storage for images in Thumbor.
+
+* *URL:* https://github.com/dhardy92/thumbor_riak
+* *Installing:* ``pip install thumbor_riak`` (require thumbor)
+* *Usage:* Just change your ``STORAGE`` configuration in thumbor.conf to ``thumbor_riak.storage``.
+
 ### [thumbor_rackspace](https://github.com/CodingNinja/thumbor_rackspace) (by [David Mann](https://github.com/CodingNinja))
 
 This plugin allows users to store objects in the Rackspace cloud for result storage.
