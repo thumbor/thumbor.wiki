@@ -4,7 +4,7 @@ thumbor comes pre-packaged with two focal-point detection algorithms: facial and
 
 ## Facial Detection
 
-For instruction on how to get facial detection coordinates see [Metadata Endpoint usage](https://github.com/globocom/thumbor/wiki/Usage#metadata-endpoint)
+For instructions on how to get facial detection coordinates see [Metadata Endpoint usage](https://github.com/globocom/thumbor/wiki/Usage#metadata-endpoint)
 
 thumbor uses OpenCV ([[http://opencv.willowgarage.com/]]) to detect faces. OpenCV returns the rectangle coordinates for the faces it identifies. Thumbor supports changing the file that OpenCV uses for identifying faces. We can see the algorithm in action below:
 
