@@ -64,3 +64,4 @@ The safe url for the above URL would look like (check [[Security]] for more deta
 * [[Release Notes]]
 * [[Licensing]]
 * [[Hacking on thumbor]] - If you want to extend thumbor go here!
+* [[The Team]]
