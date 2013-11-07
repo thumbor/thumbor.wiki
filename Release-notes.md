@@ -1,8 +1,16 @@
 ## Stable Release
 
-3.14.5 - [[http://pypi.python.org/pypi/thumbor/3.14.5]] - 25-Sep-2013
+3.14.7 - [[http://pypi.python.org/pypi/thumbor/3.14.7]] - 25-Sep-2013
 
 ## thumbor Releases
+
+### 3.14.7 - [[http://pypi.python.org/pypi/thumbor/3.14.7]] - 30-Oct-2013 - [diff](https://github.com/globocom/thumbor/compare/3.14.6...3.14.7)
+
+* Bumping tornado version to allow last update.
+
+### 3.14.6 - [[http://pypi.python.org/pypi/thumbor/3.14.6]] - 07-Oct-2013 - [diff](https://github.com/globocom/thumbor/compare/3.14.5...3.14.6)
+
+* Result storage disallows requesting files outside the root path.
 
 ### 3.14.5 - [[http://pypi.python.org/pypi/thumbor/3.14.5]] - 25-Sep-2013 - [diff](https://github.com/globocom/thumbor/compare/3.14.4...3.14.5)
 
