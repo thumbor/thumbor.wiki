@@ -8,7 +8,7 @@ If you can't install thumbor locally, but can use virtualbox, take a look at thi
 
 This tutorial assumes the image you picked is ``http://www.waterfalls.hamilton.ca/images/Waterfall_Collage_home_sm1.jpg``. Replace it with whatever image you want accordingly.
 
-## Changing it's size
+## Changing its size
 
 Go to your browser and enter in the url: ``http://localhost:8888/unsafe/300x200/http://www.waterfalls.hamilton.ca/images/Waterfall_Collage_home_sm1.jpg``.
 
