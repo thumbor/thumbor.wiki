@@ -63,3 +63,11 @@ cd thumbor
 
 python setup.py install
 ```
+
+## Alternative installation
+Works on Ubuntu 12.04 x32, except webp detection with opencv doesn't seem to work :(
+
+```bash
+apt-get install ffmpeg libjpeg-dev libpng-dev libtiff-dev libjasper-dev libgtk2.0-dev python-numpy python-pycurl webp python-opencv
+pip install thumbor
+```
