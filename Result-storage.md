@@ -12,8 +12,8 @@ thumbor comes pre-packaged with a filesystem result storage.
 
 The file system result storage, as the name implies, stores images in the filesystem.
 
-Images are stored in whatever path is specified in the _**RESULT_STORAGE_FILE_STORAGE_ROOT_PATH**_, and consequently retrieved from the same path.
+Images are stored in whatever path is specified in the ````RESULT_STORAGE_FILE_STORAGE_ROOT_PATH````, and consequently retrieved from the same path.
 
-By default, the file system result storage keeps images forever. You are allowed to specify an expiration, though, using the _**RESULT_STORAGE_EXPIRATION_SECONDS**_ configuration. Again, as the name implies, it specifies the number of seconds with which files expire.
+By default, the file system result storage keeps images forever. You are allowed to specify an expiration, though, using the ````RESULT_STORAGE_EXPIRATION_SECONDS```` configuration. Again, as the name implies, it specifies the number of seconds with which files expire.
 
-To use it you should set the _**RESULT_STORAGE**_ configuration to _**'thumbor.result_storages.file_storage'**_.
+To use it you should set the ````RESULT_STORAGE```` configuration to ````'thumbor.result_storages.file_storage'````.
