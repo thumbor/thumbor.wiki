@@ -106,6 +106,10 @@ If you need to scale thumbor server, read more about it in Heroku's documentatio
 
 The sample implementation for the above links can be found at https://github.com/heynemann/thumbor-heroku and is open-source and MIT Licensed.
 
+### Another Thumbor/Heroku configuration
+
+[This blog post](http://hyperthese.net/post/thumbor-and-heroku/) and the attached repositories ([Jetpack](https://github.com/ActivKonnect/jetpack) and [thumbor-heroku](https://github.com/ActivKonnect/thumbor-heroku)) explain a more advanced Heroku deployment, that support the `smart` URL feature.
+
 ## Thumbor behind CloudFront
 
 The awesome people at [yipit](http://yipit.com) are using thumbor behind the CloudFront
