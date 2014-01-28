@@ -63,8 +63,8 @@ You must specify the `MIXED_STORAGE_FILE_STORAGE`, `MIXED_STORAGE_CRYPTO_STORAGE
 
 ```python
 MIXED_STORAGE_FILE_STORAGE = 'thumbor.storages.file_storage'
-MIXED_STORAGES_CRYPTO_STORAGE = 'thumbor.storages.redis_storage'
-MIXED_STORAGES_DETECTOR_STORAGE = 'thumbor.storages.redis_storage'
+MIXED_STORAGE_CRYPTO_STORAGE = 'thumbor.storages.redis_storage'
+MIXED_STORAGE_DETECTOR_STORAGE = 'thumbor.storages.redis_storage'
 
 FILE_STORAGE_ROOT_PATH = '/tmp/mypath'
 
