@@ -77,12 +77,27 @@ The whole script to deploy and start an instance :
     mkdir heroku
     cd heroku/
     echo "thumbor>=2.7.0" >> requirements.txt # let heroku deploy and compile prerequisite package via PIP
-    echo "web: thumbor -p $$PORT" >> Procfile # listening port is automatically affected at deployment (we use here the default config)
+    echo "web: thumbor -p $PORT" >> Procfile # listening port is automatically affected at deployment (we use here the default config)
     git init
     git add .
     git commit -m "init"
     heroku create --stack cedar
     git push heroku master
+
+Basically, adding thumbor in requirements.txt will install everything
+you need on Heroku, and you just need to run thumbor -p $PORT to run
+thumbor on Heroku. In order to run process on Heroku, you need to
+write down the command in Procfile.
+Procfile looks like following (make sure there are no "" inside both files):
+
+    $ cat Procfile
+    web: thumbor -p $PORT
+
+Your heroku folder (or whatever you named, I named it thumbor) should
+look like following (only contains two files):
+
+    ~/thumbor(master)$ ls
+    Procfile        requirements.txt
 
 - Start the instance (Remember: 1 heroku web instance is free of charges, so don't try with more yet):
 
