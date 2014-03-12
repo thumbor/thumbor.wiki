@@ -1,4 +1,4 @@
-[<img src="logo-thumbor.png">](http://github.com/thumbor/thumbor)
+[[logo-thumbor.png|frame|alt=Thumbor]]
 
 [<img src="https://secure.travis-ci.org/thumbor/thumbor.png?branch=master">](http://travis-ci.org/thumbor/thumbor) [![PyPi version](https://pypip.in/v/thumbor/badge.png)](https://crate.io/packages/thumbor/) [![PyPi downloads](https://pypip.in/d/thumbor/badge.png)](https://crate.io/packages/thumbor/)
 
