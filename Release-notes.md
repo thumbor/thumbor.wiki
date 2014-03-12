@@ -1,8 +1,48 @@
 ## Stable Release
 
-3.14.7 - [[http://pypi.python.org/pypi/thumbor/3.14.7]] - 25-Sep-2013
+4.0.0 - [[http://pypi.python.org/pypi/thumbor/4.0.0]] - 12-Mar-2014
 
 ## thumbor Releases
+
+### 4.0.0 - [[http://pypi.python.org/pypi/thumbor/4.0.0]] - 12-Mar-2014 - [diff](https://github.com/globocom/thumbor/compare/3.14.7...4.0.0)
+
+#### WARNING
+
+> This version contains breaking changes. Both GraphicsMagick and OpenCV engines were removed from the built-in imaging engines and can be found in the [thumbor organization](http://github.com/thumbor) now. For more information on using each of them check the respective project documentation.
+
+#### BREAKING Chances
+
+* Removed thumbor.engines.opencv in favor of the new [opencv-engine](https://github.com/thumbor/opencv-engine) project. That's where we'll maintain the OpenCV engine.
+* Removed thumbor.engines.graphicsmagick in favor of the new [graphicsmagick-engine](https://github.com/thumbor/graphicsmagick-engine) project. That's where we'll maintain the GraphicsMagick engine.
+
+#### Fixed Issues
+* Partitioning the FileStorage Result Storage into more folders by [Martin Sarsale](https://github.com/runa);
+* Json File Error Handler by [Damien Hardy](https://github.com/dhardy92);
+* Support binding socket to file descriptor instead of port by [John MacKenzie](https://github.com/198d);
+* HEAD queries to thumbor's healthcheck returning 200 status code by [Damien Hardy](https://github.com/dhardy92);
+* Fixed bug when parsing urls with filters of an original with filters by [Cezar Sá](https://github.com/cezarsa);
+* Support different default quality for WebP images by [Bernardo Heynemann](https://github.com/heynemann);
+* Keep transparency when saving transparent gif by [Igor Sobreira](https://github.com/igorsobreira);
+* Don't save PNG files as CMYK by [Igor Sobreira](https://github.com/igorsobreira);
+* Upstart now uses ip var defined on ubuntu default file by [Paulo Sousa](https://github.com/morpheu);
+* Fixed images cropped with width 1px and height 0px by [Bernardo Heynemann](https://github.com/heynemann);
+* Fixed #236 - IndexError: list index out of range by [Bernardo Heynemann](https://github.com/heynemann);
+* Fixed #235 - ValueError: Not a valid numbers of quantization tables. Should be between 2 and 4 by [Bernardo Heynemann](https://github.com/heynemann);
+* Fixed #228 - Confusing error when using OpenCV by [Bernardo Heynemann](https://github.com/heynemann);
+* New options to the fill filter by [prolificphotis](https://github.com/prolificphotis);
+* Added FILL_MERGES Configuration to specify whether the fill filter should merge the background by [prolificphotis](https://github.com/prolificphotis);
+* Resolved quality config None in graphicsmagick engine by [Marcio Toshio Ide](https://github.com/marciotoshio);
+* Preserving EXIF info when storing original images by [Cezar Sá](https://github.com/cezarsa);
+* Resetting EXIF orientation after reorienting image by [Cezar Sá](https://github.com/cezarsa);
+* Compatibility work for the fill filter across engines by [Cezar Sá](https://github.com/cezarsa);
+* Pillow test_requirement match setup.py by [Rob Olson](https://github.com/robolson);
+* Fixed issues with graphicsmagick and gif images by [Bernardo Heynemann](https://github.com/heynemann);
+* Convert to grayscale working in OpenCV Engine by [Pablo Aguiar](https://github.com/scorphus).
+
+#### New features
+
+* New convolution filter by [Cezar Sá](https://github.com/cezarsa);
+* New Gaussian Bluer filter by [Cezar Sá](https://github.com/cezarsa);
 
 ### 3.14.7 - [[http://pypi.python.org/pypi/thumbor/3.14.7]] - 30-Oct-2013 - [diff](https://github.com/globocom/thumbor/compare/3.14.6...3.14.7)
 
