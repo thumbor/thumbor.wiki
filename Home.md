@@ -18,7 +18,7 @@ The safe url for the above URL would look like (check [[Security]] for more deta
 
 # WARNING
 
-> The graphicsmagick engine has an issue with GIF images right now. Most GIF images will error out. We are working on a fix. If you need to update thumbor or graphicsmagick, we strongly recommend using PIL engine.
+> Release 4.0.0 introduces a breaking change if you are using either the GraphicsMagick or the OpenCV Imaging engines. Please read the [[Release Notes]] for more information.
 
 ### [Want to know how many kb thumbor would save for your website?](http://thumborize.me)
 ### [[Getting Started]]
