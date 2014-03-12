@@ -24,6 +24,10 @@ Even though the process of generating safe image URLs is explained in the [[Secu
 * [Phumbor](https://github.com/99designs/phumbor) - A minimal PHP client for generating Thumbor URLs.
 * [Phumbor for Laravel](https://github.com/ceejayoz/laravel-phumbor) - A Laravel package providing a facade for Phumbor.
 
+### Objective-C
+
+* [OCThumbor](https://github.com/DanielHeckrath/OCThumbor) - Objective-C for the Thumbor image service which allows you to build URIs in an expressive fashion using a fluent API.
+
 ## Implementing a library
 
 If you want to provide a library to enable easy usage of thumbor in your favorite programming language, please send an e-mail to **timehome@corp.globo.com** and we'll add it here.
