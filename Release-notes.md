@@ -42,7 +42,7 @@
 #### New features
 
 * New convolution filter by [Cezar Sá](https://github.com/cezarsa);
-* New Gaussian Bluer filter by [Cezar Sá](https://github.com/cezarsa);
+* New Gaussian Blur filter by [Cezar Sá](https://github.com/cezarsa);
 
 ### 3.14.7 - [[http://pypi.python.org/pypi/thumbor/3.14.7]] - 30-Oct-2013 - [diff](https://github.com/globocom/thumbor/compare/3.14.6...3.14.7)
 
