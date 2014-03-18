@@ -9,7 +9,7 @@
 * Fixed issue with WebP request path by [Frank Du](https://github.com/frankdu);
 * Fixed issue with Upstart Script Log Level by [Matt Robenolt](https://github.com/mattrobenolt);
 * Fixed issue with folder not existing before storing security details by [Cícero Verneck Corrêa](https://github.com/cicerocomp);
-* Fixed #272 - Thumbor works properly with newer tornado.
+* Fixed [#272](https://github.com/thumbor/thumbor/issues/272) - Thumbor works properly with newer tornado.
 
 ### 4.0.1 - [[http://pypi.python.org/pypi/thumbor/4.0.1]] - 18-Mar-2014 - [diff](https://github.com/globocom/thumbor/compare/4.0.0...4.0.1)
 
