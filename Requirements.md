@@ -39,3 +39,26 @@ Installing OpenCV with python support can be a little tricky, so here are some r
 * [[http://opencv.willowgarage.com/wiki/InstallGuide]] - Official OpenCV install guide;
 * [[InstallingOpenCVUbuntu]] - Installing OpenCV on Ubuntu. **REALLY** recommended if you are using Ubuntu or Debian;
 * [[http://opencv.willowgarage.com/wiki/Mac_OS_X_OpenCV_Port]] - If you are installing on a Mac. We recommend using brew to install it, since it worked great for us.
+
+-----
+More details more ubuntu
+
+### Install MongoDB
+
+	apt-key adv --keyserver keyserver.ubuntu.com --recv 7F0CEB10
+	echo "deb http://downloads-distro.mongodb.org/repo/ubuntu-upstart dist 10gen" | tee -a /etc/apt/sources.list.d/10gen.list
+	apt-get -y update
+	apt-get -y install mongodb-10gen
+
+### Install OpenCV
+
+	sudo apt-get install libopencv-dev
+
+### Install Redis  
+
+    sudo apt-get install -y python-software-properties
+    sudo add-apt-repository -y ppa:rwky/redis
+    sudo apt-get update
+    sudo apt-get install -y redis-server
+
+
