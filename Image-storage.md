@@ -6,7 +6,7 @@ thumbor comes with **filesystem**, **redis** and **mongodb** storages. There's a
 
 ### Filesystem Storage
 
-thumbor can store original images in the filesystem. This can potentially lead to file locks, but no extensive testing has been done to confirm it.
+thumbor can store original images in the filesystem.
 
 The file storage uses the _**FILE_STORAGE_ROOT_PATH**_ configuration to save the images. It then joins the original image part of the URI to create the proper path to store the image in the filesystem.
 
@@ -16,9 +16,7 @@ To use the filesystem storage set the configuration option of **_STORAGE_** to _
 
 ### Redis Storage
 
-The thumbor team strongly advises the usage of Redis ([[http://redis.io/]]) as a storage, since it is **REALLY** fast and has built-in features that help us invalidate old image originals.
-
-Redis eliminates the risks of locks as well. In order to use the redis storage set the configuration option of **_STORAGE_** to _**'thumbor.storages.redis_storage'**_.
+[Redis](http://redis.io/) eliminates the risks of locks as well. In order to use the redis storage set the configuration option of **_STORAGE_** to _**'thumbor.storages.redis_storage'**_.
 
 You also need to configure the redis connection information using the **_REDIS_STORAGE_SERVER_PORT_**, **_REDIS_STORAGE_SERVER_HOST_** and **_REDIS_STORAGE_SERVER_DB_**, like this:
 
@@ -32,7 +30,7 @@ There's a _**STORAGE_EXPIRATION_SECONDS**_ option that will determine the time i
 
 ### MongoDB Storage
 
-MongoDB ([[http://www.mongodb.org/]]) eliminates the risks of locks as well. In order to use the mongo storage set the configuration option of **_STORAGE_** to _**'thumbor.storages.mongo_storage'**_.
+In order to use the [MongoDB](http://www.mongodb.org/) storage set the configuration option of **_STORAGE_** to _**'thumbor.storages.mongo_storage'**_.
 
 You also need to configure the mongo connection information using the **_MONGO_STORAGE_SERVER_PORT_**, **_MONGO_STORAGE_SERVER_HOST_**, **_MONGO_STORAGE_SERVER_DB_** and **_MONGO_STORAGE_SERVER_COLLECTION_**,  like this:
 
@@ -53,7 +51,7 @@ In order to use this storage set the configuration option of **_STORAGE_** to _*
 
 ### MixedStorage Storage
 
-This is a storage intended for scenarios where you want to store the original images files one way and the security key another.
+This is a storage intended for scenarios where you want to store the original images files one way and the security key another (or detector information).
 
 A good example would be storing files in the filesystem, while storing security keys in a database.
 
