@@ -41,7 +41,7 @@ Installing OpenCV with python support can be a little tricky, so here are some r
 * [[http://opencv.willowgarage.com/wiki/Mac_OS_X_OpenCV_Port]] - If you are installing on a Mac. We recommend using brew to install it, since it worked great for us.
 
 -----
-More details more ubuntu
+More details for Ubuntu/Debian
 
 ### Install MongoDB
 
