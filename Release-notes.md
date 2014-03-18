@@ -1,8 +1,19 @@
 ## Stable Release
 
-4.0.0 - [[http://pypi.python.org/pypi/thumbor/4.0.0]] - 12-Mar-2014
+4.0.2 - [[http://pypi.python.org/pypi/thumbor/4.0.2]] - 18-Mar-2014
 
 ## thumbor Releases
+
+### 4.0.2 - [[http://pypi.python.org/pypi/thumbor/4.0.2]] - 18-Mar-2014 - [diff](https://github.com/globocom/thumbor/compare/4.0.1...4.0.2)
+
+* Fixed issue with WebP request path by [Frank Du](https://github.com/frankdu);
+* Fixed issue with Upstart Script Log Level by [Matt Robenolt](https://github.com/mattrobenolt);
+* Fixed issue with folder not existing before storing security details by [Cícero Verneck Corrêa](https://github.com/cicerocomp);
+* Fixed #272 - Thumbor works properly with newer tornado.
+
+### 4.0.1 - [[http://pypi.python.org/pypi/thumbor/4.0.1]] - 18-Mar-2014 - [diff](https://github.com/globocom/thumbor/compare/4.0.0...4.0.1)
+
+* Fixed issue #289 - Now URLs with '~' should work properly.
 
 ### 4.0.0 - [[http://pypi.python.org/pypi/thumbor/4.0.0]] - 12-Mar-2014 - [diff](https://github.com/globocom/thumbor/compare/3.14.7...4.0.0)
 
