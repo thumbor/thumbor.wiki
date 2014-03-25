@@ -65,6 +65,12 @@ This configuration file makes sure that supervisor starts 4 processes of thumbor
 
 ## Thumbor in the Cloud
 
+### UPDATE
+
+Now there's a project to help with hosting in HEROKU called [thumbor-heroku](https://github.com/ActivKonnect/thumbor-heroku).
+
+### Creating your thumbor install in heroku
+
 You can deploy and test Thumbor in the cloud. It's quite easy with [Heroku](http://www.heroku.com) :
 
 * Create an account like described at http://devcenter.heroku.com/articles/quickstart
