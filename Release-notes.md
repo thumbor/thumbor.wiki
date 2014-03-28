@@ -1,8 +1,13 @@
 ## Stable Release
 
-4.0.3 - [[http://pypi.python.org/pypi/thumbor/4.0.3]] - 28-Mar-2014
+4.0.4 - [[http://pypi.python.org/pypi/thumbor/4.0.4]] - 28-Mar-2014
 
 ## thumbor Releases
+
+### 4.0.4 - [[http://pypi.python.org/pypi/thumbor/4.0.4]] - 28-Mar-2014 - [diff](https://github.com/globocom/thumbor/compare/4.0.3...4.0.4)
+
+* Fixed issue with blur filter when used with more than 150 of radius (by @heynemann);
+* Fixed issue with format filter when used in conjunction with auto_webp (by @cezarsa).
 
 ### 4.0.3 - [[http://pypi.python.org/pypi/thumbor/4.0.3]] - 28-Mar-2014 - [diff](https://github.com/globocom/thumbor/compare/4.0.2...4.0.3)
 
