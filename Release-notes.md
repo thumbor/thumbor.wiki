@@ -1,8 +1,13 @@
 ## Stable Release
 
-4.0.2 - [[http://pypi.python.org/pypi/thumbor/4.0.2]] - 18-Mar-2014
+4.0.3 - [[http://pypi.python.org/pypi/thumbor/4.0.3]] - 28-Mar-2014
 
 ## thumbor Releases
+
+### 4.0.3 - [[http://pypi.python.org/pypi/thumbor/4.0.3]] - 28-Mar-2014 - [diff](https://github.com/globocom/thumbor/compare/4.0.2...4.0.3)
+
+* Fix in all engines to return both image data and image mode together, instead of one or the other. If you implement your own engine, you need to create a new method called `image_data_as_rgb` that returns the image mode and the image bytes;
+* Thumbor Application class now has a `get_handlers` method that can be overwritten to specify new handlers.
 
 ### 4.0.2 - [[http://pypi.python.org/pypi/thumbor/4.0.2]] - 18-Mar-2014 - [diff](https://github.com/globocom/thumbor/compare/4.0.1...4.0.2)
 
