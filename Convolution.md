@@ -20,7 +20,7 @@ Normalized Matrix:
 2 4 2
 2 1 2
 ```
-http://localhost:8888/unsafe//filters:convolution(1;2;1;2;4;2;1;2;1,3,true)/http://upload.wikimedia.org/wikipedia/commons/5/50/Vd-Orig.png
+http://localhost:8888/unsafe/filters:convolution(1;2;1;2;4;2;1;2;1,3,true)/http://upload.wikimedia.org/wikipedia/commons/5/50/Vd-Orig.png
 
 [[after_convolution1.png|frame|alt=Picture after the convolution filter]]
 
