@@ -1,4 +1,4 @@
-Usage: convolution(<matrix_items>, <number_of_columns>, <should_normalize>)
+Usage: convolution(matrix_items, number_of_columns, should_normalize)
 
 ## Description
 
