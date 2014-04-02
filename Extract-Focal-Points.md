@@ -2,7 +2,7 @@ Usage: extract_focal()
 
 ## Description
 
-When cropping, thumbor uses focal points in the image to direct the area of the image that matters most. There are several ways of finding focal points. To learn more about focal points, visit the [Detection algorithms page](https://github.com/thumbor/thumbor/wiki/Detection-algorithms).
+When cropping, thumbor uses focal points in the image to direct the area of the image that matters most. There are several ways of finding focal points. To learn more about focal points, visit the [Detection algorithms page](https://github.com/thumbor/thumbor/wiki/Detection-algorithms#using-focal-points-for-cropping).
 
 In order to use the `extract_focal` filter, the original image must be a thumbor URL that features manual cropping. To learn more about manual cropping, visit the [Crop and Resize Algorithms page](https://github.com/thumbor/thumbor/wiki/Crop-and-resize-algorithms).
 
