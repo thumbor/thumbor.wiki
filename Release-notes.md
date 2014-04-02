@@ -1,8 +1,13 @@
 ## Stable Release
 
-4.0.4 - [[http://pypi.python.org/pypi/thumbor/4.0.4]] - 28-Mar-2014
+4.1.0 - [[http://pypi.python.org/pypi/thumbor/4.1.0]] - 02-Apr-2014
 
 ## thumbor Releases
+
+### 4.1.0 - [[http://pypi.python.org/pypi/thumbor/4.1.0]] - 02-Apr-2014 - [diff](https://github.com/globocom/thumbor/compare/4.0.4...4.1.0)
+
+* New filter: [Extract Focal Points](https://github.com/thumbor/thumbor/wiki/Extract-Focal-Points)
+* Infrastructure for filters on different phases during the image processing lifecycle. Right now PHASE_POST_TRANSFORM and PHASE_PRE_LOAD are supported. All existing filters default to PHASE_POST_TRANSFORM
 
 ### 4.0.4 - [[http://pypi.python.org/pypi/thumbor/4.0.4]] - 28-Mar-2014 - [diff](https://github.com/globocom/thumbor/compare/4.0.3...4.0.4)
 
