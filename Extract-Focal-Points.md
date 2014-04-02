@@ -2,9 +2,15 @@ Usage: extract_focal()
 
 ## Description
 
-This filter only works when the original image is also a thumbor URL. It works by adding to the list of focal points the first explicit crop (in the format /LEFTxTOP:RIGHTxBOTTOM/) found in the original image.
+When cropping, thumbor uses focal points in the image to direct the area of the image that matters most. There are several ways of finding focal points. To learn more about focal points, visit the [Detection algorithms page](https://github.com/thumbor/thumbor/wiki/Detection-algorithms).
 
-After the explicit crop segment is found, this filter changes the original image to be the one found in the explicit crop segment.
+In order to use the `extract_focal` filter, the original image must be a thumbor URL that features manual cropping. To learn more about manual cropping, visit the [Crop and Resize Algorithms page](https://github.com/thumbor/thumbor/wiki/Crop-and-resize-algorithms).
+
+Using the original manual cropping points, this filter adds the cropped area (originally in the format /LEFTxTOP:RIGHTxBOTTOM/) as a focal point for the new image.
+
+For the new image, thumbor will use as the original the image URL that was the original for the segment with the manual cropping. 
+
+This means that for an URL like `http://localhost:8888/unsafe/300x100/filters:extract_focal()/localhost:8888/unsafe/100x150:300x200/https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Turkish_Van_Cat.jpg/546px-Turkish_Van_Cat.jpg`, thumbor will use `https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Turkish_Van_Cat.jpg/546px-Turkish_Van_Cat.jpg` as the original image.
 
 ## Example
 
