@@ -48,12 +48,12 @@ http://oony.com is using thumbor to serve thumbnail images behing Amazon's Cloud
 > With headquarters based in Paris, the Group currently has over 450 staff with offices and teams located in 10 countries.
 
 > [Viadeo](http://viadeo.com) is using Thumbor more and more.
-> We used to have some home made Java code to deliver images from http://www.viadeo.com. This code is still alive for parts of our site.
+> We used to have some home-made Java code to deliver images from http://www.viadeo.com. This code is still alive for some parts of our site.
 
-> Since end of summer 2013 Thumbor is reallity at Viadeo. First via IOs application for member's profile photos, then our news platform use it for new parts of the site taking more and more place and also Android applications too.
+> Since the end of summer 2013, Thumbor is a reality at Viadeo. First via IOS application for member's profile photos, then our news platform uses it for new parts of the site, taking more and more place and also some Android applications.
 
-> Thumbor helps us to migrate and decouple application from our storage backend  from NFS (centralized and very sensitive to high loads) to a distributed storage like HBase using a [hbase storage plugin](https://github.com/dhardy92/thumbor_hbase).
-> Using the same technique of lazy loading (via Storage cache in thumbor) we can imaging changing storage as our convenience if apache HBase start to show deficiencies. This is really comfortable for Ops.
+> Thumbor helps us in migrating and decoupling applications from our storage backend. We were able to move from NFS (centralized and very sensitive to high loads) to a distributed storage like HBase, using a [hbase storage plugin](https://github.com/dhardy92/thumbor_hbase).
+> Using the same technique of lazy loading (via Storage cache in thumbor) we can imagine changing our image's storage at our convenience should apache HBase start to show deficiencies. This is really comfortable for Ops.
 
 ## How to add my site or product here
 
