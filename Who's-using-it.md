@@ -40,6 +40,8 @@ http://oony.com is using thumbor to serve thumbnail images behing Amazon's Cloud
 > 
 > Thumbor is awesome!
 
+[[viadeo.png]]
+
 ## How to add my site or product here
 
 If you are using thumbor and your site or product is not listed here, please create an issue and we'll include your logo and a short description on how you are using it here.
