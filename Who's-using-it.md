@@ -28,7 +28,7 @@ detailed experience with setting up thumbor can be seen at [this blog post](http
 > 
 > Our initial Thumbor installation took less than an hour to set up, and we haven't had to spend much time thinking about it since then.
 > 
-> Zach Smith - VP of Engineering
+> Zach Smith - CTO
 
 [[oony.png]]
 
