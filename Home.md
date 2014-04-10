@@ -2,9 +2,21 @@
 
 [<img src="https://secure.travis-ci.org/thumbor/thumbor.png?branch=master">](http://travis-ci.org/thumbor/thumbor) [![PyPi version](https://pypip.in/v/thumbor/badge.png)](https://crate.io/packages/thumbor/) [![PyPi downloads](https://pypip.in/d/thumbor/badge.png)](https://crate.io/packages/thumbor/)
 
+# What people say about thumbor
+
+#### "Thumbor made our lives better. We moved to Thumbor and now, we cannot live without it" - From [Properati](http://www.properati.com.ar/).
+
+#### "Thumbor allows Yipit to iterate quickly on new designs. Our initial Thumbor installation took less than an hour to set up, and we haven't had to spend much time thinking about it since then." - From [Yipit](http://yipit.com/).
+
+#### "With Thumbor we can quickly iterate and make changes to our layouts serving the optimal image format each time. Thumbor is awesome!" - From [oony](http://oony.com)
+
+#### "Thumbor helps us in decoupling applications from our storage backend. We were able to move from a centralized NFS storage to a distributed storage with a simple plug-in. Thumbor is really comfortable for Ops." - From [Viadeo](http://viadeo.com)
+
+# What's Thumbor
+
 Thumbor is a smart imaging service. It enables on-demand crop, resizing and flipping of images.
 
-It also features a VERY smart detection of important points in the image for better cropping and resizing, using state-of-the-art face and feature detection algorithms (more on that in [[Detection Algorithms]]).
+It features a VERY smart detection of important points in the image for better cropping and resizing, using state-of-the-art face and feature detection algorithms (more on that in [[Detection Algorithms]]).
 
 Using thumbor is very easy (after it is running). All you have to do is access it using an URL for an image, like this:
 
