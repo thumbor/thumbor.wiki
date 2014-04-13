@@ -1,3 +1,5 @@
+# THIS PAGE IS HERE ONLY FOR HISTORIC PURPOSES, since we are now using [github releases page](https://github.com/thumbor/thumbor/releases).
+
 ## Stable Release
 
 4.1.0 - [[http://pypi.python.org/pypi/thumbor/4.1.0]] - 02-Apr-2014
