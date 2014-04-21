@@ -1,0 +1,1 @@
+[Bernardo Heynemann](https://github.com/heynemann) wrote an article detailing this at http://heynemann.logdown.com/posts/152158-scaling-thumbor
