@@ -1,4 +1,4 @@
 * [Bernardo Heynemann](https://github.com/heynemann) wrote an article detailing this at [Scaling Thumbor](http://heynemann.logdown.com/posts/152158-scaling-thumbor);
-*[Yipit](http://yipit.com) has detailed how they scale thumbor at their engineering blog;
-* [Square](http://squareup.com) also posted at their engineering blog about how they generate dynamic images with thumbor;
-* 99 Designs also has some info on their architecture using thumbor and amazon at their engineering blog.
+* [Yipit](http://yipit.com) has detailed how they scale thumbor at their [engineering blog](http://tech.yipit.com/2013/01/03/how-yipit-scales-thumbnailing-with-thumbor-and-cloudfront/);
+* [Square](http://squareup.com) also posted at their engineering blog about how they [generate dynamic images with thumbor](http://corner.squareup.com/2014/01/dynamic-images-with-thumbor.html);
+* [99 Designs](http://99designs.com/) also has some info on their architecture using thumbor and amazon at their [engineering blog](http://99designs.com/tech-blog/blog/2013/07/01/thumbnailing-with-thumbor/).
