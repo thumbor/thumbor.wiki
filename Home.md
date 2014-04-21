@@ -49,6 +49,7 @@ The safe url for the above URL would look like (check [[Security]] for more deta
 ## Security and Hosting
 * [[Security]] 
 * [[Hosting]]
+* [[Scaling Thumbor]]
 
 ## Uploading Original Pictures (new API)
 * [[How to upload images]]
