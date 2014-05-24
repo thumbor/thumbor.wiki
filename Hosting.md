@@ -131,6 +131,11 @@ The sample implementation for the above links can be found at https://github.com
 
 [This blog post](http://hyperthese.net/post/thumbor-and-heroku/) and the attached repositories ([Jetpack](https://github.com/ActivKonnect/jetpack) and [thumbor-heroku](https://github.com/ActivKonnect/thumbor-heroku)) explain a more advanced Heroku deployment, that support the `smart` URL feature.
 
+## Thumbor on OpenShift
+
+There's a project showing how to deploy a working version on OpenShift https://github.com/rafaelcaricio/thumbor-openshift-example
+
+
 ## Thumbor behind CloudFront
 
 The awesome people at [yipit](http://yipit.com) are using thumbor behind the CloudFront
