@@ -133,7 +133,7 @@ The sample implementation for the above links can be found at https://github.com
 
 ## Thumbor on OpenShift
 
-There's a project showing how to deploy a working version on OpenShift https://github.com/rafaelcaricio/thumbor-openshift-example
+There's a project showing how to deploy a working version on [OpenShift](https://www.openshift.com/) https://github.com/rafaelcaricio/thumbor-openshift-example
 
 
 ## Thumbor behind CloudFront
