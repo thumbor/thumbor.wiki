@@ -2,3 +2,4 @@
 * [Yipit](http://yipit.com) has detailed how they scale thumbor at their [engineering blog](http://tech.yipit.com/2013/01/03/how-yipit-scales-thumbnailing-with-thumbor-and-cloudfront/);
 * [Square](http://squareup.com) also posted at their engineering blog about how they [generate dynamic images with thumbor](http://corner.squareup.com/2014/01/dynamic-images-with-thumbor.html);
 * [99 Designs](http://99designs.com/) also has some info on their architecture using thumbor and amazon at their [engineering blog](http://99designs.com/tech-blog/blog/2013/07/01/thumbnailing-with-thumbor/).
+* [Threadless](http://www.threadless.com) wrote about how thumbor is enabling their mobile app to show proper thumbnails even when facing original images meant for printing in [their engineering blog](http://prolificinteractive.com/blog/2014/05/29/threadless-typetees-neat-and-easy-thumbnails-using-thumbor-and-php).
