@@ -95,13 +95,9 @@ Using it is simple, just change your configuration in thumbor.conf:
 This module provide support for Ceph RADOS as backend storage for images.
 
 * *URL:* https://github.com/ksperis/thumbor_ceph
+* *Installing:* ``apt-get install python-ceph && pip install thumbor_ceph``
 
-* *Installing:* 
-
-    apt-get install python-ceph || yum install python-ceph
-    pip install thumbor_ceph
-
-* *Configuration in thumbor.conf:* 
+Configuration in thumbor.conf:
 
     ################################# File Storage #################################
     STORAGE = 'thumbor_ceph.storages.ceph_storage'
