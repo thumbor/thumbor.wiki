@@ -86,3 +86,33 @@ Using it is simple, just change your configuration in thumbor.conf:
     RACKSPACE_RESULT_STORAGE_EXPIRES = True # Set TTL on cloudfile objects
     RACKSPACE_RESULT_STORAGES_CONTAINER = "cloudfile-container-name"
     RACKSPACE_RESULT_STORAGES_CONTAINER_ROOT = "/"
+
+
+### [thumbor_ceph](https://github.com/ksperis/thumbor_ceph) (by [Laurent Barbe](https://github.com/ksperis))
+
+[Ceph](https://ceph.com/) a distributed object store designed to provide excellent performance, reliability and scalability.
+
+This module provide support for Ceph RADOS as backend storage for images.
+
+* *URL:* https://github.com/ksperis/thumbor_ceph
+
+* *Installing:* 
+
+    apt-get install python-ceph || yum install python-ceph
+    pip install thumbor_ceph
+
+* *Configuration in thumbor.conf:* 
+
+    ################################# File Storage #################################
+    STORAGE = 'thumbor_ceph.storages.ceph_storage'
+    CEPH_STORAGE_POOL = 'thumbor'
+
+    #################################### Upload ####################################
+    UPLOAD_PHOTO_STORAGE = 'thumbor_ceph.storages.ceph_storage'
+
+    ################################ Result Storage ################################
+    RESULT_STORAGE = 'thumbor_ceph.result_storages.ceph_storage'
+    CEPH_RESULT_STORAGE_POOL = 'thumbor'
+
+For monitors and keys, the values ​​used are those defined in the configuration file ceph.conf.
+
