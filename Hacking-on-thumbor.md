@@ -45,12 +45,12 @@ Read http://superuser.com/questions/433746/is-there-a-fix-for-the-too-many-open-
 
 After hacking and testing your contribution, it is time to make a pull request. Make sure that your code is already integrated with the master branch of thumbor before asking for a pull request.
 
-To add globocom's thumbor as a valid remote for your repository:
+To add thumbor as a valid remote for your repository:
 
-    git remote add globocom git://github.com/globocom/thumbor.git
+    git remote add thumbor git://github.com/thumbor/thumbor.git
 
 To merge thumbor's master with your fork:
 
-    git pull globocom master
+    git pull thumbor master
 
 If there was anything to merge, just run your tests again. If they pass, [send a pull request](http://help.github.com/send-pull-requests/).
