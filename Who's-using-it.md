@@ -55,6 +55,16 @@ http://oony.com is using thumbor to serve thumbnail images behing Amazon's Cloud
 > Thumbor helps us in migrating and decoupling applications from our storage backend. We were able to move from NFS (centralized and very sensitive to high loads) to a distributed storage like HBase, using a [hbase storage plugin](https://github.com/dhardy92/thumbor_hbase).
 > Using the same technique of lazy loading (via Storage cache in thumbor) we can imagine changing our image's storage at our convenience should apache HBase start to show deficiencies. This is really comfortable for Ops.
 
+> [Threadless](https://www.threadless.com/)
+
+> [TypeTees](https://www.threadless.com/typetees) is an easy-to-use iPhone app that lets you speak your mind by putting your super witty slogan into an original tee and order it immediately.
+
+> We use Thumbor to generate mobile thumbnails directly from the same large images that are sent to the t-shirt garment printer. It requires dealing with masks, feature trimming, transparent images, and replacing backgrounds to give users an easy-to-see preview of the t-shirt.
+
+> Thumbor made this possible and simple without having to write an image processor from scrap.
+
+> TypeTees was developed by www.prolificinteractive.com and you can learn more about how thumbor helped them at [their engineering blog post](http://prolificinteractive.com/blog/2014/05/29/threadless-typetees-neat-and-easy-thumbnails-using-thumbor-and-php/).
+
 ## How to add my site or product here
 
 If you are using thumbor and your site or product is not listed here, please create an issue and we'll include your logo and a short description on how you are using it here.
