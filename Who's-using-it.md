@@ -55,9 +55,9 @@ http://oony.com is using thumbor to serve thumbnail images behing Amazon's Cloud
 > Thumbor helps us in migrating and decoupling applications from our storage backend. We were able to move from NFS (centralized and very sensitive to high loads) to a distributed storage like HBase, using a [hbase storage plugin](https://github.com/dhardy92/thumbor_hbase).
 > Using the same technique of lazy loading (via Storage cache in thumbor) we can imagine changing our image's storage at our convenience should apache HBase start to show deficiencies. This is really comfortable for Ops.
 
-![threadless](https://www.dropbox.com/s/mfgob38k6prbf5m/threadless.png)
+![threadless](https://photos-6.dropbox.com/t/0/AAB3D6eKY8kwYj31vVM9-OzqK-KZZNlZHzPKAHLyKJI2JQ/12/1991264/png/2048x1536/3/1403200800/0/2/threadless.png/EchOaLOlADj4-3Hdi-Apta8dr0o9EgUXvJBFvDe7olY)
 
-# [Threadless](https://www.threadless.com/)
+[Threadless](https://www.threadless.com/)
 
 > [TypeTees](https://www.threadless.com/typetees) is an easy-to-use iPhone app that lets you speak your mind by putting your super witty slogan into an original tee and order it immediately.
 
