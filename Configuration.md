@@ -167,6 +167,16 @@ This option indicates whether animated gifs should be supported.
 
 i.e.: `ALLOW_ANIMATED_GIFS = True`
 
+### USE_GIFSICLE_ENGINE
+
+This option indicates whether [gifsicle](http://www.lcdf.org/gifsicle/man.html) should be used for all gif images, instead of the actual imaging engine. This defaults to False.
+
+**When using gifsicle thumbor will generate proper animated gifs, as well as static gifs with the smallest possible size.**
+
+i.e.: `USE_GIFSICLE_ENGINE = True`
+
+WARNING: When using gifsicle engine, filters will be skipped. Thumbor will not do smart cropping as well.
+
 ### AUTO_WEBP
 
 This option indicates whether thumbor should send WebP images automatically if the request comes with an "Accept" header that specifies that the browser supports "image/webp".
