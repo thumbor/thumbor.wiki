@@ -19,6 +19,7 @@ Thumbor's extensible nature allows you to write your own filters, but it comes w
 * [[Red-Eye]]
 * [[RGB]]
 * [[Round Corners]]
+* [[Rotate]]
 * [[Sharpen]]
 * [[Strip ICC]]
 * [[Watermark]]
