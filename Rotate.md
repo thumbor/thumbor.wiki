@@ -1,4 +1,4 @@
-Usage: brightness(amount)
+Usage: rotate(angle)
 
 ## Description
 
