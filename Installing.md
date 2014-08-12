@@ -68,6 +68,6 @@ python setup.py install
 Works on Ubuntu 12.04 x32, except webp detection with opencv doesn't seem to work :(
 
 ```bash
-apt-get install ffmpeg libjpeg-dev libpng-dev libtiff-dev libjasper-dev libgtk2.0-dev python-numpy python-pycurl webp python-opencv
+apt-get install ffmpeg libjpeg-dev libpng-dev libtiff-dev libjasper-dev libgtk2.0-dev python-numpy python-pycurl webp python-opencv python-dev python-pip
 pip install thumbor
 ```
