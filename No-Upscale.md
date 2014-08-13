@@ -12,4 +12,4 @@ No arguments allowed.
 
 ## Example
 
-http://thumbor-server/filters:no_upscale()/some/image.jpg
+http://thumbor-server/unsafe/300x200/filters:no_upscale()/some/image.jpg
