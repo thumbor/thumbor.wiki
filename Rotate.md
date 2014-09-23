@@ -12,7 +12,7 @@ This filter rotates the given image according to the angle passed.
 
 [[tom_before_rotate.jpg|frame|alt=Picture before the rotate filter]]
 
-http://localhost:8888/unsafe/filters:rotate(90)/https://raw.githubusercontent.com/wiki/thumbor/thumbor/tom_before_rotate.jpg
+[http://localhost:8888/unsafe/filters:rotate(90)/https://raw.githubusercontent.com/wiki/thumbor/thumbor/tom_before_rotate.jpg](http://localhost:8888/unsafe/filters:rotate(90)/https://raw.githubusercontent.com/wiki/thumbor/thumbor/tom_before_rotate.jpg)
 
 [[tom_after_rotate.jpg|frame|alt=Picture after the rotate filter]]
 
