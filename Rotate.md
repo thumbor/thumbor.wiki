@@ -2,7 +2,7 @@ Usage: rotate(angle)
 
 ## Description
 
-This filter rotate the given image according to the angle value passed.
+This filter rotates the given image according to the angle passed.
 
 ## Arguments
 
