@@ -13,7 +13,7 @@ This filter permit to return an image sized exactly as requested wherever is its
 As original image is :
 [[tom_before_brightness.jpg|frame|alt=Original picture]]
 
-http://localhost:8888/unsafe/fit-in/300x300/filters:fill(blue)/https://github.com/globocom/thumbor/wiki/tom_before_brightness.jpg
+[http://localhost:8888/unsafe/fit-in/300x300/filters:fill(blue)/https://github.com/globocom/thumbor/wiki/tom_before_brightness.jpg](http://localhost:8888/unsafe/fit-in/300x300/filters:fill(blue)/https://github.com/globocom/thumbor/wiki/tom_before_brightness.jpg)
 
 [[tom_fill_blue.jpg|frame|alt=Picture after the fill(blue) filter]]
 
