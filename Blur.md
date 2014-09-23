@@ -13,6 +13,6 @@ This filter applies a gaussian blur to the image.
 
 [[blur_before.jpg|frame|alt=Picture before the blur filter]]
 
-http://localhost:8888/unsafe/filters:blur(7)/http://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/2006_Ojiya_balloon_festival_011.jpg/159px-2006_Ojiya_balloon_festival_011.jpg
+[http://localhost:8888/unsafe/filters:blur(7)/http://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/2006_Ojiya_balloon_festival_011.jpg/159px-2006_Ojiya_balloon_festival_011.jpg](http://localhost:8888/unsafe/filters:blur(7)/http://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/2006_Ojiya_balloon_festival_011.jpg/159px-2006_Ojiya_balloon_festival_011.jpg)
 
 [[blur_after.jpg|frame|alt=Picture after the blur filter]]
