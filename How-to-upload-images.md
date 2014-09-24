@@ -94,7 +94,7 @@ If you do enable it, in order to delete an image, all you have to do is send an 
 * 405 Method Not Allowed (if thumbor's configuration disallows deleting images)
 
 
-## Exemple :
+## Example :
 
 Assuming the thumbor server is located at : ```http://thumbor-server```
 
