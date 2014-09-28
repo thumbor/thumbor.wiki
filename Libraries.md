@@ -5,6 +5,7 @@ Even though the process of generating safe image URLs is explained in the [[Secu
 ### Python
 * [libthumbor](https://github.com/heynemann/libthumbor) - Python's extensions to thumbor. These are used to generate safe urls among others.
 * [django-thumbor](https://github.com/ricobl/django-thumbor) - A django app with templatetags for resizing images with thumbor (by [ricobl](https://github.com/ricobl)).
+* [django-thumborize](https://github.com/tpisani/django-thumborize) - Provides shortcuts and conveniences for thumbor imaging service (by [Thiago Pisani](https://github.com/tpisani)).
 * [django-thumborstorage](https://github.com/Starou/django-thumborstorage) - A Django custom storage for Thumbor backend (by [Stanislas Guerra](https://github.com/Starou)).
 
 ### Node.js
