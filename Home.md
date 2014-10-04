@@ -4,16 +4,6 @@ http://thumbor.org
 
 [<img src="https://secure.travis-ci.org/thumbor/thumbor.png?branch=master">](http://travis-ci.org/thumbor/thumbor) [![PyPi version](https://pypip.in/v/thumbor/badge.png)](https://crate.io/packages/thumbor/) [![PyPi downloads](https://pypip.in/d/thumbor/badge.png)](https://crate.io/packages/thumbor/)
 
-# What people say about thumbor
-
-#### "Thumbor made our lives better. We moved to Thumbor and now, we cannot live without it" - From [Properati](http://www.properati.com.ar/).
-
-#### "Thumbor allows Yipit to iterate quickly on new designs. Our initial Thumbor installation took less than an hour to set up, and we haven't had to spend much time thinking about it since then." - From [Yipit](http://yipit.com/).
-
-#### "With Thumbor we can quickly iterate and make changes to our layouts serving the optimal image format each time. Thumbor is awesome!" - From [oony](http://oony.com)
-
-#### "Thumbor helps us in decoupling applications from our storage backend. We were able to move from a centralized NFS storage to a distributed storage with a simple plug-in. Thumbor is really comfortable for Ops." - From [Viadeo](http://viadeo.com)
-
 # What's Thumbor
 
 Thumbor is a smart imaging service. It enables on-demand crop, resizing and flipping of images.
@@ -30,11 +20,6 @@ The safe url for the above URL would look like (check [[Security]] for more deta
 
 **http://thumbor-server/K97LekICOXT9MbO3X1u8BBkrjbu5/300x200/smart/s.glbimg.com/et/bb/f/original/2011/03/24/VN0JiwzmOw0b0lg.jpg**
 
-# WARNING
-
-> Release 4.0.0 introduces a breaking change if you are using either the GraphicsMagick or the OpenCV Imaging engines. Please read the [[Release Notes]] for more information.
-
-### [Want to know how many kb thumbor would save for your website?](http://thumborize.me)
 ### [[Getting Started]]
 ### [[Who's using it]]
 
@@ -72,6 +57,7 @@ The safe url for the above URL would look like (check [[Security]] for more deta
 * [[Image Loader]] and [[Image Storage]]
 * [[Result Storage]]
 * [[Custom Error Handling]]
+* [[Optimizers]]
 * [[Libraries]]
 * [[Plugins]]
 
