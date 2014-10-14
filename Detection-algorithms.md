@@ -21,45 +21,47 @@ In order to find the _center of mass_ for all the faces, we must first find the 
 
 So, for the faces in our example (**_x_**,**_y_** being the coordinates of the rectangle's center and **_z_** the rectangle weight):
 
-**Face 1** - \(x = (10 + 100) / 2 = 55\), \(y = (10 + 100) / 2 = 55\), \(z = 100 * 100 = 10000\)
+**Face 1** - \(x = 10 + 100 / 2 = 60\), \(y = 10 + 100 / 2 = 60\), \(z = 100 * 100 = 10000\)
 
-**Face 2** - \(x = (150 + 100) / 2 = 125\), \(y = (100 + 100) / 2 = 100\), \(z = 100 * 100 = 10000\)
+**Face 2** - \(x = 150 + 100 / 2 = 200\), \(y = 100 + 100 / 2 = 150\), \(z = 100 * 100 = 10000\)
 
-**Face 3** - \(x = (300 + 80) / 2 = 190\), \(y = (300 + 50) / 2 = 175\), \(z = 80 * 50 = 4000\)
+**Face 3** - \(x = 300 + 80 / 2 = 340\), \(y = 300 + 50 / 2 = 325\), \(z = 80 * 50 = 4000\)
 
 In order to find the _center of mass_ we'll do a _weighted average_ of the X and Y coordinates of the faces using:
 
-**Horizontal Axis - X** \(((55 * 10000) + (125 * 10000) + (190 * 4000)) / 24000 = 106\)
+**Horizontal Axis - X** \(((60 * 10000) + (200 * 10000) + (340 * 4000)) / 24000 = 165\)
 
-**Vertical Axis - Y** \(((55 * 10000) + (100 * 10000) + (175 * 4000)) / 24000 = 93\).
+**Vertical Axis - Y** \(((60 * 10000) + (150 * 10000) + (325 * 4000)) / 24000 = 141\).
 
-So for the faces found by OpenCV in that image we have the _center of mass_ of the picture being _106x93_.
+(Thanks @jarnix for setting us straight on the docs math)
+
+So for the faces found by OpenCV in that image we have the _center of mass_ of the picture being _165x141_.
 
 ### Using Focal Points for Cropping
 
-After finding the center of mass we can use it as the focal point for cropping. Given an image of _800x600_ and a focal point at _106x93_, we need to determine the percentage that needs to be cropped from the top, bottom, left and right sides of the image.
+After finding the center of mass we can use it as the focal point for cropping. Given an image of _800x600_ and a focal point at _165x141_, we need to determine the percentage that needs to be cropped from the top, bottom, left and right sides of the image.
 
 To determine the percentage we use simple math to figure how far from the top and the left side the _center of mass_ is:
 
-**From the left** - \(106 / 800 * 100 = 13.25\%\)
+**From the left** - \(165 / 800 * 100 = 20.62\%\)
 
-**From the top** - \(93 / 600 * 100 = 15.50\%\)
+**From the top** - \(141 / 600 * 100 = 23.50\%\)
 
 Using the same example from the [[Crop and resize algorithms]] page, we need to crop _300px_ out of the height of the image. In possession of the percentages of crop above, we can calculate how much we need to crop out of the top and bottom with:
 
-**Top** - \(300 * 0.155 ~= 46\)
+**Top** - \(300 * 0.235 ~= 70\)
 
-**Bottom** - just subtract top (_46px_) from the amount of crop (_300px_) - \(300 - 46 = 254\)
+**Bottom** - just subtract top (_70px_) from the amount of crop (_300px_) - \(300 - 70 = 230\)
 
-So, now we now we have to remove _46px_ out of the top of the picture and _254px_ out of the bottom of the picture. In an _800x600_ picture, that means cropping from _(0, 46)_ to _(800, 346)_, resulting in an _800x300px_ image.
+So, now we now we have to remove _70px_ out of the top of the picture and _230px_ out of the bottom of the picture. In an _800x600_ picture, that means cropping from _(0, 70)_ to _(800, 370)_, resulting in an _800x300px_ image.
 
 Assuming we would crop 300px horizontally, the cropping would be:
 
-**Left** - \(300 * 0.135 ~= 40\)
+**Left** - \(300 * 0.2062 ~= 61\)
 
-**Right** - just subtract left (_40px_) from the amount of crop (_300px_) - \(300 - 40 = 260\)
+**Right** - just subtract left (_61px_) from the amount of crop (_300px_) - \(300 - 61 = 239\)
 
-In an image of _800x600_, that means cropping from _(40, 0)_ to _(540, 600)_, resulting in a _500x600px_ image. This would not be the case for this image, though.
+In an image of _800x600_, that means cropping from _(61, 0)_ to _(561, 600)_, resulting in a _500x600px_ image. This would not be the case for this image, though.
 
 ## Feature Detection
 
