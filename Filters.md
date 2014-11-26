@@ -8,6 +8,7 @@ Thumbor's extensible nature allows you to write your own filters, but it comes w
 
 * [[Brightness]]
 * [[Contrast]]
+* [[Colorize]]
 * [[Equalize]]
 * [[Filling]]
 * [[Format]]
@@ -21,6 +22,7 @@ Thumbor's extensible nature allows you to write your own filters, but it comes w
 * [[RGB]]
 * [[Round Corners]]
 * [[Rotate]]
+* [[Saturation]]
 * [[Sharpen]]
 * [[Strip ICC]]
 * [[Watermark]]
