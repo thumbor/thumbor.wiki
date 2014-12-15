@@ -16,6 +16,7 @@ Even though the process of generating safe image URLs is explained in the [[Secu
 ### Ruby
 * [ruby-thumbor](https://rubygems.org/gems/ruby-thumbor) - Ruby's gem to interact with thumbor server.
 * [thumbor_rails](https://github.com/rafaelcaricio/thumbor_rails) - Ruby's gem to make easier to generate urls in Rails projects.
+* [thumbor-versionable](https://github.com/vjustov/thumbor-versionable) - Ruby's gem to make easier to generate urls in rack compatible projects, works with [carrierwave](https://github.com/carrierwaveuploader/carrierwave).
 
 ### Java
 * [Pollexor](http://square.github.com/pollexor) - Java client for the Thumbor image service which allows you to build URIs in an expressive fashion using a fluent API.
