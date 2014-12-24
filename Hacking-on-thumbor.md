@@ -10,6 +10,8 @@ We seriously advise you to use [virtualenv](http://pypi.python.org/pypi/virtuale
 
 You'll also need python >= 2.6 and < 3.0.
 
+The simplest route may be running `make setup` to install all the development dependencies you need.
+
 The following packages are required:
 
 * Tornado >= 2.1.1
