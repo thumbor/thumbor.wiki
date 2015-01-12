@@ -4,13 +4,13 @@ Using thumbor is really straightforward. thumbor offers one endpoint for retriev
 
 ## Image Endpoint
 
-> **http://_thumbor-server_/hmac/trim/AxB:CxD/fit-in/-Ex-F/HALIGN/VALIGN/smart/filters:FILTERNAME(ARGUMENT):FILTERNAME(ARGUMENT)/_image-uri_**
+> **http://_thumbor-server_/hmac/trim/AxB:CxD/(full-)fit-in/-Ex-F/HALIGN/VALIGN/smart/filters:FILTERNAME(ARGUMENT):FILTERNAME(ARGUMENT)/_image-uri_**
 
 * _thumbor-server_ is the address of the service currently running;
 * hmac is the signature that ensures [[Security]];
 * trim removes surrounding space in images using top-left pixel color unless specified otherwise;
 * AxB:CxD means manually crop the image at left-top point AxB and right-bottom point CxD;
-* fit-in means that the generated image should not be auto-cropped and otherwise just fit in an imaginary box specified by ExF;
+* fit-in means that the generated image should not be auto-cropped and otherwise just fit in an imaginary box specified by ExF. If a full fit-in is specified, then the largest size is used for cropping (width instead of height, or the other way around);
 * -Ex-F means resize the image to be ExF of width per height size. The minus signs mean flip horizontally and vertically;
 * HALIGN is horizontal alignment of crop;
 * VALIGN is vertical alignment of crop;
@@ -50,6 +50,12 @@ Consider an image of 400px x 600px, and a fit of 300px x 200px. This is how thum
 [[horizontal-fit-in.png|frame|alt=An image in a horizontal fit-in]]
 
 This is very useful when you need to fit an image somewhere, but you have no idea about the original image dimensions.
+
+If a full fit-in is used, instead of using the largest size for cropping it uses the smallest one, so in the above scenarios:
+
+For the image of 800px x 600px, with a full fit-in of 300px x 200px, we would get an image of 300px x 225px.
+
+For the image of 400px x 600px, with a full fit-in of 300px x 200px, we would get an image of 300px x 450px.
 
 ### Image Size
 
