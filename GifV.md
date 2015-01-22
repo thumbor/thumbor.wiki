@@ -1,4 +1,4 @@
-**(EXPERIMENTAL)**
+**EXPERIMENTAL**
 
 Usage: gifv()
 
