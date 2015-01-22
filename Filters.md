@@ -29,3 +29,4 @@ Thumbor's extensible nature allows you to write your own filters, but it comes w
 * [[Convolution]]
 * [[Blur]]
 * [[Extract Focal Points]]
+* [[GifV]]
