@@ -142,3 +142,7 @@ The awesome people at [yipit](http://yipit.com) are using thumbor behind the Clo
 [CDN](http://en.wikipedia.org/wiki/Content_delivery_network) at Amazon.
 
 The detailed information on how to do it can be seen at [this blog post](http://tech.yipit.com/2013/01/03/how-yipit-scales-thumbnailing-with-thumbor-and-cloudfront/).
+
+## Thumbor with Ansible
+
+[ansible-thumbor](https://github.com/jivesoftware/ansible-thumbor) is an ansible role for installing and configuring thumbor.
