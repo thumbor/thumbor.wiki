@@ -77,7 +77,7 @@ As was explained above, unless the image is of the same proportion as the desire
 
 The horizontal align option controls where the cropping will occur if some width needs to be trimmed (unless some feature detection occurs - more on that later).
 
-So, if we need to trim 300px of the width and the current horizontal align is "left", then we'll trim 0px of the left of the image and 300px of the right side of the image.
+So, if we need to trim 300px of the width and the current horizontal align is "left", then we'll trim 0px off the left of the image and 300px of the right side of the image.
 
 The possible values for this option are:
 
