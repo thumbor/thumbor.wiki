@@ -30,3 +30,4 @@ Thumbor's extensible nature allows you to write your own filters, but it comes w
 * [[Blur]]
 * [[Extract Focal Points]]
 * [[GifV]]
+* [[Curve]]
