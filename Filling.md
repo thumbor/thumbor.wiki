@@ -8,7 +8,7 @@ This filter permit to return an image sized exactly as requested wherever is its
 
 * color - the color name (like in HTML) or hexadecimal rgb expression without the "#" character (see https://en.wikipedia.org/wiki/Web_colors for example). If color is `auto`, a color will be smartly chosen (based on the image pixels) to be the filling color.
 
-* fill_transparent - a boolean to specify wether transparent areas of the image should be filled or not. Accepted values are either `true`, `false`, `1` or `0`. This argument is optional and the default value is `false`.
+* fill_transparent - a boolean to specify whether transparent areas of the image should be filled or not. Accepted values are either `true`, `false`, `1` or `0`. This argument is optional and the default value is `false`.
 
 ## Example
 
