@@ -32,6 +32,10 @@ Even though the process of generating safe image URLs is explained in the [[Secu
 
 * [OCThumbor](https://github.com/DanielHeckrath/OCThumbor) - Objective-C for the Thumbor image service which allows you to build URIs in an expressive fashion using a fluent API.
 
+### .NET
+
+* [DotNetThumbor](https://github.com/mi9/DotNetThumbor) - DotNet client for the Thumbor image service. Provides an expressive fluent API.
+
 ## Implementing a library
 
 If you want to provide a library to enable easy usage of thumbor in your favorite programming language, please send an e-mail to **timehome@corp.globo.com** and we'll add it here.
