@@ -67,6 +67,14 @@ http://oony.com is using thumbor to serve thumbnail images behing Amazon's Cloud
 
 > TypeTees was developed by www.prolificinteractive.com and you can learn more about how thumbor helped them at [their engineering blog post](http://prolificinteractive.com/blog/2014/05/29/threadless-typetees-neat-and-easy-thumbnails-using-thumbor-and-php/).
 
+![just watch](https://lh4.googleusercontent.com/gHam5ielak_FmlYLnl9ONZSD_LXyp8SLS1LbU9xt7WedO3BiX8KVGGUmcYXEX7UB__14GA=w1883-h1153)
+
+[Just Watch](http://www.justwatch.com)
+
+> At JustWatch, we're big fans of Thumbor as well.
+
+> We're serving it behind a CloudFront custom origin like many others, and features like WebP and smart cropping saved us huge amounts of time and bandwidth.
+
 ## How to add my site or product here
 
 If you are using thumbor and your site or product is not listed here, please create an issue and we'll include your logo and a short description on how you are using it here.
