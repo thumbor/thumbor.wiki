@@ -146,3 +146,7 @@ The detailed information on how to do it can be seen at [this blog post](http://
 ## Thumbor with Ansible
 
 [ansible-thumbor](https://github.com/jivesoftware/ansible-thumbor) is an ansible role for installing and configuring thumbor.
+
+## Thumbor on AWS OpsWorks
+
+[chef-thumbor](https://github.com/zanui/chef-thumbor) is a [Chef](https://www.chef.io/) cookbook to setup an entire thumbor stack including NginX, [supervisord](http://supervisord.org/) and [mmonit](https://mmonit.com/). A quick tutorial how to setup thumbor on AWS OpsWorks can be found here: "[thumbor Stack on AWS OpsWorks in 10 minutes](https://github.com/zanui/chef-thumbor/wiki/thumbor-Stack-on-AWS-OpsWorks-in-10-minutes)".
