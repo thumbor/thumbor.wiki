@@ -31,3 +31,7 @@ The only required method to implement is the one that receives the portion of th
 Another example can be seen in the filesystem loader at [[https://github.com/globocom/thumbor/blob/master/thumbor/loaders/file_loader.py]].
 
 You can optionally implement a validate(URI) method that thumbor will call to make sure that your loader can accept the user required URI.
+
+### Mogilefs Loader
+
+One of these custom image loaders is the [mogilefs Loader](https://github.com/chiemseesurfer/thumbor-mogilefs-loader).
