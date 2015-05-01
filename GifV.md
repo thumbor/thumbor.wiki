@@ -12,9 +12,11 @@ Still has some issues with variable frame rate gifs.
 ## Instructions
 
 In order to use this filter you should add this to the config:
+```
 OPTIMIZERS = [
     'thumbor.optimizers.gifv',
 ]
+```
 
 ## Arguments
 
