@@ -9,6 +9,13 @@ filters:gifv() to mp4
 filters:gifv(webm) to webm
 Still has some issues with variable frame rate gifs.
 
+## Instructions
+
+In order to use this filter you should add this to the config:
+OPTIMIZERS = [
+    'thumbor.optimizers.gifv',
+]
+
 ## Arguments
 
 format - nothing to generate mp4 and webm to generate webm.
