@@ -4,13 +4,13 @@ Using thumbor is really straightforward. thumbor offers one endpoint for retriev
 
 ## Image Endpoint
 
-> **http://_thumbor-server_/hmac/trim/AxB:CxD/(full-)fit-in/-Ex-F/HALIGN/VALIGN/smart/filters:FILTERNAME(ARGUMENT):FILTERNAME(ARGUMENT)/_image-uri_**
+> **http://_thumbor-server_/hmac/trim/AxB:CxD/(adaptive-)(full-)fit-in/-Ex-F/HALIGN/VALIGN/smart/filters:FILTERNAME(ARGUMENT):FILTERNAME(ARGUMENT)/_image-uri_**
 
 * _thumbor-server_ is the address of the service currently running;
 * hmac is the signature that ensures [[Security]];
 * trim removes surrounding space in images using top-left pixel color unless specified otherwise;
 * AxB:CxD means manually crop the image at left-top point AxB and right-bottom point CxD;
-* fit-in means that the generated image should not be auto-cropped and otherwise just fit in an imaginary box specified by ExF. If a full fit-in is specified, then the largest size is used for cropping (width instead of height, or the other way around);
+* fit-in means that the generated image should not be auto-cropped and otherwise just fit in an imaginary box specified by ExF. If a full fit-in is specified, then the largest size is used for cropping (width instead of height, or the other way around). If adaptive fit-in is specified, it inverts requested width and height if it would get a better image definition;
 * -Ex-F means resize the image to be ExF of width per height size. The minus signs mean flip horizontally and vertically;
 * HALIGN is horizontal alignment of crop;
 * VALIGN is vertical alignment of crop;
