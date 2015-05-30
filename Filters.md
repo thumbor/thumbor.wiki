@@ -13,6 +13,7 @@ Thumbor's extensible nature allows you to write your own filters, but it comes w
 * [[Filling]]
 * [[Format]]
 * [[Frame]]
+* [[Extract-Cover]]
 * [[Grayscale]]
 * [[Max Bytes]]
 * [[Noise]]
