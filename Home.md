@@ -2,7 +2,8 @@
 
 http://thumbor.org
 
-[<img src="https://secure.travis-ci.org/thumbor/thumbor.png?branch=master">](http://travis-ci.org/thumbor/thumbor) [![PyPi version](https://pypip.in/v/thumbor/badge.png)](https://crate.io/packages/thumbor/) [![PyPi downloads](https://pypip.in/d/thumbor/badge.png)](https://crate.io/packages/thumbor/)
+[![Travis CI Badge](https://api.travis-ci.org/thumbor/thumbor.svg?branch=master)](http://travis-ci.org/thumbor/thumbor)
+[![PyPi version](https://img.shields.io/pypi/v/thumbor.svg)](https://crate.io/packages/thumbor/) [![PyPi monthly downloads](https://img.shields.io/pypi/dm/thumbor.svg)](https://crate.io/packages/thumbor/)
 
 # What's Thumbor
 
