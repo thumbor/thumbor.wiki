@@ -28,6 +28,8 @@ http://thumbor-server/unsafe/300x200/filters:gifv()/some/image.gif
 
 ## Html Example
 
+[GifV Example](http://codepen.io/guilhermef/full/PqEVjv/)
+
 ```html
 <video autoplay loop>
   <source type="video/mp4" src="http://thumbor-server/unsafe/filters:gifv()/some/image.gif">
