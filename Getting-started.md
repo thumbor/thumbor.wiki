@@ -34,6 +34,10 @@ Go to your browser and enter in the url: ``http://localhost:8888/unsafe/filters:
 
 There are many more filters to explore. Check the [[Filters]] page for more details.
 
+## Running on Docker
+
+You can spin a new Thumbor instance by using this [Docker image](https://registry.hub.docker.com/u/apsl/thumbor/)
+
 ## What now?
 
 Ok, now that you know how amazing thumbor is, there's actually A LOT more to it. Go check the rest of the docs to learn how to get even more from your new imaging server.
