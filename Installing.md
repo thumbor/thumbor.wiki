@@ -93,3 +93,5 @@ Example to install thumbor, generate a secret and disable unsafe-mode:
   }
 }
 ```
+
+Alternatively there is also [thumbor-ng](https://supermarket.chef.io/cookbooks/thumbor_ng) chef cookbook.
