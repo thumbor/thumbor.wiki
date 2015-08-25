@@ -267,7 +267,7 @@ This option tells thumbor to forward the request user agent when requesting imag
 
 This options specifies the default expiration time in seconds for the storage.
 
-i.e.: 60 (1 minute)
+i.e.: 60 (1 minute), 0 (never caches) or None (never expires)
 
 ### STORES_CRYPTO_KEY_FOR_EACH_IMAGE
 
