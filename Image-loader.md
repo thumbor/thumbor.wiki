@@ -6,7 +6,7 @@ thumbor comes pre-packaged with http and filesystem loaders.
 
 The http loader gets the original image portion of the URI and performs an HTTP GET to it. It then returns the image's string representation.
 
-The http loader uses the _**ALLOWED_SOURCES**_ configuration to determine whether or not an image is from a trusted source and can thus be loaded. _**ALLOWED_SOURCES**_ takes a list of hosts. Entries can be regular expressions, exactly matching against the hostname, ie. ".*.google\.com" `re.match('^%s$' % pattern, res.hostname)`.
+The http loader uses the _**ALLOWED_SOURCES**_ configuration to determine whether or not an image is from a trusted source and can thus be loaded. _**ALLOWED_SOURCES**_ takes a list of hosts. Entries can be regular expressions, exactly matching against the hostname, ie. `".*\.google\.com"` `re.match('^%s$' % pattern, res.hostname)`.
 
 You can specify the maximum size of the source image to be loaded. The http loader first gets the image size (without loading its contents), checks against your specified size and returns 404 if the source image size is larger than the max size. The max size option is _**MAX_SOURCE_SIZE**_ and the default is no maximum size.
 
