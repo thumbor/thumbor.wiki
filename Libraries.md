@@ -132,7 +132,7 @@ Scenarios after these scenarios.
     When
         I ask my library for an encrypted URL
     Then
-        I get the proper url (/ZZtPCw-BLYN1g42Kh8xTcRs0Qls=/filters:brightness(10):contrast(20)/my.server.com/some/path/to/image.jpg)
+        I get the proper url (/H49B0suv7d2eZqsvy9oR9fsgeSM=/filters:quality(20):brightness(10)/my.server.com/some/path/to/image.jpg)
 
 You should test the same kind of tests for horizontal and vertical flip, horizontal and vertical alignment and manual cropping.
 
