@@ -10,7 +10,7 @@
             Put this inside the http section, replacing the server name with
 
 
-***
+> ***
 upstream thumbor {
     server 127.0.0.1:8000;
     server 127.0.0.1:8001;
@@ -25,4 +25,4 @@ server {
     }
 }
 
-***
+> ***
