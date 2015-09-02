@@ -8,8 +8,6 @@
     3. Edit and add file 
        a. $ sudo vim /etc/nginx/nginx.conf
             Put this inside the http section, replacing the server name with
-
-
 > 
 ```
 upstream thumbor {
@@ -25,6 +23,7 @@ server {
         proxy_pass http://thumbor;
     }
 }
-
 ```
 >
+    Note: If want use thumbor multiple lister port
+
