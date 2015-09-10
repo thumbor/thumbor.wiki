@@ -61,6 +61,7 @@ The safe url for the above URL would look like (check [[Security]] for more deta
 * [[Optimizers]]
 * [[Libraries]]
 * [[Plugins]]
+* [[Url Signer]]
 
 ## Others
 * [[Release Notes]]
