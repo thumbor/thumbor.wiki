@@ -95,23 +95,3 @@ Example to install thumbor, generate a secret and disable unsafe-mode:
 ```
 
 Alternatively there is also [thumbor-ng](https://supermarket.chef.io/cookbooks/thumbor_ng) chef cookbook.
-
-
-## Windows 7 (by @dsinghr)
-
-Requirements:
-1. Python 2.7.x
-2. Microsoft Visual C++ Compiler for Python 2.7 (For non Visual Studio users)
-3. modified pycurl for windows
-
-Steps:
-1. Download python from https://www.python.org/downloads/ and download specifically 2.7.x latest version and NOT 3.x.x and install it.
-2. Skip this step if MS VIsual Studio is already installed (required to compile c++ files) or go to the link http://www.microsoft.com/en-in/download/details.aspx?id=44266 to download Microsoft Visual C++ Compiler for Python 2.7 and install it.
-3. Download modified pycurl for windows from http://www.lfd.uci.edu/~gohlke/pythonlibs/#pycurl and choose according to windows (x86/64) pycurl-7.19.5.1-cp27-none-xxxxx.whl
-4. Install the wheel file by using following command in command propmt:
-
-    pip install pycurl-7.19.5.1-cp27-none-xxxxx.whl
-
-5. Finally install thumbor:
-
-    pip install thumbor
