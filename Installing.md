@@ -4,7 +4,7 @@ Installing thumbor is really easy because it supports the distutils form of pack
 
 The latest stable version of thumbor is always published in the Python Package Index ([[http://pypi.python.org/pypi]]), so it can be easily installed using `pip install thumbor` or `easy_install thumbor`.
 
-## Ubuntu/Debian using aptitude (apt-get)
+## Ubuntu using aptitude (apt-get)
 
 There's now an officially supported ppa for thumbor if you are using aptitude.
 
