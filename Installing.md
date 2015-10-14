@@ -24,13 +24,19 @@ Or you can add the repository to you sources list via the command line:
 
 After that just update your sources:
 
-    sudo aptitude update
+    sudo apt-get update
 
 And install using plain old aptitude install:
 
-    sudo aptitude install thumbor
+    sudo apt-get install thumbor
 
 A service will be created for you that gets started when the machine starts up (using upstart).
+
+Make the configuration file using the command below and the move the file onto ``/etc`` using ``sudo``:
+```
+ thumbor-config > thumbor.conf
+ sudo cp thumbor.conf /etc/thumbor.conf
+``` 
 
 By default thumbor will be disabled. Open ``/etc/default/thumbor`` and change (or remove) the flag ``enabled`` to ``1`` or use the command ``sudo service thumbor start force=1`` (force_start=1 for thumbor<3.7.0) to temporarily start thumbor. You can also override other defaults like the location of the configuration file by editing ``/etc/default/thumbor``.
 
