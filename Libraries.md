@@ -7,6 +7,7 @@ Even though the process of generating safe image URLs is explained in the [[Secu
 * [django-thumbor](https://github.com/ricobl/django-thumbor) - A django app with templatetags for resizing images with thumbor (by [ricobl](https://github.com/ricobl)).
 * [django-thumborize](https://github.com/tpisani/django-thumborize) - Provides shortcuts and conveniences for thumbor imaging service (by [Thiago Pisani](https://github.com/tpisani)).
 * [django-thumborstorage](https://github.com/Starou/django-thumborstorage) - A Django custom storage for Thumbor backend (by [Stanislas Guerra](https://github.com/Starou)).
+* [flask-thumbor](https://github.com/thumby/flask-thumbor) - Flask extensions to use thumbor (by [thumby.io](http://thumby.io)).
 
 ### Node.js
 * [ThumborJS](https://github.com/rafaelcaricio/ThumborJS) - Javascript's extension to thumbor. These are used to generate safe urls, encrypted urls among others (by [Rafael Carício](https://github.com/rafaelcaricio)).
