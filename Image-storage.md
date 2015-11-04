@@ -14,35 +14,6 @@ There's a _**STORAGE_EXPIRATION_SECONDS**_ option that will determine the time i
 
 To use the filesystem storage set the configuration option of **_STORAGE_** to _**'thumbor.storages.file_storage'**_.
 
-### Redis Storage
-
-[Redis](http://redis.io/) eliminates the risks of locks as well. In order to use the redis storage set the configuration option of **_STORAGE_** to _**'thumbor.storages.redis_storage'**_.
-
-You also need to configure the redis connection information using the **_REDIS_STORAGE_SERVER_PORT_**, **_REDIS_STORAGE_SERVER_HOST_** and **_REDIS_STORAGE_SERVER_DB_**, like this:
-
-```python
-REDIS_STORAGE_SERVER_HOST = 'localhost'
-REDIS_STORAGE_SERVER_PORT = 6379
-REDIS_STORAGE_SERVER_DB = 0
-```
-
-There's a _**STORAGE_EXPIRATION_SECONDS**_ option that will determine the time in seconds that a file is considered to be expired. When a file is expired, thumbor will try to retrieve the file using the specified [[Image Loader]].
-
-### MongoDB Storage
-
-In order to use the [MongoDB](http://www.mongodb.org/) storage set the configuration option of **_STORAGE_** to _**'thumbor.storages.mongo_storage'**_.
-
-You also need to configure the mongo connection information using the **_MONGO_STORAGE_SERVER_PORT_**, **_MONGO_STORAGE_SERVER_HOST_**, **_MONGO_STORAGE_SERVER_DB_** and **_MONGO_STORAGE_SERVER_COLLECTION_**,  like this:
-
-```python
-MONGO_STORAGE_SERVER_HOST = 'localhost'
-MONGO_STORAGE_SERVER_PORT = 27017
-MONGO_STORAGE_SERVER_DB = 0
-MONGO_STORAGE_SERVER_COLLECTION = 'images'
-```
-
-There's a _**STORAGE_EXPIRATION_SECONDS**_ option that will determine the time in seconds that a file is considered to be expired. When a file is expired, thumbor will try to retrieve the file using the specified [[Image Loader]].
-
 ### NoStorage Storage
 
 This is a storage intended for debugging or benchmarking purposes. It does not store any images and always returns None when thumbor asks for an image.
@@ -72,6 +43,20 @@ REDIS_STORAGE_SERVER_DB = 0
 ```
 
 As you can see, you still have to tell thumbor the specific configurations for each storage you choose.
+
+## Community Storages
+
+### Memcached Storage
+
+[thumbor-memcached](https://github.com/thumbor-community/thumbor-memcached) - Thumbor-Community has a project that allows for storage in memcached.
+
+### Redis Storage
+
+[TC-Redis](https://github.com/thumbor-community/redis) - Thumbor-Community has a project that allows for both storage and result storage in redis.
+
+### MongoDB Storage
+
+[TC-MongoDB](https://github.com/thumbor-community/mongodb) - Thumbor-Community has a project that allows for both storage and result storage in mongodb.
 
 ## Custom Storages
 
