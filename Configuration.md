@@ -136,6 +136,8 @@ This option defines the number of seconds that images should remain in the brows
 
 i.e.: MAX_AGE = 24 * 60 * 60 # A day of caching
 
+Setting MAX_AGE to False will cause Thumbor to not set the Expires and Cache-Control headers. This is useful when Thumbor is working as a reverse proxy and headers already exist.
+
 ### MAX_AGE_TEMP_IMAGE
 
 When an image has some error in its detection or it has deferred queueing, it's convenient to set a much lower expiration time for the image cache. This way the browser will request the proper image faster.
