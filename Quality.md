@@ -6,7 +6,7 @@ This filter changes the overall quality of the JPEG image (does nothing for PNGs
 
 ## Arguments
 
-amount - 0 to 100 - The quality level (in %) that the end image will feature.
+amount - 0 to 100 - The quality level (in %) that the end image will feature. The default quality is 80 %.
 
 ## Example
 
