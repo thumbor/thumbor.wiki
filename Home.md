@@ -5,6 +5,8 @@ http://thumbor.org
 [![Travis CI Badge](https://api.travis-ci.org/thumbor/thumbor.svg?branch=master)](http://travis-ci.org/thumbor/thumbor)
 [![PyPi version](https://img.shields.io/pypi/v/thumbor.svg)](https://crate.io/packages/thumbor/) [![PyPi monthly downloads](https://img.shields.io/pypi/dm/thumbor.svg)](https://crate.io/packages/thumbor/)
 
+# This wiki is outdated. for the latest docs go to [Thumbor Docs](http://thumbor.readthedocs.org/en/latest/index.html)
+
 # What's Thumbor
 
 Thumbor is a smart imaging service. It enables on-demand crop, resizing and flipping of images.
