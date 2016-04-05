@@ -75,6 +75,12 @@ http://oony.com is using thumbor to serve thumbnail images behing Amazon's Cloud
 
 > We're serving it behind a CloudFront custom origin like many others, and features like WebP and smart cropping saved us huge amounts of time and bandwidth.
 
+![Ridelink](https://cloud.githubusercontent.com/assets/306014/14242873/8771528a-fa52-11e5-894c-0cdbf66580ce.png)
+
+[Ridelink](https://ridelink.com/)
+
+> Here at RideLink we use Thumbor to serve images to our apps.
+
 ## How to add my site or product here
 
 If you are using thumbor and your site or product is not listed here, please create an issue and we'll include your logo and a short description on how you are using it here.
