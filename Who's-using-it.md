@@ -79,7 +79,14 @@ http://oony.com is using thumbor to serve thumbnail images behing Amazon's Cloud
 
 [Ridelink](https://ridelink.com/)
 
-> Here at RideLink we use Thumbor to serve images to our apps.
+> RideLink uses Thumbor to provide the most appropriate, and optimized, image for the platform our customer is using.
+
+> Setting it up and enhancing it was an easy task thanks to the good documentation and the available plugins.
+
+> Thanks to the team behind Thumbor for making our lifes easier!
+
+> Cheers!
+> Erico Andrei - CTO
 
 ## How to add my site or product here
 
