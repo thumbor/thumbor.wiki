@@ -112,3 +112,17 @@ Configuration in thumbor.conf:
 
 For monitors and keys, the values ​​used are those defined in the configuration file ceph.conf.
 
+### [thumbor_s3](https://pypi.python.org/pypi/thumbor-s3)
+
+Simple Amazon S3 Adapter to download images from a defined set of private buckets. 
+
+Configuration in thumber.conf:
+
+```
+LOADER = 'thumbor_s3.loader'
+S3_LOADER_BUCKETS = {
+  'bucketname': {
+    'base': '/', # where are the files relative inside the bucket
+    'region': 'eu-west-1'
+  }
+}
