@@ -1,4 +1,4 @@
-Usage: blur(radius [, sigma])
+Usage: blur(radius , [sigma])
 
 ## Description
 
