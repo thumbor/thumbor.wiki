@@ -10,7 +10,6 @@ Even though the process of generating safe image URLs is explained in the [[Secu
 * [flask-thumbor](https://github.com/thumby/flask-thumbor) - Flask extensions to use thumbor (by [thumby.io](http://thumby.io)).
 
 ### Node.js
-* [ThumborJS](https://github.com/rafaelcaricio/ThumborJS) - Javascript's extension to thumbor. These are used to generate safe urls, encrypted urls among others (by [Rafael Carício](https://github.com/rafaelcaricio)).
 * [ThumborUrlBuilder](https://github.com/dcaramelo/ThumborUrlBuilder) - Thumbor client for Node JS (by [David Caramelo](https://github.com/dcaramelo)).
 * [thumbor](https://github.com/policymic/thumbor) - Thumbor client for Node JS (by [PolicyMic](https://github.com/PolicyMic)).
 
