@@ -88,6 +88,13 @@ http://oony.com is using thumbor to serve thumbnail images behing Amazon's Cloud
 > Cheers!
 > Erico Andrei - CTO
 
+
+[Tipe](https://tipe.io/)
+
+> Next Generation API-first CMS
+
+> Create your content with powerful editing tools and access it from anywhere with a GraphQL or REST API. Stop letting your CMS decide how you build your apps.
+
 ## How to add my site or product here
 
 If you are using thumbor and your site or product is not listed here, please create an issue and we'll include your logo and a short description on how you are using it here.
