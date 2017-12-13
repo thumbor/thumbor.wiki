@@ -4,7 +4,7 @@ If your detector can be found using python's import mechanism, thumbor will be a
 
 ## Creating a Custom Detector
 
-As you can see here [[https://github.com/globocom/thumbor/blob/master/thumbor/detectors/face_detector/__init__.py]], it is pretty easy to implement your own custom detector.
+As you can see here [https://github.com/globocom/thumbor/blob/master/thumbor/detectors/face_detector/\_\_init\_\_.py](https://github.com/globocom/thumbor/blob/master/thumbor/detectors/face_detector/__init__.py), it is pretty easy to implement your own custom detector.
 
 All you have to do is create a class that inherits from BaseDetector and implement a detect method that receives a context dictionary.
 
