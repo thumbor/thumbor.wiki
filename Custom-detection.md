@@ -10,4 +10,4 @@ All you have to do is create a class that inherits from BaseDetector and impleme
 
 In the context dictionary there's a key called "focal_points" to which you should append any focal points you found in the picture (using the FocalPoint class).
 
-If your detector does not find any points, simple call the next() method passing in the context, so further detection can occur.
+If your detector does not find any points, simply call the `next()` method passing in the context, so further detection can occur.
