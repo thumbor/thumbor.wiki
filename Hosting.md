@@ -155,8 +155,18 @@ The detailed information on how to do it can be seen at [this blog post](http://
 
 There are many [Thumbor repos on dockerhub](https://hub.docker.com/search/?q=thumbor&page=1&isAutomated=0&isOfficial=0&starCount=0&pullCount=0)
 
+### APSL
+
 Getting your own server up and running could be as easy as:
 
 ```docker run -d -P -e "DETECTORS=['thumbor.detectors.face_detector','thumbor.detectors.feature_detector',]" --name thumbor apsl/thumbor```
 
 (that particular image, apsl/thumbor, includes opencv for feature & face detection, nginx cache, s3 support, and [circus](http://circus.readthedocs.org/en/latest/) for process control)
+
+### MinimalCompact
+
+This container is more up-to-date and has active maintainers: https://github.com/MinimalCompact/thumbor
+
+Running thumbor with it is as easy as:
+
+```docker run -p 80:80 minimalcompact/thumbor```
