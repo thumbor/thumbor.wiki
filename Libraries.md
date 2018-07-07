@@ -75,7 +75,7 @@ These scenarios assume that you separate the logic of composing the url to be
 signed into a different "module", that is to be tested with the URL Testing
 Scenarios after these scenarios.
 
-####Scenario 1 - Signing of a known url results
+#### Scenario 1 - Signing of a known url results
     Given
         A security key of 'my-security-key'
         And an image URL of "my.server.com/some/path/to/image.jpg"
@@ -86,7 +86,7 @@ Scenarios after these scenarios.
     Then
         I get '/8ammJH8D-7tXy6kU3lTvoXlhu4o=/300x200/my.server.com/some/path/to/image.jpg' as url
 
-####Scenario 2 - Thumbor matching of signature with my library signature
+#### Scenario 2 - Thumbor matching of signature with my library signature
     Given
         A security key of 'my-security-key'
         And an image URL of "my.server.com/some/path/to/image.jpg"
@@ -97,7 +97,7 @@ Scenarios after these scenarios.
     Then
         I get the proper url (/8ammJH8D-7tXy6kU3lTvoXlhu4o=/300x200/my.server.com/some/path/to/image.jpg)
 
-####Scenario 3 - Thumbor matching of signature with my library signature with meta
+#### Scenario 3 - Thumbor matching of signature with my library signature with meta
     Given
         A security key of 'my-security-key'
         And an image URL of "my.server.com/some/path/to/image.jpg"
@@ -107,7 +107,7 @@ Scenarios after these scenarios.
     Then
         I get the proper url (/Ps3ORJDqxlSQ8y00T29GdNAh2CY=/meta/my.server.com/some/path/to/image.jpg)
 
-####Scenario 4 - Thumbor matching of signature with my library signature with smart
+#### Scenario 4 - Thumbor matching of signature with my library signature with smart
     Given
         A security key of 'my-security-key'
         And an image URL of "my.server.com/some/path/to/image.jpg"
@@ -117,7 +117,7 @@ Scenarios after these scenarios.
     Then
         I get the proper url (/-2NHpejRK2CyPAm61FigfQgJBxw=/smart/my.server.com/some/path/to/image.jpg)
 
-####Scenario 5 - Thumbor matching of signature with my library signature with fit-in
+#### Scenario 5 - Thumbor matching of signature with my library signature with fit-in
     Given
         A security key of 'my-security-key'
         And an image URL of "my.server.com/some/path/to/image.jpg"
@@ -127,7 +127,7 @@ Scenarios after these scenarios.
     Then
         I get the proper url (/uvLnA6TJlF-Cc-L8z9pEtfasO3s=/fit-in/my.server.com/some/path/to/image.jpg)
 
-####Scenario 6 - Thumbor matching of signature with my library signature with filters
+#### Scenario 6 - Thumbor matching of signature with my library signature with filters
     Given
         A security key of 'my-security-key'
         And an image URL of "my.server.com/some/path/to/image.jpg"
