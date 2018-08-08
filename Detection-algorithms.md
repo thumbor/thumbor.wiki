@@ -53,7 +53,7 @@ Using the same example from the [[Crop and resize algorithms]] page, we need to 
 
 **Bottom** - just subtract top (_70px_) from the amount of crop (_300px_) - \(300 - 70 = 230\)
 
-So, now we now we have to remove _70px_ out of the top of the picture and _230px_ out of the bottom of the picture. In an _800x600_ picture, that means cropping from _(0, 70)_ to _(800, 370)_, resulting in an _800x300px_ image.
+So, now we know we have to remove _70px_ out of the top of the picture and _230px_ out of the bottom of the picture. In an _800x600_ picture, that means cropping from _(0, 70)_ to _(800, 370)_, resulting in an _800x300px_ image.
 
 Assuming we would crop 300px horizontally, the cropping would be:
 
