@@ -34,7 +34,7 @@ Even though the process of generating safe image URLs is explained in the [[Secu
 
 ### Elixir
 
-* [ThumborClient](https://github.com/globocom/thumbor-client-ex) - Thumbor Client in Elixir language to service which allows you to build URIs with some options.
+* [ThumborClient](https://github.com/tacnoman/thumbor-client-ex) - Thumbor Client in Elixir language to service which allows you to build URIs with some options.
 
 ### .NET
 
