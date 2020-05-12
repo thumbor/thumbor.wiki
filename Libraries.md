@@ -40,6 +40,10 @@ Even though the process of generating safe image URLs is explained in the [[Secu
 
 * [DotNetThumbor](https://github.com/mi9/DotNetThumbor) - DotNet client for the Thumbor image service. Provides an expressive fluent API.
 
+### Delphi
+
+* [DelphiThumbor](https://github.com/marlonnardi/DelphiThumbor) - Delphi class to thumbor. These are used to generate safe urls among others (by [Marlon Nardi](https://github.com/marlonnardi)).
+
 ## Implementing a library
 
 If you want to provide a library to enable easy usage of thumbor in your favorite programming language, please send an e-mail to **timehome@corp.globo.com** and we'll add it here.
