@@ -1,7 +1,7 @@
 # Install opencv
 
 
-## Install OpenCV Ubuntu 18.04
+## Ubuntu 18.04
 
 Requires Python ~3.8
 
@@ -42,7 +42,7 @@ now verify installation:
 
 tada :)
 
-## Install opencv from source in ubuntu 10.10
+## Install from source in ubuntu 10.10
 Opencv Version: 2.2
 
 # Installation
