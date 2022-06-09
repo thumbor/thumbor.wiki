@@ -1,4 +1,4 @@
-Usage: round_corner(a|b,r,g,b)
+Usage: round_corner(a|b,r,g,b[,transparent])
 
 ## Description
 
@@ -7,6 +7,8 @@ This filter adds rounded corners to the image using the specified color as backg
 ## Arguments
 
 a|b - amount of pixels to use as radius. The argument b is not required, but it specifies the second value for the ellipse used for the radius.
+
+transparent - Optional. If set to true/1, the background will be transparent.
 
 ## Examples
 
