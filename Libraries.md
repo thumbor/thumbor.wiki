@@ -27,6 +27,7 @@ Even though the process of generating safe image URLs is explained in the [[Secu
 * [Phumbor](https://github.com/99designs/phumbor) - A minimal PHP client for generating Thumbor URLs.
 * [Phumbor for Laravel](https://github.com/ceejayoz/laravel-phumbor) - A Laravel package providing a facade for Phumbor.
 * [Phumbor for Symfony2](https://github.com/jbouzekri/PhumborBundle) - A Symfony2 Bundle providing a facade for Phumbor.
+* [Thumbor PHP](https://github.com/beeyev/thumbor-php) - PHP implementation of URL generator for Thumbor, supports optional Laravel integration.
 
 ### Objective-C
 
